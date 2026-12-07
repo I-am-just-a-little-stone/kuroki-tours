@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kuroki Tours">
+  <rect width="64" height="64" rx="15" fill="#0B1B2B"/>
+  <g transform="translate(7 7) scale(0.195)">
+    <g id="kuroki-symbol">
+  <path id="sun" fill="#D6202A" d="M58 96 A70 70 0 0 1 198 96 Z"/>
+  <path id="kasagi" fill="#FFFFFF" d="M30 82 C66 94 98 100 128 100 C158 100 190 94 226 82 L222 98 C190 110 158 116 128 116 C98 116 66 110 34 98 Z"/>
+  <rect id="nuki" fill="#FFFFFF" x="66" y="132" width="124" height="12" rx="2"/>
+  <rect id="strut" fill="#FFFFFF" x="122" y="112" width="12" height="22" rx="2"/>
+  <rect id="pillar-left" fill="#FFFFFF" x="82" y="112" width="16" height="94" rx="3"/>
+  <rect id="pillar-right" fill="#FFFFFF" x="158" y="112" width="16" height="94" rx="3"/>
+  <path id="brush" fill="#FFFFFF" d="M24 224 C64 234 118 230 160 214 C186 204 206 192 222 180 C213 197 196 211 176 219 C134 237 74 243 24 236 Z"/>
+  <path id="brush-hair" fill="#FFFFFF" d="M46 244 C84 244 120 238 152 227 C126 241 92 247 52 246 Z"/>
+  <path id="pin" fill="#FFFFFF" d="M128 36 C106 36 88 54 88 76 C88 98 108 116 128 132 C148 116 168 98 168 76 C168 54 150 36 128 36 Z"/>
+  <path id="pin-tip" fill="#D6202A" d="M128 130 C122 121 114 113 108 106 C117 109 123 113 128 119 C133 113 139 109 148 106 C142 113 134 121 128 130 Z"/>
+  <circle id="pin-dot" fill="#D6202A" cx="128" cy="74" r="15"/>
+</g>
+  </g>
+</svg>

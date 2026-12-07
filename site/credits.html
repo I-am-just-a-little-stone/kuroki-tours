@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Credits — photography, fonts, code and map data | Kuroki Tours</title>
+  <meta name="description" content="Photography, typography, icon, library and map-data credits for the Kuroki Tours portfolio project.">
+  <meta property="og:title" content="Credits — photography, fonts, code and map data | Kuroki Tours">
+  <meta property="og:description" content="Photography, typography, icon, library and map-data credits for the Kuroki Tours portfolio project.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/chubu-shirakawago-1600.jpg">
+  <meta name="theme-color" content="#0B1B2B">
+  <link rel="icon" href="assets/brand/kuroki-favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/premium.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var stored = localStorage.getItem('kuroki.season');
+        var season = stored ? JSON.parse(stored) : null;
+        var month = new Date().getMonth();
+        var auto = month >= 2 && month <= 4 ? 'spring' : month >= 5 && month <= 7 ? 'summer' : month >= 8 && month <= 10 ? 'autumn' : 'winter';
+        root.setAttribute('data-season', ['spring', 'summer', 'autumn', 'winter'].indexOf(season) !== -1 ? season : auto);
+      } catch (error) {
+        root.setAttribute('data-season', 'winter');
+      }
+    })();
+  </script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header site-header--atelier " data-header>
+    <div class="site-header__inner container container--wide">
+      <a class="brand" href="index.html" aria-label="Kuroki Tours — home">
+        <img class="brand__logo brand__logo--light" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours">
+        <img class="brand__logo brand__logo--dark" src="assets/brand/kuroki-logo-horizontal.svg" alt="" aria-hidden="true">
+      </a>
+      <nav class="main-nav main-nav--wide" aria-label="Primary">
+        <button class="nav-button" type="button" aria-expanded="false" aria-controls="mega-destinations" data-mega-toggle>
+          Destinations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <a href="interests.html">Experiences</a><a href="plan.html">Plan</a><a href="journal.html">Journal</a><a href="seasonal.html">Seasons</a><a href="mapa.html">Map</a><a href="sobre.html">Studio</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="season-chip" href="seasonal.html" data-season-chip><i></i><span data-season-label>Winter 2026/27</span></a>
+        <a class="btn btn--small btn--light" href="contacto.html">
+          Plan a trip <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mega-menu" id="mega-destinations" data-mega aria-hidden="true">
+    <div class="mega-menu__inner container container--wide">
+      <div class="mega-menu__intro">
+        <span class="eyebrow">209 places · 9 regions</span>
+        <h2>One country, edited properly.</h2>
+        <p>Regional field guides, mapped places and routes that leave room for the weather to change your mind.</p>
+        <a class="link-arrow" href="destinations.html">Open the destination atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="mega-regions">
+        <a href="region-hokkaido.html"><span>Hokkaido</span><span>20</span></a><a href="region-tohoku.html"><span>Tohoku</span><span>28</span></a><a href="region-kanto.html"><span>Kanto</span><span>26</span></a><a href="region-chubu.html"><span>Chubu</span><span>43</span></a><a href="region-kansai.html"><span>Kansai</span><span>20</span></a><a href="region-chugoku.html"><span>Chugoku</span><span>20</span></a><a href="region-shikoku.html"><span>Shikoku</span><span>13</span></a><a href="region-kyushu.html"><span>Kyushu</span><span>34</span></a><a href="region-okinawa.html"><span>Okinawa</span><span>05</span></a>
+      </div>
+      <aside class="mega-menu__aside">
+        <h3>Start with</h3>
+        <a href="mapa.html">The interactive map</a>
+        <a href="interests.html">Experiences</a>
+        <a href="plan.html">Plan your trip</a>
+        <a href="journal.html">The journal</a>
+        <a href="seasonal.html">Seasonal guide</a>
+        <a href="pacotes.html">Routes &amp; prices</a>
+        <a class="mega-menu__season" href="seasonal.html"><i></i><span data-season-label>Winter 2026/27</span></a>
+      </aside>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" data-menu>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="destinations.html">Destinations <span>01</span></a>
+      <a href="interests.html">Experiences <span>02</span></a>
+      <a href="plan.html">Plan your trip <span>03</span></a>
+      <a href="journal.html">Journal <span>04</span></a>
+      <a href="seasonal.html">Seasons <span>05</span></a>
+      <a href="mapa.html">The map <span>06</span></a>
+      <a href="sobre.html">Studio <span>07</span></a>
+      <a href="contacto.html">Contact <span>08</span></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <div class="mobile-menu__group">
+        <span class="mobile-menu__group-label">Regions</span>
+        <div class="mobile-menu__regions">
+          <a href="region-hokkaido.html">Hokkaido</a><a href="region-tohoku.html">Tohoku</a><a href="region-kanto.html">Kanto</a><a href="region-chubu.html">Chubu</a><a href="region-kansai.html">Kansai</a><a href="region-chugoku.html">Chugoku</a><a href="region-shikoku.html">Shikoku</a><a href="region-kyushu.html">Kyushu</a><a href="region-okinawa.html">Okinawa</a>
+        </div>
+      </div>
+      <span class="mono">Kuroki Tours — Japan</span>
+      <a href="mailto:hello@kurokitours.com">hello@kurokitours.com</a>
+      <span class="small">One country, nine regions, 209 places worth getting to know.</span>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <section class="article-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Credits</span></nav>
+        <div class="article-hero__meta" style="margin-top:20px;"><span>Photography</span><span>Type</span><span>Code</span><span>Map data</span></div>
+        <h1>Credits, licences and borrowed shoulders.</h1>
+        <p class="article-hero__standfirst">A portfolio site is a collage of other people's work. Here is what we used, where it came from, and how to check the licence.</p>
+      </div>
+    </section>
+    <section class="article-body">
+      <div class="container">
+        <div class="prose" data-reveal>
+          <h2>Photography — Unsplash</h2>
+          <p>24 photographs were downloaded from Unsplash and optimised locally. They are used under the Unsplash License; see each source page for the photographer and current terms.</p>
+          <ul><li><strong>tokyo-dusk</strong> — Tokyo skyline at dusk with Tokyo Tower rising above the city. <a href="https://unsplash.com/photos/photo-1513407030348-c983a97b98d8" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>fuji-dawn</strong> — Mount Fuji at dawn with a clear sky above the summit. <a href="https://unsplash.com/photos/photo-1578637387939-43c525550085" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>yokocho</strong> — A narrow Tokyo yokocho alley lit by paper lanterns at night. <a href="https://unsplash.com/photos/photo-1533050487297-09b450131914" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>shibuya</strong> — Shibuya Crossing at night with neon screens and crowds. <a href="https://unsplash.com/photos/photo-1540959733332-eab4deabeeaf" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>kyoto-lane</strong> — Two people in kimono walking through a stone-paved Kyoto lane. <a href="https://unsplash.com/photos/photo-1493780474015-ba834fd0ce2f" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>shinjuku</strong> — Shinjuku street at night with bright signs and traffic. <a href="https://unsplash.com/photos/photo-1542051841857-5f90071e7989" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>kyoto-pagoda</strong> — Kyoto pagoda overlooking the city at sunset. <a href="https://unsplash.com/photos/photo-1545569341-9eb8b30979d9" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>osaka-tower</strong> — Shinsekai street in Osaka with Tsutenkaku tower above. <a href="https://unsplash.com/photos/photo-1590559899731-a382839e5549" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>yasaka</strong> — Yasaka pagoda at the end of a lantern-lit Kyoto street. <a href="https://unsplash.com/photos/photo-1493976040374-85c8e12f0c0e" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>torii-tunnel</strong> — Vermilion torii gates forming a tunnel at Fushimi Inari. <a href="https://unsplash.com/photos/photo-1478436127897-769e1b3f0f36" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>torii-path</strong> — A quiet forest path lined with small torii gates. <a href="https://unsplash.com/photos/photo-1601823984263-b87b59798b70" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>art-lanterns</strong> — A dark gallery filled with suspended glowing lanterns. <a href="https://unsplash.com/photos/photo-1554797589-7241bb691973" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>ramen</strong> — A bowl of ramen with egg and chopsticks on a wooden table. <a href="https://unsplash.com/photos/photo-1569718212165-3a8278d5f624" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>sakura</strong> — A tunnel of cherry blossoms lit at night. <a href="https://unsplash.com/photos/photo-1524413840807-0c3cb6fa808d" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>shotengai</strong> — A neighbourhood shopfront in Japan with signs and bicycles. <a href="https://unsplash.com/photos/photo-1480796927426-f609979314bd" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>fuji-pagoda</strong> — Chureito Pagoda with Mount Fuji in the distance. <a href="https://unsplash.com/photos/photo-1528164344705-47542687000d" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>fuji-water</strong> — Mount Fuji reflected across still water. <a href="https://unsplash.com/photos/photo-1570459027562-4a916cc6113f" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>lantern-alley</strong> — A narrow night alley with a red paper lantern and signs. <a href="https://unsplash.com/photos/photo-1528360983277-13d401cdc186" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>tokyo-night</strong> — Tokyo at night seen from above, streets glowing. <a href="https://unsplash.com/photos/photo-1493514789931-586cb221d7a7" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>tokyo-tower</strong> — Tokyo Tower at sunset reflected in the water. <a href="https://unsplash.com/photos/photo-1536098561742-ca998e48cbcc" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>sushi</strong> — A platter of sushi on a dark restaurant table. <a href="https://unsplash.com/photos/photo-1554502078-ef0fc409efce" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>cherry</strong> — Close-up of pale cherry blossoms against a blue sky. <a href="https://unsplash.com/photos/photo-1522383225653-ed111181a951" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>tokyo-day</strong> — Tokyo skyline in daylight under a blue sky. <a href="https://unsplash.com/photos/photo-1531219572328-a0171b4448a3" rel="noopener" target="_blank">Unsplash</a>.</li><li><strong>hibiscus</strong> — Mount Fuji framed by pink cherry blossoms. <a href="https://unsplash.com/photos/photo-1490806843957-31f4c9a91c65" rel="noopener" target="_blank">Unsplash</a>.</li></ul>
+          <h2>Photography — Wikimedia Commons</h2>
+          <p>39 regional and seasonal photographs were downloaded from Wikimedia Commons for the expanded atlas. Each file page lists the author, licence and any conditions. If you reuse these images, follow the licence on the file page, not this summary.</p>
+          <ul><li><strong>hokkaido-shiretoko</strong> — The forested Shiretoko coast in Hokkaido. <a href="https://commons.wikimedia.org/wiki/File%3A140829%20Track%20Near%20Furepe%20Falls%20Shiretoko%20Hokkaido%20Japan00s3.jpg" rel="noopener" target="_blank">File:140829 Track Near Furepe Falls Shiretoko Hokkaido Japan00s3.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>hokkaido-daisetsuzan</strong> — Mount Asahidake reflected in a pond in Daisetsuzan. <a href="https://commons.wikimedia.org/wiki/File%3A%E5%A7%BF%E8%A6%8B%E3%81%AE%E6%B1%A0%E3%81%8B%E3%82%89%E3%81%AE%E6%97%AD%E5%B2%B3.jpg" rel="noopener" target="_blank">File:姿見の池からの旭岳.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>hokkaido-furano</strong> — Rows of lavender in bloom in Furano, Hokkaido. <a href="https://commons.wikimedia.org/wiki/File%3ALavender%20fields%2C%20Furano%20%2848254611081%29.jpg" rel="noopener" target="_blank">File:Lavender fields, Furano (48254611081).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>hokkaido-sapporo</strong> — Sapporo skyline beneath the mountains. <a href="https://commons.wikimedia.org/wiki/File%3ASapporoCity%20Skylines2020.jpg" rel="noopener" target="_blank">File:SapporoCity Skylines2020.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>tohoku-ginzan</strong> — Lantern-lit ryokan facades along the Ginzan Onsen river. <a href="https://commons.wikimedia.org/wiki/File%3A%E9%8A%80%E5%B1%B1%E6%B8%A9%E6%B3%89%20Ginzan%20Onsen%20%287809473788%29.jpg" rel="noopener" target="_blank">File:銀山温泉 Ginzan Onsen (7809473788).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>tohoku-hirosaki</strong> — Hirosaki Castle surrounded by cherry blossoms. <a href="https://commons.wikimedia.org/wiki/File%3AHirosaki-castle%20Aomori%20with%20Sakura%20blossoms.jpg" rel="noopener" target="_blank">File:Hirosaki-castle Aomori with Sakura blossoms.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>tohoku-matsushima</strong> — Pine-covered islands in Matsushima Bay. <a href="https://commons.wikimedia.org/wiki/File%3A211030%20Kameshima%20Matsushima%20Miyagi%20pref%20Japan01n.jpg" rel="noopener" target="_blank">File:211030 Kameshima Matsushima Miyagi pref Japan01n.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kanto-nikko</strong> — The richly carved Yomeimon Gate at Nikko Toshogu. <a href="https://commons.wikimedia.org/wiki/File%3ANikko%20Toshogu%20Yomeimon%20Gate%202024.jpg" rel="noopener" target="_blank">File:Nikko Toshogu Yomeimon Gate 2024.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kanto-hakone</strong> — The lakeside torii of Hakone Shrine. <a href="https://commons.wikimedia.org/wiki/File%3AHakonejinja%20-01.jpg" rel="noopener" target="_blank">File:Hakonejinja -01.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kanto-tokyo</strong> — Tokyo Tower and the Minato skyline at night. <a href="https://commons.wikimedia.org/wiki/File%3AMinato%20City%2C%20Tokyo%2C%20Japan%20%28Night%29.jpg" rel="noopener" target="_blank">File:Minato City, Tokyo, Japan (Night).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>chubu-shirakawago</strong> — Gassho-zukuri farmhouses in autumn at Shirakawa-go. <a href="https://commons.wikimedia.org/wiki/File%3A2024-10-25%20Shirakawa-go%201.jpg" rel="noopener" target="_blank">File:2024-10-25 Shirakawa-go 1.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>chubu-kamikochi</strong> — The clear Azusa River running through Kamikochi. <a href="https://commons.wikimedia.org/wiki/File%3AKamikochi%20-%20Kamikochi6529.jpg" rel="noopener" target="_blank">File:Kamikochi - Kamikochi6529.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>chubu-kenrokuen</strong> — A pond and pines in Kenroku-en garden, Kanazawa. <a href="https://commons.wikimedia.org/wiki/File%3A20190705%20Kenroku-en-5.jpg" rel="noopener" target="_blank">File:20190705 Kenroku-en-5.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>chubu-takayama</strong> — Timber houses and sake breweries in Takayama old town. <a href="https://commons.wikimedia.org/wiki/File%3ATakayama%27s%20Early%20Winter%20Welcome%20%28NE%29.jpg" rel="noopener" target="_blank">File:Takayama&#x27;s Early Winter Welcome (NE).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kansai-kyoto</strong> — Kiyomizu-dera temple above a sea of autumn leaves. <a href="https://commons.wikimedia.org/wiki/File%3AKiyomizu-dera%2C%20Kyoto%2C%20November%202016%20-01.jpg" rel="noopener" target="_blank">File:Kiyomizu-dera, Kyoto, November 2016 -01.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kansai-nara</strong> — A deer standing between the trees of Nara Park. <a href="https://commons.wikimedia.org/wiki/File%3A20190121%20Nara%20deer-3.jpg" rel="noopener" target="_blank">File:20190121 Nara deer-3.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kansai-osaka</strong> — Neon signs reflected in the Dotonbori canal at night. <a href="https://commons.wikimedia.org/wiki/File%3AOsaka%20Dotonbori%20yoru.jpg" rel="noopener" target="_blank">File:Osaka Dotonbori yoru.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>chugoku-miyajima</strong> — The floating torii gate of Itsukushima Shrine, Miyajima. <a href="https://commons.wikimedia.org/wiki/File%3AItsukushima%20Shrine%20Torii%20Gate%20%2813890465459%29.jpg" rel="noopener" target="_blank">File:Itsukushima Shrine Torii Gate (13890465459).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>shikoku-iya</strong> — Forested ridges of the Iya Valley seen from above. <a href="https://commons.wikimedia.org/wiki/File%3AIya%20Valley%20seen%20from%20the%20Iya%20Valley%20Observatory%20001.jpg" rel="noopener" target="_blank">File:Iya Valley seen from the Iya Valley Observatory 001.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>shikoku-naoshima</strong> — A small torii gate on the shore of Naoshima. <a href="https://commons.wikimedia.org/wiki/File%3ABeachside%20Torii%2C%20Naoshima.jpg" rel="noopener" target="_blank">File:Beachside Torii, Naoshima.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kyushu-kurokawa</strong> — Warm lights along the river in Kurokawa Onsen. <a href="https://commons.wikimedia.org/wiki/File%3AKurokawa-Onsen%20Light-up.jpg" rel="noopener" target="_blank">File:Kurokawa-Onsen Light-up.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kyushu-aso</strong> — The volcanic caldera of Mount Aso. <a href="https://commons.wikimedia.org/wiki/File%3AMount%20Aso%20from%20Aso%20Volcano%20Museum.jpg" rel="noopener" target="_blank">File:Mount Aso from Aso Volcano Museum.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>okinawa-kerama</strong> — Turquoise water and white sand in the Kerama Islands. <a href="https://commons.wikimedia.org/wiki/File%3AOkinawa%20kerama%20islands.jpg" rel="noopener" target="_blank">File:Okinawa kerama islands.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>season-spring</strong> — Mount Fuji framed by cherry blossoms in spring. <a href="https://commons.wikimedia.org/wiki/File%3AMount%20Fuji%20April%20Cherry%20Blossom.jpg" rel="noopener" target="_blank">File:Mount Fuji April Cherry Blossom.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>season-summer</strong> — Fireworks over a Japanese summer festival. <a href="https://commons.wikimedia.org/wiki/File%3AKouno%20Summer%20Festival%20Fireworks%202019.jpg" rel="noopener" target="_blank">File:Kouno Summer Festival Fireworks 2019.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>season-autumn</strong> — Maple leaves around Kiyomizu-dera in autumn. <a href="https://commons.wikimedia.org/wiki/File%3AAutumn%20Leaves%20in%20Kiyomizudera%20Temple%202.JPG" rel="noopener" target="_blank">File:Autumn Leaves in Kiyomizudera Temple 2.JPG</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>season-winter</strong> — Shirakawa-go&#x27;s thatched houses under deep winter snow. <a href="https://commons.wikimedia.org/wiki/File%3AShirakawa-go%2020170202.jpg" rel="noopener" target="_blank">File:Shirakawa-go 20170202.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>experience-onsen</strong> — A steaming outdoor onsen surrounded by forest. <a href="https://commons.wikimedia.org/wiki/File%3ATsurunoyu%20onsen%20rotenburo2.JPG" rel="noopener" target="_blank">File:Tsurunoyu onsen rotenburo2.JPG</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>experience-garden</strong> — A stone bridge in Kenroku-en beneath cherry blossoms. <a href="https://commons.wikimedia.org/wiki/File%3AKenroku-en%20Gankobashi%20under%20blooming%20sakura.jpg" rel="noopener" target="_blank">File:Kenroku-en Gankobashi under blooming sakura.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>experience-anime</strong> — Akihabara&#x27;s glowing arcades at night. <a href="https://commons.wikimedia.org/wiki/File%3AAkihabara%20Night.jpg" rel="noopener" target="_blank">File:Akihabara Night.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>experience-hiking</strong> — Hikers on a ridge in the Northern Japan Alps. <a href="https://commons.wikimedia.org/wiki/File%3AJapan%20Northern%20Alps%20Hiking%20%2853618478118%29.jpg" rel="noopener" target="_blank">File:Japan Northern Alps Hiking (53618478118).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>experience-castle</strong> — The white keep of Himeji Castle. <a href="https://commons.wikimedia.org/wiki/File%3AHimeji%20castle%20in%20may%202015.jpg" rel="noopener" target="_blank">File:Himeji castle in may 2015.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>experience-flowers</strong> — A hill of blue nemophila flowers at Hitachi Seaside Park. <a href="https://commons.wikimedia.org/wiki/File%3ANemophila%20flower%20fields%20%2851847121931%29.jpg" rel="noopener" target="_blank">File:Nemophila flower fields (51847121931).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>experience-temple</strong> — The golden pavilion reflected in its pond, Kyoto. <a href="https://commons.wikimedia.org/wiki/File%3AKinkakuji%20Temple%20%28Golden%20Pavilion%29%20%2813547766763%29.jpg" rel="noopener" target="_blank">File:Kinkakuji Temple (Golden Pavilion) (13547766763).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>experience-shopping</strong> — Nakamise shopping street leading to Senso-ji. <a href="https://commons.wikimedia.org/wiki/File%3AAsakusa%20Nakamise%202021-12%20ac.jpg" rel="noopener" target="_blank">File:Asakusa Nakamise 2021-12 ac.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>sapporo-snow</strong> — A huge snow sculpture at the Sapporo Snow Festival. <a href="https://commons.wikimedia.org/wiki/File%3ASapporo%20Snow%20Festival%202025%20%288846078%29.jpg" rel="noopener" target="_blank">File:Sapporo Snow Festival 2025 (8846078).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>takachiho-gorge</strong> — The basalt cliffs and waterfall of Takachiho Gorge. <a href="https://commons.wikimedia.org/wiki/File%3ATakachiho%20Gorge%20%2852133238863%29.jpg" rel="noopener" target="_blank">File:Takachiho Gorge (52133238863).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>fukuoka-yatai</strong> — Food stalls along the Naka River in Fukuoka. <a href="https://commons.wikimedia.org/wiki/File%3AYatai%20beside%20Naka-gawa%2C%20Fukuoka%2C%20Japan%20-%2020110525-01.jpg" rel="noopener" target="_blank">File:Yatai beside Naka-gawa, Fukuoka, Japan - 20110525-01.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>okinawa-manza</strong> — Manza Beach on the Okinawan coast from Cape Manzamo. <a href="https://commons.wikimedia.org/wiki/File%3AANA%20InterContinental%20Manza%20Beach%20Resort%20from%20Cape%20Manzamo.JPG" rel="noopener" target="_blank">File:ANA InterContinental Manza Beach Resort from Cape Manzamo.JPG</a> · Wikimedia Commons; author and licence are listed on the file page.</li></ul>
+          <h3>Destination guides</h3>
+          <p>37 additional photographs give the priority guide pages their own images. All 69 priority guides now resolve to a distinct file rather than sharing a regional banner. The same licence note applies.</p>
+          <ul><li><strong>hokkaido-akan</strong> — The blue water of Lake Mashu seen from its wooded rim. <a href="https://commons.wikimedia.org/wiki/File%3AMashu%20Lake%20%2852357155626%29.jpg" rel="noopener" target="_blank">File:Mashu Lake (52357155626).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>hokkaido-hakodate</strong> — Hakodate&#x27;s harbour lights seen from Mount Hakodate at night. <a href="https://commons.wikimedia.org/wiki/File%3AViews%20from%20Mount%20Hakodate%20at%20night%2020140806-1.jpg" rel="noopener" target="_blank">File:Views from Mount Hakodate at night 20140806-1.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>hokkaido-otaru</strong> — Warehouses and lamplight along the Otaru Canal. <a href="https://commons.wikimedia.org/wiki/File%3AOtaru%20Canal%20HDR1.jpg" rel="noopener" target="_blank">File:Otaru Canal HDR1.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>tohoku-yamadera</strong> — The temple halls of Risshaku-ji on the cliff at Yamadera. <a href="https://commons.wikimedia.org/wiki/File%3A211029%20Risshaku-ji%20Yamagata%20Yamagata%20pref%20Japan65s3.jpg" rel="noopener" target="_blank">File:211029 Risshaku-ji Yamagata Yamagata pref Japan65s3.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>tohoku-dewa</strong> — The five-storey pagoda on Mount Haguro at Dewa Sanzan. <a href="https://commons.wikimedia.org/wiki/File%3AMt%20Haguro%20Five-storied%20Pagoda%20%2851843219816%29.jpg" rel="noopener" target="_blank">File:Mt Haguro Five-storied Pagoda (51843219816).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>tohoku-zao</strong> — The emerald crater lake of Okama on Mount Zao. <a href="https://commons.wikimedia.org/wiki/File%3AOkama%20crater%20lake%2C%20Mt.%20Zao%2C%20Tohoku%20region%2C%20Japan%20%28north%20facing%20view%29.jpg" rel="noopener" target="_blank">File:Okama crater lake, Mt. Zao, Tohoku region, Japan (north facing view).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>tohoku-sendai</strong> — Sendai&#x27;s skyline and the Hirose River from Hyojogawara Bridge. <a href="https://commons.wikimedia.org/wiki/File%3ASendai%20skyline%20and%20Hirose%20River%20from%20Hyojogawara%20Bridge.jpg" rel="noopener" target="_blank">File:Sendai skyline and Hirose River from Hyojogawara Bridge.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>tohoku-hiraizumi</strong> — The gold-leafed Konjikido pavilion at Chuson-ji, Hiraizumi. <a href="https://commons.wikimedia.org/wiki/File%3AKonjikido%20%28Chusonji%29%2001.jpg" rel="noopener" target="_blank">File:Konjikido (Chusonji) 01.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kanto-kamakura</strong> — The Great Buddha of Kotoku-in temple in Kamakura. <a href="https://commons.wikimedia.org/wiki/File%3AKamakura%20Daibutsu%2020170210.jpg" rel="noopener" target="_blank">File:Kamakura Daibutsu 20170210.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kanto-yokohama</strong> — The Minato Mirai waterfront and ferris wheel in Yokohama. <a href="https://commons.wikimedia.org/wiki/File%3AMinato%20Mirai.jpg" rel="noopener" target="_blank">File:Minato Mirai.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kanto-kawagoe</strong> — Clay-walled kurazukuri warehouses on Kawagoe&#x27;s old merchant street. <a href="https://commons.wikimedia.org/wiki/File%3AKurazukuri%20Street%20in%20Little%20Edo.jpg" rel="noopener" target="_blank">File:Kurazukuri Street in Little Edo.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>chubu-matsumoto</strong> — The black-and-white keep of Matsumoto Castle. <a href="https://commons.wikimedia.org/wiki/File%3AMatsumoto%20Castle05s5s4592.jpg" rel="noopener" target="_blank">File:Matsumoto Castle05s5s4592.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>chugoku-kurashiki</strong> — Willows and white warehouses along the Kurashiki canal. <a href="https://commons.wikimedia.org/wiki/File%3AKurashiki%20Bikan%20historical%20quarter%2020190324.jpg" rel="noopener" target="_blank">File:Kurashiki Bikan historical quarter 20190324.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>chugoku-hiroshima</strong> — The Atomic Bomb Dome beside the Motoyasu River in Hiroshima. <a href="https://commons.wikimedia.org/wiki/File%3AAtomic%20Bomb%20Dome%20and%20Motoyaso%20River%2C%20Hiroshima%2C%20Northwest%20view%2020190417%201.jpg" rel="noopener" target="_blank">File:Atomic Bomb Dome and Motoyaso River, Hiroshima, Northwest view 20190417 1.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>chugoku-iwakuni</strong> — The five-arched Kintai Bridge at Iwakuni. <a href="https://commons.wikimedia.org/wiki/File%3A20100724%20Iwakuni%205235.jpg" rel="noopener" target="_blank">File:20100724 Iwakuni 5235.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>chugoku-izumo</strong> — The great worship hall of Izumo Taisha. <a href="https://commons.wikimedia.org/wiki/File%3AHaiden%20of%20Izumo-taisha-1.JPG" rel="noopener" target="_blank">File:Haiden of Izumo-taisha-1.JPG</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>chugoku-matsue</strong> — Matsue Castle rising above its moat and trees. <a href="https://commons.wikimedia.org/wiki/File%3AMatsue%20castle01bs4592.jpg" rel="noopener" target="_blank">File:Matsue castle01bs4592.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kansai-koyasan</strong> — Stone lanterns and cedars along the Okunoin cemetery at Koyasan. <a href="https://commons.wikimedia.org/wiki/File%3AKoyasan%20Okunoin%20Rosoku01.jpg" rel="noopener" target="_blank">File:Koyasan Okunoin Rosoku01.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kansai-kumano</strong> — The pagoda and falls of Nachi Taisha on the Kumano pilgrimage. <a href="https://commons.wikimedia.org/wiki/File%3AKumano%20Nachi%20Taisha%20201908-2.jpg" rel="noopener" target="_blank">File:Kumano Nachi Taisha 201908-2.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kansai-uji</strong> — The Phoenix Hall of Byodo-in reflected in its pond at Uji. <a href="https://commons.wikimedia.org/wiki/File%3AByodoin%20Phoenix%20Hall%20Uji%202009.jpg" rel="noopener" target="_blank">File:Byodoin Phoenix Hall Uji 2009.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>chugoku-onomichi</strong> — Onomichi&#x27;s hillside houses and harbour seen from above. <a href="https://commons.wikimedia.org/wiki/File%3AOnomichi%20city%20huukei.jpg" rel="noopener" target="_blank">File:Onomichi city huukei.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>shikoku-kotohira</strong> — The stone steps and shrine buildings of Kotohira-gu. <a href="https://commons.wikimedia.org/wiki/File%3AKotohira-gu01s.jpg" rel="noopener" target="_blank">File:Kotohira-gu01s.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>shikoku-naruto</strong> — Whirlpools churning in the Naruto Strait. <a href="https://commons.wikimedia.org/wiki/File%3ANaruto%20whirlpools%2020170609-3.jpg" rel="noopener" target="_blank">File:Naruto whirlpools 20170609-3.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>chugoku-tottori</strong> — Rippled sand and wind patterns at the Tottori Sand Dunes. <a href="https://commons.wikimedia.org/wiki/File%3ATottori%20Sand%20Dunes%2020170128-8.jpg" rel="noopener" target="_blank">File:Tottori Sand Dunes 20170128-8.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kyushu-kagoshima</strong> — Sakurajima&#x27;s volcano across the bay at sunrise, Kagoshima. <a href="https://commons.wikimedia.org/wiki/File%3A2025-09-08%20Sakurajima%20Sunrise.jpg" rel="noopener" target="_blank">File:2025-09-08 Sakurajima Sunrise.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kyushu-nagasaki</strong> — Nagasaki&#x27;s harbour and hills seen from Mount Inasa. <a href="https://commons.wikimedia.org/wiki/File%3ANagasaki%20City%20view%20from%20Mt%20Inasa02s5.jpg" rel="noopener" target="_blank">File:Nagasaki City view from Mt Inasa02s5.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>okinawa-yaeyama</strong> — Turquoise water and green islets in Kabira Bay, Ishigaki. <a href="https://commons.wikimedia.org/wiki/File%3AKabira%20Bay%20Ishigaki%20Island40bs3s4592.jpg" rel="noopener" target="_blank">File:Kabira Bay Ishigaki Island40bs3s4592.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>okinawa-miyako</strong> — White sand and pale water at Yonaha Maehama Beach, Miyako. <a href="https://commons.wikimedia.org/wiki/File%3A202408%20Yonaha%20Maehama%20Beach%20around%2011%20o%27clock%20in%20summer%20%28JK-DSC0765%29.jpg" rel="noopener" target="_blank">File:202408 Yonaha Maehama Beach around 11 o&#x27;clock in summer (JK-DSC0765).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>okinawa-kume</strong> — The long white sandbar of Hatenohama off Kume Island. <a href="https://commons.wikimedia.org/wiki/File%3AOkinawa-kumejima%20Hatenohama%20Beach-xl.jpg" rel="noopener" target="_blank">File:Okinawa-kumejima Hatenohama Beach-xl.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kanto-kusatsu</strong> — Steam rising from the Yubatake hot-spring field at Kusatsu. <a href="https://commons.wikimedia.org/wiki/File%3A251130%20Yubatake%2C%20Kusatsu%2010.jpg" rel="noopener" target="_blank">File:251130 Yubatake, Kusatsu 10.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kansai-kinosaki</strong> — Willows and lanterns along the canal in Kinosaki Onsen. <a href="https://commons.wikimedia.org/wiki/File%3AKinosaki%20onsen%20Kita-yanagi%20street.jpg" rel="noopener" target="_blank">File:Kinosaki onsen Kita-yanagi street.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kyushu-yufuin</strong> — Mount Yufudake above the main street in front of Yufuin Station. <a href="https://commons.wikimedia.org/wiki/File%3AMount%20Yufudake%20and%20Yufumi-dori%20Street%20in%20front%20of%20Yufuin%20Station.jpg" rel="noopener" target="_blank">File:Mount Yufudake and Yufumi-dori Street in front of Yufuin Station.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>shikoku-kochi</strong> — The keep of Kochi Castle above the city. <a href="https://commons.wikimedia.org/wiki/File%3AKochi%20Castle08s3872.jpg" rel="noopener" target="_blank">File:Kochi Castle08s3872.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>shikoku-uchiko</strong> — A white-walled merchant house on the Yokaichi street in Uchiko. <a href="https://commons.wikimedia.org/wiki/File%3ATraditional%20house%20in%20Yokaichi%20%286453957847%29.jpg" rel="noopener" target="_blank">File:Traditional house in Yokaichi (6453957847).jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>kanto-oze</strong> — Mount Shibutsu rising above the Oze wetlands. <a href="https://commons.wikimedia.org/wiki/File%3AMt.Shibutsu%2016.jpg" rel="noopener" target="_blank">File:Mt.Shibutsu 16.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>chubu-hakuba</strong> — A walking path through the green slopes of Happo, Hakuba. <a href="https://commons.wikimedia.org/wiki/File%3ANature%20paths%20Happo%2C%20Hakuba%2C%20Nagano%20Prefecture.jpg" rel="noopener" target="_blank">File:Nature paths Happo, Hakuba, Nagano Prefecture.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li><li><strong>shikoku-matsuyama</strong> — The hilltop keep of Matsuyama Castle. <a href="https://commons.wikimedia.org/wiki/File%3AMatsuyama%20Castle%20Main.jpg" rel="noopener" target="_blank">File:Matsuyama Castle Main.jpg</a> · Wikimedia Commons; author and licence are listed on the file page.</li></ul>
+          <h2>Typography</h2>
+          <ul>
+            <li><strong>Fraunces</strong> — Undercase Type, SIL Open Font License 1.1. Variable and italic files bundled locally and in the Figma delivery folder.</li>
+            <li><strong>Plus Jakarta Sans</strong> — Tokotype, SIL Open Font License 1.1. Variable file bundled locally.</li>
+            <li><strong>IBM Plex Mono</strong> — IBM, SIL Open Font License 1.1. Used for labels and metadata.</li>
+          </ul>
+          <h2>Icons</h2>
+          <p>The interface icons are from the Solar icon set, accessed via Iconify. Brand marks, map pins and the wordmark are original SVG drawings created for this project. Brand files live in <code>site/assets/brand/</code>.</p>
+          <h2>Code and libraries</h2>
+          <ul>
+            <li><strong>Leaflet 1.9.4</strong> — BSD-2-Clause. Local vendor copy.</li>
+            <li><strong>Leaflet.markercluster 1.5.3</strong> — MIT. Local vendor copy.</li>
+            <li><strong>GSAP 3.12.5 + ScrollTrigger</strong> — GreenSock standard licence. Local vendor copy; no charge for this non-commercial portfolio use.</li>
+            <li><strong>Lenis 1.1.14</strong> — MIT. Local vendor copy.</li>
+            <li>All other HTML, CSS and JavaScript was written for this project.</li>
+          </ul>
+          <h2>Map data and geocoding</h2>
+          <p>Map tiles and data are © OpenStreetMap contributors, available under the Open Database Licence. Tile requests need an internet connection; all other assets are local. Destination coordinates were geocoded at build time with Photon and manually corrected where needed. Positions are approximate and should not be used for navigation.</p>
+          <h2>Editorial content</h2>
+          <p>Destination descriptions, journal pieces, news pages and reviews were written for this portfolio project. Reviews are sample content and are labelled as such. The site is not affiliated with any tourism board, railway company, ryokan or sumo association.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer site-footer--atelier">
+    <div class="container container--wide">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <img class="site-footer__logo" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours" width="200" height="72">
+          <p>A small travel atelier for Japan: nine regions, 209 mapped places and field guides written like a friend lives there. Independent, unhurried, and allergic to tour buses.</p>
+          <div class="site-footer__newsletter">
+            <span class="mono">Postcards, monthly</span>
+            <form data-newsletter novalidate>
+              <label class="sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" type="email" name="email" placeholder="you@example.com" required>
+              <button type="submit">Join</button>
+            </form>
+            <span class="newsletter-form__status" data-newsletter-status role="status"></span>
+          </div>
+          <a class="link-arrow link-arrow--light" href="mailto:hello@kurokitours.com">hello@kurokitours.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <div class="footer-links">
+            <a href="destinations.html">All destinations</a>
+            <a href="interests.html">Experiences</a>
+            <a href="interests.html">Temples &amp; shrines</a>
+            <a href="mapa.html">Interactive map</a>
+            <a href="seasonal.html">Seasons</a>
+          </div>
+        </div>
+        <div>
+          <h2>Plan</h2>
+          <div class="footer-links">
+            <a href="plan-before-you-go.html">Before you go</a>
+            <a href="plan-itineraries.html">Itineraries</a>
+            <a href="plan-transport.html">Getting around</a>
+            <a href="plan-stay.html">Where to stay</a>
+            <a href="pacotes.html">Routes &amp; prices</a>
+          </div>
+        </div>
+        <div>
+          <h2>Journal</h2>
+          <div class="footer-links">
+            <a href="journal.html">All field notes</a>
+            <a href="series-recovery-reports.html">3.11 Recovery Reports</a>
+            <a href="series-wild-japan.html">Wild Japan</a>
+            <a href="news.html">Travel news</a>
+            <a href="forum.html">The forum</a>
+          </div>
+        </div>
+        <div>
+          <h2>Studio</h2>
+          <div class="footer-links">
+            <a href="sobre.html">About Kuroki</a>
+            <a href="contacto.html">Contact</a>
+            <a href="newsletter.html">Postcards</a>
+            <a href="advertise.html">Advertise</a>
+            <a href="careers.html">Careers</a>
+            <a href="admin.html">Admin demo</a>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> Kuroki Tours. Concept travel project, not a live booking service. Prices are indicative. Photography: Unsplash and Wikimedia Commons (see <a href="credits.html">credits</a>). Reviews are sample editorial content. Map data © OpenStreetMap contributors; map tiles need an internet connection.</p>
+        <p><a href="privacy.html">Privacy &amp; terms</a> · <a href="404.html">Not found?</a> · No cookies, no trackers, no group flag.</p>
+      </div>
+      <div class="site-footer__word" aria-hidden="true">KUROKI</div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

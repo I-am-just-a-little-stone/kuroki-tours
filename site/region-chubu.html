@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chubu — destinations, field guides and map | Kuroki Tours</title>
+  <meta name="description" content="43 places in Chubu, Japan: 8 full field guides, a searchable atlas and an interactive map. The Alps, old post towns, thatched villages and the Fuji five lakes. Chubu is the country&#x27;s high table: dramat">
+  <meta property="og:title" content="Chubu — destinations, field guides and map | Kuroki Tours">
+  <meta property="og:description" content="43 places in Chubu, Japan: 8 full field guides, a searchable atlas and an interactive map. The Alps, old post towns, thatched villages and the Fuji five lakes. Chubu is the country&#x27;s high table: dramat">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/chubu-shirakawago-1600.jpg">
+  <meta name="theme-color" content="#0B1B2B">
+  <link rel="icon" href="assets/brand/kuroki-favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/chubu-shirakawago-1600.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/premium.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/vendor/leaflet.css">
+  <link rel="stylesheet" href="assets/vendor/MarkerCluster.css">
+  <link rel="stylesheet" href="assets/vendor/MarkerCluster.Default.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var stored = localStorage.getItem('kuroki.season');
+        var season = stored ? JSON.parse(stored) : null;
+        var month = new Date().getMonth();
+        var auto = month >= 2 && month <= 4 ? 'spring' : month >= 5 && month <= 7 ? 'summer' : month >= 8 && month <= 10 ? 'autumn' : 'winter';
+        root.setAttribute('data-season', ['spring', 'summer', 'autumn', 'winter'].indexOf(season) !== -1 ? season : auto);
+      } catch (error) {
+        root.setAttribute('data-season', 'winter');
+      }
+    })();
+  </script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header site-header--atelier " data-header>
+    <div class="site-header__inner container container--wide">
+      <a class="brand" href="index.html" aria-label="Kuroki Tours — home">
+        <img class="brand__logo brand__logo--light" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours">
+        <img class="brand__logo brand__logo--dark" src="assets/brand/kuroki-logo-horizontal.svg" alt="" aria-hidden="true">
+      </a>
+      <nav class="main-nav main-nav--wide" aria-label="Primary">
+        <button class="nav-button" type="button" aria-expanded="false" aria-controls="mega-destinations" data-mega-toggle>
+          Destinations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <a href="interests.html">Experiences</a><a href="plan.html">Plan</a><a href="journal.html">Journal</a><a href="seasonal.html">Seasons</a><a href="mapa.html">Map</a><a href="sobre.html">Studio</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="season-chip" href="seasonal.html" data-season-chip><i></i><span data-season-label>Winter 2026/27</span></a>
+        <a class="btn btn--small btn--light" href="contacto.html">
+          Plan a trip <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mega-menu" id="mega-destinations" data-mega aria-hidden="true">
+    <div class="mega-menu__inner container container--wide">
+      <div class="mega-menu__intro">
+        <span class="eyebrow">209 places · 9 regions</span>
+        <h2>One country, edited properly.</h2>
+        <p>Regional field guides, mapped places and routes that leave room for the weather to change your mind.</p>
+        <a class="link-arrow" href="destinations.html">Open the destination atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="mega-regions">
+        <a href="region-hokkaido.html"><span>Hokkaido</span><span>20</span></a><a href="region-tohoku.html"><span>Tohoku</span><span>28</span></a><a href="region-kanto.html"><span>Kanto</span><span>26</span></a><a href="region-chubu.html"><span>Chubu</span><span>43</span></a><a href="region-kansai.html"><span>Kansai</span><span>20</span></a><a href="region-chugoku.html"><span>Chugoku</span><span>20</span></a><a href="region-shikoku.html"><span>Shikoku</span><span>13</span></a><a href="region-kyushu.html"><span>Kyushu</span><span>34</span></a><a href="region-okinawa.html"><span>Okinawa</span><span>05</span></a>
+      </div>
+      <aside class="mega-menu__aside">
+        <h3>Start with</h3>
+        <a href="mapa.html">The interactive map</a>
+        <a href="interests.html">Experiences</a>
+        <a href="plan.html">Plan your trip</a>
+        <a href="journal.html">The journal</a>
+        <a href="seasonal.html">Seasonal guide</a>
+        <a href="pacotes.html">Routes &amp; prices</a>
+        <a class="mega-menu__season" href="seasonal.html"><i></i><span data-season-label>Winter 2026/27</span></a>
+      </aside>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" data-menu>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="destinations.html">Destinations <span>01</span></a>
+      <a href="interests.html">Experiences <span>02</span></a>
+      <a href="plan.html">Plan your trip <span>03</span></a>
+      <a href="journal.html">Journal <span>04</span></a>
+      <a href="seasonal.html">Seasons <span>05</span></a>
+      <a href="mapa.html">The map <span>06</span></a>
+      <a href="sobre.html">Studio <span>07</span></a>
+      <a href="contacto.html">Contact <span>08</span></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <div class="mobile-menu__group">
+        <span class="mobile-menu__group-label">Regions</span>
+        <div class="mobile-menu__regions">
+          <a href="region-hokkaido.html">Hokkaido</a><a href="region-tohoku.html">Tohoku</a><a href="region-kanto.html">Kanto</a><a href="region-chubu.html">Chubu</a><a href="region-kansai.html">Kansai</a><a href="region-chugoku.html">Chugoku</a><a href="region-shikoku.html">Shikoku</a><a href="region-kyushu.html">Kyushu</a><a href="region-okinawa.html">Okinawa</a>
+        </div>
+      </div>
+      <span class="mono">Kuroki Tours — Japan</span>
+      <a href="mailto:hello@kurokitours.com">hello@kurokitours.com</a>
+      <span class="small">One country, nine regions, 209 places worth getting to know.</span>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <section class="region-hero">
+      <div class="region-hero__media"><img src="assets/img/chubu-shirakawago-2400.jpg" srcset="assets/img/chubu-shirakawago-900.jpg 900w, assets/img/chubu-shirakawago-1600.jpg 1600w, assets/img/chubu-shirakawago-2400.jpg 2400w" sizes="100vw" alt="Chubu, Japan" loading="eager" decoding="async" fetchpriority="high"></div>
+      <div class="region-hero__inner container container--wide">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="destinations.html">Japan</a><span aria-hidden="true">/</span><span>Chubu</span></nav>
+        <div class="region-hero__main" style="margin-top:22px;">
+          <div>
+            <h1><span class="jp">中部</span>Chubu</h1>
+          </div>
+          <div class="region-hero__side">
+            <p>The Alps, old post towns, thatched villages and the Fuji five lakes. Chubu is the country&#x27;s high table: dramatic, seasonal and best approached with a little patience.</p>
+            <div class="region-hero__meta">
+              <span>43 places</span><span>8 field guides</span><span>May to November · January for snow</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="region-nav" aria-label="Regions">
+      <div class="region-nav__inner container container--wide"><a href="region-hokkaido.html">Hokkaido</a><a href="region-tohoku.html">Tohoku</a><a href="region-kanto.html">Kanto</a><a href="region-chubu.html" aria-current="page">Chubu</a><a href="region-kansai.html">Kansai</a><a href="region-chugoku.html">Chugoku</a><a href="region-shikoku.html">Shikoku</a><a href="region-kyushu.html">Kyushu</a><a href="region-okinawa.html">Okinawa</a></div>
+    </nav>
+
+    <section class="section">
+      <div class="container">
+        <div class="region-intro">
+          <aside class="region-intro__aside" data-reveal>
+            <span class="eyebrow">The chapter</span>
+            <h2>The middle, at altitude.</h2>
+            <p>The Alps, old post towns, thatched villages and the Fuji five lakes. Chubu is the country&#x27;s high table: dramatic, seasonal and best approached with a little patience.</p>
+            <div class="region-intro__facts">
+              <div><span class="mono">Prefectures</span><strong>9</strong></div>
+              <div><span class="mono">Best months</span><strong>May to November · January for snow</strong></div>
+              <div><span class="mono">Gateways</span><strong style="font-size:1rem;line-height:1.2;">Nagoya (NGO) · Tokyo rail</strong></div>
+              <div><span class="mono">Signature</span><strong style="font-size:1rem;line-height:1.2;">Alps, castles, thatched villages</strong></div>
+            </div>
+          </aside>
+          <div class="region-intro__visual" data-reveal>
+            <img src="assets/img/chubu-shirakawago-2400.jpg" srcset="assets/img/chubu-shirakawago-900.jpg 900w, assets/img/chubu-shirakawago-1600.jpg 1600w, assets/img/chubu-shirakawago-2400.jpg 2400w" sizes="(max-width: 900px) 100vw, 55vw" alt="Chubu, Japan" loading="lazy" decoding="async">
+            <img src="assets/img/experience-hiking-2400.jpg" srcset="assets/img/experience-hiking-900.jpg 900w, assets/img/experience-hiking-1600.jpg 1600w, assets/img/experience-hiking-2400.jpg 2400w" sizes="(max-width: 620px) 40vw, 25vw" alt="Alpine Route" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container">
+        
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">Field guides</span><span class="mono">43 places · 8 guides</span></div>
+        <div class="section-head__body">
+          <h2>8 ways into Chubu.</h2>
+          <p>The full editorial guides for this region, each with a day plan, practical notes and a map pin. The atlas below holds all 43 places.</p>
+          <div class="section-head__actions"><a class="link-arrow" href="#atlas">Jump to the atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+      </div>
+        <div class="dest-grid section-body mt-3">
+        <a class="dest-card" href="dest-mount-fuji.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/fuji-dawn-2400.jpg" srcset="assets/img/fuji-dawn-900.jpg 900w, assets/img/fuji-dawn-1600.jpg 1600w, assets/img/fuji-dawn-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Mount Fuji, Chubu" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Mount Fuji</h3>
+            <p class="dest-card__note">The mountain is not a backdrop; it is the reason half of Japan&#x27;s travel plans exist. We build Fuji days around the weather window, not the other way around.</p>
+            <div class="dest-card__foot">
+              <span>Nature, Hiking</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-alpine-route.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/experience-hiking-2400.jpg" srcset="assets/img/experience-hiking-900.jpg 900w, assets/img/experience-hiking-1600.jpg 1600w, assets/img/experience-hiking-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Alpine Route, Chubu" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Alpine Route</h3>
+            <p class="dest-card__note">A chain of trains, cable cars and trolley buses across the Northern Alps. In spring the snow walls are the draw; in autumn it is the colour and the silence above the clouds.</p>
+            <div class="dest-card__foot">
+              <span>Nature, Hiking</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-shirakawago-and-gokayama.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/chubu-shirakawago-2400.jpg" srcset="assets/img/chubu-shirakawago-900.jpg 900w, assets/img/chubu-shirakawago-1600.jpg 1600w, assets/img/chubu-shirakawago-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Shirakawago and Gokayama, Chubu" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Shirakawago and Gokayama</h3>
+            <p class="dest-card__note">Thatched gassho-zukuri villages folded into a narrow valley. Stay overnight if you can: the day-trippers leave, the houses light up and the valley becomes itself.</p>
+            <div class="dest-card__foot">
+              <span>Culture, Nature</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-kamikochi.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/chubu-kamikochi-2400.jpg" srcset="assets/img/chubu-kamikochi-900.jpg 900w, assets/img/chubu-kamikochi-1600.jpg 1600w, assets/img/chubu-kamikochi-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Kamikochi, Chubu" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Kamikochi</h3>
+            <p class="dest-card__note">A short, spectacular valley of clear water and high peaks, open only from spring to autumn. The path is flat; the scenery is not.</p>
+            <div class="dest-card__foot">
+              <span>Nature, Hiking</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-takayama.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/chubu-takayama-2400.jpg" srcset="assets/img/chubu-takayama-900.jpg 900w, assets/img/chubu-takayama-1600.jpg 1600w, assets/img/chubu-takayama-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Takayama, Chubu" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Takayama</h3>
+            <p class="dest-card__note">A preserved merchant town where the morning market still matters and the sake breweries open their doors in winter. Takayama is a good base for the Alps and a great place to do nothing.</p>
+            <div class="dest-card__foot">
+              <span>City, Food &amp; drink</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-kanazawa.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/chubu-kenrokuen-2400.jpg" srcset="assets/img/chubu-kenrokuen-900.jpg 900w, assets/img/chubu-kenrokuen-1600.jpg 1600w, assets/img/chubu-kenrokuen-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Kanazawa, Chubu" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Kanazawa</h3>
+            <p class="dest-card__note">Gold leaf, samurai lanes, one of Japan&#x27;s great gardens and a seafood market that earns an early alarm. Kanazawa holds its own against any city in the country.</p>
+            <div class="dest-card__foot">
+              <span>City, Gardens</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-matsumoto.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/chubu-matsumoto-2400.jpg" srcset="assets/img/chubu-matsumoto-900.jpg 900w, assets/img/chubu-matsumoto-1600.jpg 1600w, assets/img/chubu-matsumoto-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Matsumoto, Chubu" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Matsumoto</h3>
+            <p class="dest-card__note">A castle town with a black-and-white keep, a mountain backdrop and a slower feel than its size suggests. The castle is a genuine original, not a concrete reconstruction.</p>
+            <div class="dest-card__foot">
+              <span>Castles, City</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-hakuba.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/chubu-hakuba-2400.jpg" srcset="assets/img/chubu-hakuba-900.jpg 900w, assets/img/chubu-hakuba-1600.jpg 1600w, assets/img/chubu-hakuba-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Hakuba, Chubu" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Hakuba</h3>
+            <p class="dest-card__note">A valley of big mountains and serious snow, with hiking in summer and a village that has learned to welcome the world without losing its shape.</p>
+            <div class="dest-card__foot">
+              <span>Nature, Hiking</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a></div>
+      </div>
+    </section>
+
+    <section class="section" id="atlas">
+      <div class="container">
+        
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">The atlas</span><span class="mono">Search · filter · map</span></div>
+        <div class="section-head__body">
+          <h2>All 43 places in Chubu.</h2>
+          <p>Search, filter by mood and open any place on the map. Places with a field guide have their own page; the rest are atlas entries with a pin and a region note.</p>
+          <div class="section-head__actions"><a class="link-arrow" href="destinations.html">The national atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+      </div>
+        <div class="section-body mt-3">
+      <div class="atlas" data-atlas data-atlas-key="chubu" data-atlas-region="chubu">
+        <div class="atlas-toolbar">
+          <label class="atlas-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" placeholder="Search 43 places…" aria-label="Search destinations" data-atlas-search>
+          </label>
+          
+          <div class="atlas-chips" role="group" aria-label="Filter by category"><button class="atlas-chip is-active" type="button" data-atlas-cat="all" aria-pressed="true">All</button><button class="atlas-chip" type="button" data-atlas-cat="onsen" aria-pressed="false">Onsen</button><button class="atlas-chip" type="button" data-atlas-cat="nature" aria-pressed="false">Nature</button><button class="atlas-chip" type="button" data-atlas-cat="culture" aria-pressed="false">Culture</button><button class="atlas-chip" type="button" data-atlas-cat="food" aria-pressed="false">Food</button><button class="atlas-chip" type="button" data-atlas-cat="city" aria-pressed="false">City</button></div>
+          <span class="atlas-count" data-atlas-count data-total="43">43 places</span>
+        </div>
+        <div class="atlas-list" data-atlas-list>
+          
+          <a class="atlas-row" href="dest-mount-fuji.html" data-name="mount fuji" data-region="chubu" data-cat="nature" data-tags="nature hiking">
+            <span class="atlas-row__idx">001</span>
+            <span class="atlas-row__main">
+              <strong>Mount Fuji</strong>
+              <span>Nature · Hiking</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-alpine-route.html" data-name="alpine route" data-region="chubu" data-cat="nature" data-tags="nature hiking">
+            <span class="atlas-row__idx">002</span>
+            <span class="atlas-row__main">
+              <strong>Alpine Route</strong>
+              <span>Nature · Hiking</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-shirakawago-and-gokayama.html" data-name="shirakawago and gokayama" data-region="chubu" data-cat="culture" data-tags="culture nature">
+            <span class="atlas-row__idx">003</span>
+            <span class="atlas-row__main">
+              <strong>Shirakawago and Gokayama</strong>
+              <span>Culture · Nature</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-kamikochi.html" data-name="kamikochi" data-region="chubu" data-cat="nature" data-tags="nature hiking">
+            <span class="atlas-row__idx">004</span>
+            <span class="atlas-row__main">
+              <strong>Kamikochi</strong>
+              <span>Nature · Hiking</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-takayama.html" data-name="takayama" data-region="chubu" data-cat="food" data-tags="city food shopping">
+            <span class="atlas-row__idx">005</span>
+            <span class="atlas-row__main">
+              <strong>Takayama</strong>
+              <span>City · Food &amp; drink · Shopping</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-kanazawa.html" data-name="kanazawa" data-region="chubu" data-cat="culture" data-tags="city garden food shopping">
+            <span class="atlas-row__idx">006</span>
+            <span class="atlas-row__main">
+              <strong>Kanazawa</strong>
+              <span>City · Gardens · Food &amp; drink</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-matsumoto.html" data-name="matsumoto" data-region="chubu" data-cat="culture" data-tags="castle city">
+            <span class="atlas-row__idx">007</span>
+            <span class="atlas-row__main">
+              <strong>Matsumoto</strong>
+              <span>Castles · City</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-hakuba.html" data-name="hakuba" data-region="chubu" data-cat="nature" data-tags="nature hiking">
+            <span class="atlas-row__idx">008</span>
+            <span class="atlas-row__main">
+              <strong>Hakuba</strong>
+              <span>Nature · Hiking</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=bessho-onsen" data-name="bessho onsen" data-region="chubu" data-cat="onsen" data-tags="onsen">
+            <span class="atlas-row__idx">009</span>
+            <span class="atlas-row__main">
+              <strong>Bessho Onsen</strong>
+              <span>Onsen</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=echigo-tsumari" data-name="echigo tsumari" data-region="chubu" data-cat="culture" data-tags="culture nature">
+            <span class="atlas-row__idx">010</span>
+            <span class="atlas-row__main">
+              <strong>Echigo Tsumari</strong>
+              <span>Culture · Nature</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=fuji-five-lakes" data-name="fuji five lakes" data-region="chubu" data-cat="nature" data-tags="nature flowers">
+            <span class="atlas-row__idx">011</span>
+            <span class="atlas-row__main">
+              <strong>Fuji Five Lakes</strong>
+              <span>Nature · Flowers</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=fujinomiya" data-name="fujinomiya" data-region="chubu" data-cat="culture" data-tags="shrine nature">
+            <span class="atlas-row__idx">012</span>
+            <span class="atlas-row__main">
+              <strong>Fujinomiya</strong>
+              <span>Shrines · Nature</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=fukui" data-name="fukui" data-region="chubu" data-cat="culture" data-tags="city temple">
+            <span class="atlas-row__idx">013</span>
+            <span class="atlas-row__main">
+              <strong>Fukui</strong>
+              <span>City · Temples</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=furukawa" data-name="furukawa" data-region="chubu" data-cat="culture" data-tags="city culture">
+            <span class="atlas-row__idx">014</span>
+            <span class="atlas-row__main">
+              <strong>Furukawa</strong>
+              <span>City · Culture</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=gero-onsen" data-name="gero onsen" data-region="chubu" data-cat="onsen" data-tags="onsen">
+            <span class="atlas-row__idx">015</span>
+            <span class="atlas-row__main">
+              <strong>Gero Onsen</strong>
+              <span>Onsen</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=gujo-hachiman" data-name="gujo-hachiman" data-region="chubu" data-cat="culture" data-tags="nature culture">
+            <span class="atlas-row__idx">016</span>
+            <span class="atlas-row__main">
+              <strong>Gujo-Hachiman</strong>
+              <span>Nature · Culture</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=inuyama" data-name="inuyama" data-region="chubu" data-cat="culture" data-tags="castle city">
+            <span class="atlas-row__idx">017</span>
+            <span class="atlas-row__main">
+              <strong>Inuyama</strong>
+              <span>Castles · City</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=izu-peninsula" data-name="izu peninsula" data-region="chubu" data-cat="onsen" data-tags="nature onsen food">
+            <span class="atlas-row__idx">018</span>
+            <span class="atlas-row__main">
+              <strong>Izu Peninsula</strong>
+              <span>Nature · Onsen · Food &amp; drink</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=kaga-onsen" data-name="kaga onsen" data-region="chubu" data-cat="onsen" data-tags="onsen">
+            <span class="atlas-row__idx">019</span>
+            <span class="atlas-row__main">
+              <strong>Kaga Onsen</strong>
+              <span>Onsen</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=kakegawa" data-name="kakegawa" data-region="chubu" data-cat="culture" data-tags="castle city">
+            <span class="atlas-row__idx">020</span>
+            <span class="atlas-row__main">
+              <strong>Kakegawa</strong>
+              <span>Castles · City</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=karuizawa" data-name="karuizawa" data-region="chubu" data-cat="city" data-tags="nature shopping">
+            <span class="atlas-row__idx">021</span>
+            <span class="atlas-row__main">
+              <strong>Karuizawa</strong>
+              <span>Nature · Shopping</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=kiso-valley" data-name="kiso valley" data-region="chubu" data-cat="nature" data-tags="nature hiking culture">
+            <span class="atlas-row__idx">022</span>
+            <span class="atlas-row__main">
+              <strong>Kiso Valley</strong>
+              <span>Nature · Hiking · Culture</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=kofu" data-name="kofu" data-region="chubu" data-cat="food" data-tags="city food">
+            <span class="atlas-row__idx">023</span>
+            <span class="atlas-row__main">
+              <strong>Kofu</strong>
+              <span>City · Food &amp; drink</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=kurobe-gorge" data-name="kurobe gorge" data-region="chubu" data-cat="nature" data-tags="nature hiking">
+            <span class="atlas-row__idx">024</span>
+            <span class="atlas-row__main">
+              <strong>Kurobe Gorge</strong>
+              <span>Nature · Hiking</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=lake-hamanako" data-name="lake hamanako" data-region="chubu" data-cat="culture" data-tags="nature">
+            <span class="atlas-row__idx">025</span>
+            <span class="atlas-row__main">
+              <strong>Lake Hamanako</strong>
+              <span>Nature</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=myoko" data-name="myoko" data-region="chubu" data-cat="nature" data-tags="nature hiking onsen">
+            <span class="atlas-row__idx">026</span>
+            <span class="atlas-row__main">
+              <strong>Myoko</strong>
+              <span>Nature · Hiking · Onsen</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=nagano" data-name="nagano" data-region="chubu" data-cat="culture" data-tags="city temple">
+            <span class="atlas-row__idx">027</span>
+            <span class="atlas-row__main">
+              <strong>Nagano</strong>
+              <span>City · Temples</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=nagoya" data-name="nagoya" data-region="chubu" data-cat="food" data-tags="city food castle">
+            <span class="atlas-row__idx">028</span>
+            <span class="atlas-row__main">
+              <strong>Nagoya</strong>
+              <span>City · Food &amp; drink · Castles</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=norikura" data-name="norikura" data-region="chubu" data-cat="nature" data-tags="nature hiking">
+            <span class="atlas-row__idx">029</span>
+            <span class="atlas-row__main">
+              <strong>Norikura</strong>
+              <span>Nature · Hiking</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=noto-peninsula" data-name="noto peninsula" data-region="chubu" data-cat="food" data-tags="nature food">
+            <span class="atlas-row__idx">030</span>
+            <span class="atlas-row__main">
+              <strong>Noto Peninsula</strong>
+              <span>Nature · Food &amp; drink</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=nozawa-onsen" data-name="nozawa onsen" data-region="chubu" data-cat="onsen" data-tags="onsen nature">
+            <span class="atlas-row__idx">031</span>
+            <span class="atlas-row__main">
+              <strong>Nozawa Onsen</strong>
+              <span>Onsen · Nature</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=obuse" data-name="obuse" data-region="chubu" data-cat="food" data-tags="culture food">
+            <span class="atlas-row__idx">032</span>
+            <span class="atlas-row__main">
+              <strong>Obuse</strong>
+              <span>Culture · Food &amp; drink</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=okuhida" data-name="okuhida" data-region="chubu" data-cat="onsen" data-tags="onsen nature">
+            <span class="atlas-row__idx">033</span>
+            <span class="atlas-row__main">
+              <strong>Okuhida</strong>
+              <span>Onsen · Nature</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=sado-island" data-name="sado island" data-region="chubu" data-cat="culture" data-tags="nature culture">
+            <span class="atlas-row__idx">034</span>
+            <span class="atlas-row__main">
+              <strong>Sado Island</strong>
+              <span>Nature · Culture</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=sekigahara" data-name="sekigahara" data-region="chubu" data-cat="culture" data-tags="history nature">
+            <span class="atlas-row__idx">035</span>
+            <span class="atlas-row__main">
+              <strong>Sekigahara</strong>
+              <span>History · Nature</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=shizuoka" data-name="shizuoka" data-region="chubu" data-cat="food" data-tags="city food">
+            <span class="atlas-row__idx">036</span>
+            <span class="atlas-row__main">
+              <strong>Shizuoka</strong>
+              <span>City · Food &amp; drink</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=takaoka" data-name="takaoka" data-region="chubu" data-cat="culture" data-tags="city culture">
+            <span class="atlas-row__idx">037</span>
+            <span class="atlas-row__main">
+              <strong>Takaoka</strong>
+              <span>City · Culture</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=takato-castle-park" data-name="takato castle park" data-region="chubu" data-cat="culture" data-tags="castle flowers">
+            <span class="atlas-row__idx">038</span>
+            <span class="atlas-row__main">
+              <strong>Takato Castle Park</strong>
+              <span>Castles · Flowers</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=togura-kamiyamada" data-name="togura kamiyamada" data-region="chubu" data-cat="onsen" data-tags="onsen">
+            <span class="atlas-row__idx">039</span>
+            <span class="atlas-row__main">
+              <strong>Togura Kamiyamada</strong>
+              <span>Onsen</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=toyama" data-name="toyama" data-region="chubu" data-cat="food" data-tags="city food">
+            <span class="atlas-row__idx">040</span>
+            <span class="atlas-row__main">
+              <strong>Toyama</strong>
+              <span>City · Food &amp; drink</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=tsuruga" data-name="tsuruga" data-region="chubu" data-cat="culture" data-tags="city temple">
+            <span class="atlas-row__idx">041</span>
+            <span class="atlas-row__main">
+              <strong>Tsuruga</strong>
+              <span>City · Temples</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=yamanouchi" data-name="yamanouchi" data-region="chubu" data-cat="onsen" data-tags="onsen nature">
+            <span class="atlas-row__idx">042</span>
+            <span class="atlas-row__main">
+              <strong>Yamanouchi</strong>
+              <span>Onsen · Nature</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=yuzawa" data-name="yuzawa" data-region="chubu" data-cat="onsen" data-tags="onsen nature">
+            <span class="atlas-row__idx">043</span>
+            <span class="atlas-row__main">
+              <strong>Yuzawa</strong>
+              <span>Onsen · Nature</span>
+            </span>
+            <span class="atlas-row__region">Chubu</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <p class="atlas-empty" data-atlas-empty hidden>No places match that search. Try a broader term, or reset the filters.</p>
+        </div>
+        <p class="atlas-note">Distance and positions are approximate. Field guides are full editorial pages; atlas entries open the interactive map.</p>
+      </div></div>
+      </div>
+    </section>
+
+    <section class="map-band" aria-label="Map of Chubu">
+      <div class="map-band__map" data-map="region" data-region="chubu"></div>
+      <div class="map-band__caption">
+        <span class="mono">The region, mapped</span>
+        <h2>Chubu in 43 pins.</h2>
+        <p>Clustered for clarity. Open a pin for the note and a transport hand-off. Some positions are approximate.</p>
+        <a class="link-arrow mt-1" href="mapa.html?region=chubu">Open the full map <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+    </section>
+
+    <section class="section section--paper-2">
+      <div class="container container--wide">
+        
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">Nearby</span><span class="mono">9 regions · one country</span></div>
+        <div class="section-head__body">
+          <h2>Keep moving.</h2>
+          <p>The regions that pair most naturally with this one, by train, ferry or a short flight.</p>
+          
+        </div>
+      </div>
+        <div class="region-mosaic section-body mt-3">
+      <a class="region-card" href="region-shikoku.html" data-reveal>
+        <img src="assets/img/shikoku-iya-2400.jpg" srcset="assets/img/shikoku-iya-900.jpg 900w, assets/img/shikoku-iya-1600.jpg 1600w, assets/img/shikoku-iya-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Shikoku" loading="lazy" decoding="async">
+        <div class="region-card__top"><span class="mono">13 PLACES</span><span class="region-card__jp">四国</span></div>
+        <div class="region-card__body"><span class="mono">Off the main line, on purpose.</span><h3 class="region-card__name">Shikoku</h3><div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div></div>
+      </a>
+      <a class="region-card" href="region-okinawa.html" data-reveal>
+        <img src="assets/img/okinawa-manza-2400.jpg" srcset="assets/img/okinawa-manza-900.jpg 900w, assets/img/okinawa-manza-1600.jpg 1600w, assets/img/okinawa-manza-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Okinawa" loading="lazy" decoding="async">
+        <div class="region-card__top"><span class="mono">05 PLACES</span><span class="region-card__jp">沖縄</span></div>
+        <div class="region-card__body"><span class="mono">A different Japan, closer to the sea.</span><h3 class="region-card__name">Okinawa</h3><div class="region-card__foot"><span>5 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div></div>
+      </a>
+      <a class="region-card" href="region-tohoku.html" data-reveal>
+        <img src="assets/img/tohoku-ginzan-2400.jpg" srcset="assets/img/tohoku-ginzan-900.jpg 900w, assets/img/tohoku-ginzan-1600.jpg 1600w, assets/img/tohoku-ginzan-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Tohoku" loading="lazy" decoding="async">
+        <div class="region-card__top"><span class="mono">28 PLACES</span><span class="region-card__jp">東北</span></div>
+        <div class="region-card__body"><span class="mono">The Japan that keeps quiet.</span><h3 class="region-card__name">Tohoku</h3><div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div></div>
+      </a></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer site-footer--atelier">
+    <div class="container container--wide">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <img class="site-footer__logo" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours" width="200" height="72">
+          <p>A small travel atelier for Japan: nine regions, 209 mapped places and field guides written like a friend lives there. Independent, unhurried, and allergic to tour buses.</p>
+          <div class="site-footer__newsletter">
+            <span class="mono">Postcards, monthly</span>
+            <form data-newsletter novalidate>
+              <label class="sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" type="email" name="email" placeholder="you@example.com" required>
+              <button type="submit">Join</button>
+            </form>
+            <span class="newsletter-form__status" data-newsletter-status role="status"></span>
+          </div>
+          <a class="link-arrow link-arrow--light" href="mailto:hello@kurokitours.com">hello@kurokitours.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <div class="footer-links">
+            <a href="destinations.html">All destinations</a>
+            <a href="interests.html">Experiences</a>
+            <a href="interests.html">Temples &amp; shrines</a>
+            <a href="mapa.html">Interactive map</a>
+            <a href="seasonal.html">Seasons</a>
+          </div>
+        </div>
+        <div>
+          <h2>Plan</h2>
+          <div class="footer-links">
+            <a href="plan-before-you-go.html">Before you go</a>
+            <a href="plan-itineraries.html">Itineraries</a>
+            <a href="plan-transport.html">Getting around</a>
+            <a href="plan-stay.html">Where to stay</a>
+            <a href="pacotes.html">Routes &amp; prices</a>
+          </div>
+        </div>
+        <div>
+          <h2>Journal</h2>
+          <div class="footer-links">
+            <a href="journal.html">All field notes</a>
+            <a href="series-recovery-reports.html">3.11 Recovery Reports</a>
+            <a href="series-wild-japan.html">Wild Japan</a>
+            <a href="news.html">Travel news</a>
+            <a href="forum.html">The forum</a>
+          </div>
+        </div>
+        <div>
+          <h2>Studio</h2>
+          <div class="footer-links">
+            <a href="sobre.html">About Kuroki</a>
+            <a href="contacto.html">Contact</a>
+            <a href="newsletter.html">Postcards</a>
+            <a href="advertise.html">Advertise</a>
+            <a href="careers.html">Careers</a>
+            <a href="admin.html">Admin demo</a>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> Kuroki Tours. Concept travel project, not a live booking service. Prices are indicative. Photography: Unsplash and Wikimedia Commons (see <a href="credits.html">credits</a>). Reviews are sample editorial content. Map data © OpenStreetMap contributors; map tiles need an internet connection.</p>
+        <p><a href="privacy.html">Privacy &amp; terms</a> · <a href="404.html">Not found?</a> · No cookies, no trackers, no group flag.</p>
+      </div>
+      <div class="site-footer__word" aria-hidden="true">KUROKI</div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/destinations.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/vendor/leaflet.js"></script>
+  <script src="assets/vendor/leaflet.markercluster.js"></script>
+  <script src="assets/js/map.js"></script>
+</body>
+</html>

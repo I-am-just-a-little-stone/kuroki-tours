@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Okinawa — destinations, field guides and map | Kuroki Tours</title>
+  <meta name="description" content="5 places in Okinawa, Japan: 5 full field guides, a searchable atlas and an interactive map. Coral reefs, island time and a distinct Ryukyuan culture. Okinawa is not just a beach detour: each island keep">
+  <meta property="og:title" content="Okinawa — destinations, field guides and map | Kuroki Tours">
+  <meta property="og:description" content="5 places in Okinawa, Japan: 5 full field guides, a searchable atlas and an interactive map. Coral reefs, island time and a distinct Ryukyuan culture. Okinawa is not just a beach detour: each island keep">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/okinawa-manza-1600.jpg">
+  <meta name="theme-color" content="#0B1B2B">
+  <link rel="icon" href="assets/brand/kuroki-favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/okinawa-manza-1600.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/premium.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/vendor/leaflet.css">
+  <link rel="stylesheet" href="assets/vendor/MarkerCluster.css">
+  <link rel="stylesheet" href="assets/vendor/MarkerCluster.Default.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var stored = localStorage.getItem('kuroki.season');
+        var season = stored ? JSON.parse(stored) : null;
+        var month = new Date().getMonth();
+        var auto = month >= 2 && month <= 4 ? 'spring' : month >= 5 && month <= 7 ? 'summer' : month >= 8 && month <= 10 ? 'autumn' : 'winter';
+        root.setAttribute('data-season', ['spring', 'summer', 'autumn', 'winter'].indexOf(season) !== -1 ? season : auto);
+      } catch (error) {
+        root.setAttribute('data-season', 'winter');
+      }
+    })();
+  </script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header site-header--atelier " data-header>
+    <div class="site-header__inner container container--wide">
+      <a class="brand" href="index.html" aria-label="Kuroki Tours — home">
+        <img class="brand__logo brand__logo--light" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours">
+        <img class="brand__logo brand__logo--dark" src="assets/brand/kuroki-logo-horizontal.svg" alt="" aria-hidden="true">
+      </a>
+      <nav class="main-nav main-nav--wide" aria-label="Primary">
+        <button class="nav-button" type="button" aria-expanded="false" aria-controls="mega-destinations" data-mega-toggle>
+          Destinations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <a href="interests.html">Experiences</a><a href="plan.html">Plan</a><a href="journal.html">Journal</a><a href="seasonal.html">Seasons</a><a href="mapa.html">Map</a><a href="sobre.html">Studio</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="season-chip" href="seasonal.html" data-season-chip><i></i><span data-season-label>Winter 2026/27</span></a>
+        <a class="btn btn--small btn--light" href="contacto.html">
+          Plan a trip <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mega-menu" id="mega-destinations" data-mega aria-hidden="true">
+    <div class="mega-menu__inner container container--wide">
+      <div class="mega-menu__intro">
+        <span class="eyebrow">209 places · 9 regions</span>
+        <h2>One country, edited properly.</h2>
+        <p>Regional field guides, mapped places and routes that leave room for the weather to change your mind.</p>
+        <a class="link-arrow" href="destinations.html">Open the destination atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="mega-regions">
+        <a href="region-hokkaido.html"><span>Hokkaido</span><span>20</span></a><a href="region-tohoku.html"><span>Tohoku</span><span>28</span></a><a href="region-kanto.html"><span>Kanto</span><span>26</span></a><a href="region-chubu.html"><span>Chubu</span><span>43</span></a><a href="region-kansai.html"><span>Kansai</span><span>20</span></a><a href="region-chugoku.html"><span>Chugoku</span><span>20</span></a><a href="region-shikoku.html"><span>Shikoku</span><span>13</span></a><a href="region-kyushu.html"><span>Kyushu</span><span>34</span></a><a href="region-okinawa.html"><span>Okinawa</span><span>05</span></a>
+      </div>
+      <aside class="mega-menu__aside">
+        <h3>Start with</h3>
+        <a href="mapa.html">The interactive map</a>
+        <a href="interests.html">Experiences</a>
+        <a href="plan.html">Plan your trip</a>
+        <a href="journal.html">The journal</a>
+        <a href="seasonal.html">Seasonal guide</a>
+        <a href="pacotes.html">Routes &amp; prices</a>
+        <a class="mega-menu__season" href="seasonal.html"><i></i><span data-season-label>Winter 2026/27</span></a>
+      </aside>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" data-menu>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="destinations.html">Destinations <span>01</span></a>
+      <a href="interests.html">Experiences <span>02</span></a>
+      <a href="plan.html">Plan your trip <span>03</span></a>
+      <a href="journal.html">Journal <span>04</span></a>
+      <a href="seasonal.html">Seasons <span>05</span></a>
+      <a href="mapa.html">The map <span>06</span></a>
+      <a href="sobre.html">Studio <span>07</span></a>
+      <a href="contacto.html">Contact <span>08</span></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <div class="mobile-menu__group">
+        <span class="mobile-menu__group-label">Regions</span>
+        <div class="mobile-menu__regions">
+          <a href="region-hokkaido.html">Hokkaido</a><a href="region-tohoku.html">Tohoku</a><a href="region-kanto.html">Kanto</a><a href="region-chubu.html">Chubu</a><a href="region-kansai.html">Kansai</a><a href="region-chugoku.html">Chugoku</a><a href="region-shikoku.html">Shikoku</a><a href="region-kyushu.html">Kyushu</a><a href="region-okinawa.html">Okinawa</a>
+        </div>
+      </div>
+      <span class="mono">Kuroki Tours — Japan</span>
+      <a href="mailto:hello@kurokitours.com">hello@kurokitours.com</a>
+      <span class="small">One country, nine regions, 209 places worth getting to know.</span>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <section class="region-hero">
+      <div class="region-hero__media"><img src="assets/img/okinawa-manza-2400.jpg" srcset="assets/img/okinawa-manza-900.jpg 900w, assets/img/okinawa-manza-1600.jpg 1600w, assets/img/okinawa-manza-2400.jpg 2400w" sizes="100vw" alt="Okinawa, Japan" loading="eager" decoding="async" fetchpriority="high"></div>
+      <div class="region-hero__inner container container--wide">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="destinations.html">Japan</a><span aria-hidden="true">/</span><span>Okinawa</span></nav>
+        <div class="region-hero__main" style="margin-top:22px;">
+          <div>
+            <h1><span class="jp">沖縄</span>Okinawa</h1>
+          </div>
+          <div class="region-hero__side">
+            <p>Coral reefs, island time and a distinct Ryukyuan culture. Okinawa is not just a beach detour: each island keeps its own festivals, pottery and ways of moving slowly.</p>
+            <div class="region-hero__meta">
+              <span>5 places</span><span>5 field guides</span><span>April to June · October to November</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="region-nav" aria-label="Regions">
+      <div class="region-nav__inner container container--wide"><a href="region-hokkaido.html">Hokkaido</a><a href="region-tohoku.html">Tohoku</a><a href="region-kanto.html">Kanto</a><a href="region-chubu.html">Chubu</a><a href="region-kansai.html">Kansai</a><a href="region-chugoku.html">Chugoku</a><a href="region-shikoku.html">Shikoku</a><a href="region-kyushu.html">Kyushu</a><a href="region-okinawa.html" aria-current="page">Okinawa</a></div>
+    </nav>
+
+    <section class="section">
+      <div class="container">
+        <div class="region-intro">
+          <aside class="region-intro__aside" data-reveal>
+            <span class="eyebrow">The chapter</span>
+            <h2>A different Japan, closer to the sea.</h2>
+            <p>Coral reefs, island time and a distinct Ryukyuan culture. Okinawa is not just a beach detour: each island keeps its own festivals, pottery and ways of moving slowly.</p>
+            <div class="region-intro__facts">
+              <div><span class="mono">Prefectures</span><strong>1</strong></div>
+              <div><span class="mono">Best months</span><strong>April to June · October to November</strong></div>
+              <div><span class="mono">Gateways</span><strong style="font-size:1rem;line-height:1.2;">Naha (OKA) · Ishigaki (ISG)</strong></div>
+              <div><span class="mono">Signature</span><strong style="font-size:1rem;line-height:1.2;">Coral, Ryukyu, island time</strong></div>
+            </div>
+          </aside>
+          <div class="region-intro__visual" data-reveal>
+            <img src="assets/img/okinawa-manza-2400.jpg" srcset="assets/img/okinawa-manza-900.jpg 900w, assets/img/okinawa-manza-1600.jpg 1600w, assets/img/okinawa-manza-2400.jpg 2400w" sizes="(max-width: 900px) 100vw, 55vw" alt="Okinawa, Japan" loading="lazy" decoding="async">
+            <img src="assets/img/okinawa-kerama-1600.jpg" srcset="assets/img/okinawa-kerama-900.jpg 900w, assets/img/okinawa-kerama-1600.jpg 1600w" sizes="(max-width: 620px) 40vw, 25vw" alt="Kerama Islands" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container">
+        
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">Field guides</span><span class="mono">5 places · 5 guides</span></div>
+        <div class="section-head__body">
+          <h2>5 ways into Okinawa.</h2>
+          <p>The full editorial guides for this region, each with a day plan, practical notes and a map pin. The atlas below holds all 5 places.</p>
+          <div class="section-head__actions"><a class="link-arrow" href="#atlas">Jump to the atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+      </div>
+        <div class="dest-grid section-body mt-3">
+        <a class="dest-card" href="dest-yaeyama-islands.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/okinawa-yaeyama-2400.jpg" srcset="assets/img/okinawa-yaeyama-900.jpg 900w, assets/img/okinawa-yaeyama-1600.jpg 1600w, assets/img/okinawa-yaeyama-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Yaeyama Islands, Okinawa" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Yaeyama Islands</h3>
+            <p class="dest-card__note">The far end of Japan: mangrove rivers, coral reefs, jungle and a pace that has more in common with island time than with Tokyo. Ishigaki is the hub; Iriomote and Taketomi are the point.</p>
+            <div class="dest-card__foot">
+              <span>Nature</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-kerama-islands.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/okinawa-kerama-1600.jpg" srcset="assets/img/okinawa-kerama-900.jpg 900w, assets/img/okinawa-kerama-1600.jpg 1600w" sizes="(max-width: 760px) 50vw, 25vw" alt="Kerama Islands, Okinawa" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Kerama Islands</h3>
+            <p class="dest-card__note">Pocket-sized islands with absurdly clear water, a short ferry from Naha. Come for a day, stay for the quiet nights and the turtles.</p>
+            <div class="dest-card__foot">
+              <span>Nature</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-okinawa-island.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/okinawa-manza-2400.jpg" srcset="assets/img/okinawa-manza-900.jpg 900w, assets/img/okinawa-manza-1600.jpg 1600w, assets/img/okinawa-manza-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Okinawa Island, Okinawa" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Okinawa Island</h3>
+            <p class="dest-card__note">The main island holds more than resorts: castle ruins, pottery villages, a war memorial and markets that show a culture distinct from mainland Japan.</p>
+            <div class="dest-card__foot">
+              <span>Nature, Culture</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-miyako-island.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/okinawa-miyako-2400.jpg" srcset="assets/img/okinawa-miyako-900.jpg 900w, assets/img/okinawa-miyako-1600.jpg 1600w, assets/img/okinawa-miyako-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Miyako Island, Okinawa" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Miyako Island</h3>
+            <p class="dest-card__note">Long beaches, shallow lagoons and a relaxed island capital. Miyako is the Okinawa of postcards, but the sugarcane roads and small shrines are what stay with you.</p>
+            <div class="dest-card__foot">
+              <span>Nature</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-kume-island.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/okinawa-kume-2400.jpg" srcset="assets/img/okinawa-kume-900.jpg 900w, assets/img/okinawa-kume-1600.jpg 1600w, assets/img/okinawa-kume-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Kume Island, Okinawa" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Kume Island</h3>
+            <p class="dest-card__note">A smaller, quieter island with a famous sandbank and a pace that asks you to leave your watch in your bag. Kume is for lingering, not ticking off.</p>
+            <div class="dest-card__foot">
+              <span>Nature</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a></div>
+      </div>
+    </section>
+
+    <section class="section" id="atlas">
+      <div class="container">
+        
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">The atlas</span><span class="mono">Search · filter · map</span></div>
+        <div class="section-head__body">
+          <h2>All 5 places in Okinawa.</h2>
+          <p>Search, filter by mood and open any place on the map. Places with a field guide have their own page; the rest are atlas entries with a pin and a region note.</p>
+          <div class="section-head__actions"><a class="link-arrow" href="destinations.html">The national atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+      </div>
+        <div class="section-body mt-3">
+      <div class="atlas" data-atlas data-atlas-key="okinawa" data-atlas-region="okinawa">
+        <div class="atlas-toolbar">
+          <label class="atlas-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" placeholder="Search 5 places…" aria-label="Search destinations" data-atlas-search>
+          </label>
+          
+          <div class="atlas-chips" role="group" aria-label="Filter by category"><button class="atlas-chip is-active" type="button" data-atlas-cat="all" aria-pressed="true">All</button><button class="atlas-chip" type="button" data-atlas-cat="culture" aria-pressed="false">Culture</button><button class="atlas-chip" type="button" data-atlas-cat="food" aria-pressed="false">Food</button></div>
+          <span class="atlas-count" data-atlas-count data-total="5">5 places</span>
+        </div>
+        <div class="atlas-list" data-atlas-list>
+          
+          <a class="atlas-row" href="dest-yaeyama-islands.html" data-name="yaeyama islands" data-region="okinawa" data-cat="culture" data-tags="nature">
+            <span class="atlas-row__idx">001</span>
+            <span class="atlas-row__main">
+              <strong>Yaeyama Islands</strong>
+              <span>Nature</span>
+            </span>
+            <span class="atlas-row__region">Okinawa</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-kerama-islands.html" data-name="kerama islands" data-region="okinawa" data-cat="culture" data-tags="nature">
+            <span class="atlas-row__idx">002</span>
+            <span class="atlas-row__main">
+              <strong>Kerama Islands</strong>
+              <span>Nature</span>
+            </span>
+            <span class="atlas-row__region">Okinawa</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-okinawa-island.html" data-name="okinawa island" data-region="okinawa" data-cat="food" data-tags="nature culture food">
+            <span class="atlas-row__idx">003</span>
+            <span class="atlas-row__main">
+              <strong>Okinawa Island</strong>
+              <span>Nature · Culture · Food &amp; drink</span>
+            </span>
+            <span class="atlas-row__region">Okinawa</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-miyako-island.html" data-name="miyako island" data-region="okinawa" data-cat="culture" data-tags="nature">
+            <span class="atlas-row__idx">004</span>
+            <span class="atlas-row__main">
+              <strong>Miyako Island</strong>
+              <span>Nature</span>
+            </span>
+            <span class="atlas-row__region">Okinawa</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-kume-island.html" data-name="kume island" data-region="okinawa" data-cat="culture" data-tags="nature">
+            <span class="atlas-row__idx">005</span>
+            <span class="atlas-row__main">
+              <strong>Kume Island</strong>
+              <span>Nature</span>
+            </span>
+            <span class="atlas-row__region">Okinawa</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <p class="atlas-empty" data-atlas-empty hidden>No places match that search. Try a broader term, or reset the filters.</p>
+        </div>
+        <p class="atlas-note">Distance and positions are approximate. Field guides are full editorial pages; atlas entries open the interactive map.</p>
+      </div></div>
+      </div>
+    </section>
+
+    <section class="map-band" aria-label="Map of Okinawa">
+      <div class="map-band__map" data-map="region" data-region="okinawa"></div>
+      <div class="map-band__caption">
+        <span class="mono">The region, mapped</span>
+        <h2>Okinawa in 5 pins.</h2>
+        <p>Clustered for clarity. Open a pin for the note and a transport hand-off. Some positions are approximate.</p>
+        <a class="link-arrow mt-1" href="mapa.html?region=okinawa">Open the full map <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+    </section>
+
+    <section class="section section--paper-2">
+      <div class="container container--wide">
+        
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">Nearby</span><span class="mono">9 regions · one country</span></div>
+        <div class="section-head__body">
+          <h2>Keep moving.</h2>
+          <p>The regions that pair most naturally with this one, by train, ferry or a short flight.</p>
+          
+        </div>
+      </div>
+        <div class="region-mosaic section-body mt-3">
+      <a class="region-card" href="region-kanto.html" data-reveal>
+        <img src="assets/img/kanto-hakone-2400.jpg" srcset="assets/img/kanto-hakone-900.jpg 900w, assets/img/kanto-hakone-1600.jpg 1600w, assets/img/kanto-hakone-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Kanto" loading="lazy" decoding="async">
+        <div class="region-card__top"><span class="mono">26 PLACES</span><span class="region-card__jp">関東</span></div>
+        <div class="region-card__body"><span class="mono">City energy, country edges.</span><h3 class="region-card__name">Kanto</h3><div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div></div>
+      </a>
+      <a class="region-card" href="region-kansai.html" data-reveal>
+        <img src="assets/img/kansai-kyoto-2400.jpg" srcset="assets/img/kansai-kyoto-900.jpg 900w, assets/img/kansai-kyoto-1600.jpg 1600w, assets/img/kansai-kyoto-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Kansai" loading="lazy" decoding="async">
+        <div class="region-card__top"><span class="mono">20 PLACES</span><span class="region-card__jp">関西</span></div>
+        <div class="region-card__body"><span class="mono">Old capital country.</span><h3 class="region-card__name">Kansai</h3><div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div></div>
+      </a>
+      <a class="region-card" href="region-shikoku.html" data-reveal>
+        <img src="assets/img/shikoku-iya-2400.jpg" srcset="assets/img/shikoku-iya-900.jpg 900w, assets/img/shikoku-iya-1600.jpg 1600w, assets/img/shikoku-iya-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Shikoku" loading="lazy" decoding="async">
+        <div class="region-card__top"><span class="mono">13 PLACES</span><span class="region-card__jp">四国</span></div>
+        <div class="region-card__body"><span class="mono">Off the main line, on purpose.</span><h3 class="region-card__name">Shikoku</h3><div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div></div>
+      </a></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer site-footer--atelier">
+    <div class="container container--wide">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <img class="site-footer__logo" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours" width="200" height="72">
+          <p>A small travel atelier for Japan: nine regions, 209 mapped places and field guides written like a friend lives there. Independent, unhurried, and allergic to tour buses.</p>
+          <div class="site-footer__newsletter">
+            <span class="mono">Postcards, monthly</span>
+            <form data-newsletter novalidate>
+              <label class="sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" type="email" name="email" placeholder="you@example.com" required>
+              <button type="submit">Join</button>
+            </form>
+            <span class="newsletter-form__status" data-newsletter-status role="status"></span>
+          </div>
+          <a class="link-arrow link-arrow--light" href="mailto:hello@kurokitours.com">hello@kurokitours.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <div class="footer-links">
+            <a href="destinations.html">All destinations</a>
+            <a href="interests.html">Experiences</a>
+            <a href="interests.html">Temples &amp; shrines</a>
+            <a href="mapa.html">Interactive map</a>
+            <a href="seasonal.html">Seasons</a>
+          </div>
+        </div>
+        <div>
+          <h2>Plan</h2>
+          <div class="footer-links">
+            <a href="plan-before-you-go.html">Before you go</a>
+            <a href="plan-itineraries.html">Itineraries</a>
+            <a href="plan-transport.html">Getting around</a>
+            <a href="plan-stay.html">Where to stay</a>
+            <a href="pacotes.html">Routes &amp; prices</a>
+          </div>
+        </div>
+        <div>
+          <h2>Journal</h2>
+          <div class="footer-links">
+            <a href="journal.html">All field notes</a>
+            <a href="series-recovery-reports.html">3.11 Recovery Reports</a>
+            <a href="series-wild-japan.html">Wild Japan</a>
+            <a href="news.html">Travel news</a>
+            <a href="forum.html">The forum</a>
+          </div>
+        </div>
+        <div>
+          <h2>Studio</h2>
+          <div class="footer-links">
+            <a href="sobre.html">About Kuroki</a>
+            <a href="contacto.html">Contact</a>
+            <a href="newsletter.html">Postcards</a>
+            <a href="advertise.html">Advertise</a>
+            <a href="careers.html">Careers</a>
+            <a href="admin.html">Admin demo</a>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> Kuroki Tours. Concept travel project, not a live booking service. Prices are indicative. Photography: Unsplash and Wikimedia Commons (see <a href="credits.html">credits</a>). Reviews are sample editorial content. Map data © OpenStreetMap contributors; map tiles need an internet connection.</p>
+        <p><a href="privacy.html">Privacy &amp; terms</a> · <a href="404.html">Not found?</a> · No cookies, no trackers, no group flag.</p>
+      </div>
+      <div class="site-footer__word" aria-hidden="true">KUROKI</div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/destinations.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/vendor/leaflet.js"></script>
+  <script src="assets/vendor/leaflet.markercluster.js"></script>
+  <script src="assets/js/map.js"></script>
+</body>
+</html>

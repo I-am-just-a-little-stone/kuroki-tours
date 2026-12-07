@@ -1,0 +1,388 @@
+[
+  {
+    "slug": "hokkaido-shiretoko",
+    "title": "File:140829 Track Near Furepe Falls Shiretoko Hokkaido Japan00s3.jpg",
+    "alt": "The forested Shiretoko coast in Hokkaido",
+    "use": "region-hokkaido"
+  },
+  {
+    "slug": "hokkaido-daisetsuzan",
+    "title": "File:姿見の池からの旭岳.jpg",
+    "alt": "Mount Asahidake reflected in a pond in Daisetsuzan",
+    "use": "region-hokkaido",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%E5%A7%BF%E8%A6%8B%E3%81%AE%E6%B1%A0%E3%81%8B%E3%82%89%E3%81%AE%E6%97%AD%E5%B2%B3.jpg",
+    "artist": "",
+    "license": "Wikimedia Commons — see source",
+    "credit": ""
+  },
+  {
+    "slug": "hokkaido-furano",
+    "title": "File:Lavender fields, Furano (48254611081).jpg",
+    "alt": "Rows of lavender in bloom in Furano, Hokkaido",
+    "use": "region-hokkaido",
+    "source": "https://commons.wikimedia.org/wiki/File:Lavender_fields,_Furano_(48254611081).jpg",
+    "artist": "Blondinrikard Fröberg from Göteborg, Sweden",
+    "license": "CC BY 2.0",
+    "credit": "Lavender fields, Furano"
+  },
+  {
+    "slug": "hokkaido-sapporo",
+    "title": "File:SapporoCity Skylines2020.jpg",
+    "alt": "Sapporo skyline beneath the mountains",
+    "use": "region-hokkaido",
+    "source": "https://commons.wikimedia.org/wiki/File:SapporoCity_Skylines2020.jpg",
+    "artist": "Nryate",
+    "license": "CC BY-SA 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "tohoku-ginzan",
+    "title": "File:銀山温泉 Ginzan Onsen (7809473788).jpg",
+    "alt": "Lantern-lit ryokan facades along the Ginzan Onsen river",
+    "use": "region-tohoku",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%E9%8A%80%E5%B1%B1%E6%B8%A9%E6%B3%89%20Ginzan%20Onsen%20%287809473788%29.jpg",
+    "artist": "",
+    "license": "Wikimedia Commons — see source",
+    "credit": ""
+  },
+  {
+    "slug": "tohoku-hirosaki",
+    "title": "File:Hirosaki-castle Aomori with Sakura blossoms.jpg",
+    "alt": "Hirosaki Castle surrounded by cherry blossoms",
+    "use": "region-tohoku",
+    "source": "https://commons.wikimedia.org/wiki/File:Hirosaki-castle_Aomori_with_Sakura_blossoms.jpg",
+    "artist": "Si-take. at Japanese Wikipedia(しいたけ)",
+    "license": "CC BY-SA 3.0",
+    "credit": "Photo by Si-take.(original source on jawp: ja:File:Hirosaki-castle_Aomori_JAPAN.jpg)"
+  },
+  {
+    "slug": "tohoku-matsushima",
+    "title": "File:211030 Kameshima Matsushima Miyagi pref Japan01n.jpg",
+    "alt": "Pine-covered islands in Matsushima Bay",
+    "use": "region-tohoku",
+    "source": "https://commons.wikimedia.org/wiki/File:211030_Kameshima_Matsushima_Miyagi_pref_Japan01n.jpg",
+    "artist": "663highland",
+    "license": "CC BY-SA 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "kanto-nikko",
+    "title": "File:Nikko Toshogu Yomeimon Gate 2024.jpg",
+    "alt": "The richly carved Yomeimon Gate at Nikko Toshogu",
+    "use": "region-kanto",
+    "source": "https://commons.wikimedia.org/wiki/File:Nikko_Toshogu_Yomeimon_Gate_2024.jpg",
+    "artist": "Jpatokal",
+    "license": "CC BY-SA 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "kanto-hakone",
+    "title": "File:Hakonejinja -01.jpg",
+    "alt": "The lakeside torii of Hakone Shrine",
+    "use": "region-kanto",
+    "source": "https://commons.wikimedia.org/wiki/File:Hakonejinja_-01.jpg",
+    "artist": "Aimaimyi",
+    "license": "CC BY-SA 3.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "kanto-tokyo",
+    "title": "File:Minato City, Tokyo, Japan (Night).jpg",
+    "alt": "Tokyo Tower and the Minato skyline at night",
+    "use": "region-kanto",
+    "source": "https://commons.wikimedia.org/wiki/File:Minato_City,_Tokyo,_Japan_(Night).jpg",
+    "artist": "David Kernan",
+    "license": "CC BY 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "chubu-shirakawago",
+    "title": "File:2024-10-25 Shirakawa-go 1.jpg",
+    "alt": "Gassho-zukuri farmhouses in autumn at Shirakawa-go",
+    "use": "region-chubu",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-10-25_Shirakawa-go_1.jpg",
+    "artist": "Alexkom000",
+    "license": "CC BY 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "chubu-kamikochi",
+    "title": "File:Kamikochi - Kamikochi6529.jpg",
+    "alt": "The clear Azusa River running through Kamikochi",
+    "use": "region-chubu",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamikochi_-_Kamikochi6529.jpg",
+    "artist": "lumoplank",
+    "license": "CC0",
+    "credit": "https://www.flickr.com/photos/199350666@N08/55047338673"
+  },
+  {
+    "slug": "chubu-kenrokuen",
+    "title": "File:20190705 Kenroku-en-5.jpg",
+    "alt": "A pond and pines in Kenroku-en garden, Kanazawa",
+    "use": "region-chubu",
+    "source": "https://commons.wikimedia.org/wiki/File:20190705_Kenroku-en-5.jpg",
+    "artist": "Balon Greyjoy",
+    "license": "CC0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "chubu-takayama",
+    "title": "File:Takayama's Early Winter Welcome (NE).jpg",
+    "alt": "Timber houses and sake breweries in Takayama old town",
+    "use": "region-chubu",
+    "source": "https://commons.wikimedia.org/wiki/File:Takayama%27s_Early_Winter_Welcome_(NE).jpg",
+    "artist": "Nickaura (Nick Sevarg)",
+    "license": "CC BY-SA 3.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "kansai-kyoto",
+    "title": "File:Kiyomizu-dera, Kyoto, November 2016 -01.jpg",
+    "alt": "Kiyomizu-dera temple above a sea of autumn leaves",
+    "use": "region-kansai",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg",
+    "artist": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "kansai-nara",
+    "title": "File:20190121 Nara deer-3.jpg",
+    "alt": "A deer standing between the trees of Nara Park",
+    "use": "region-kansai",
+    "source": "https://commons.wikimedia.org/wiki/File:20190121_Nara_deer-3.jpg",
+    "artist": "Balon Greyjoy",
+    "license": "CC0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "kansai-osaka",
+    "title": "File:Osaka Dotonbori yoru.jpg",
+    "alt": "Neon signs reflected in the Dotonbori canal at night",
+    "use": "region-kansai",
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Dotonbori_yoru.jpg",
+    "artist": "Sakai Yayoi",
+    "license": "CC0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "chugoku-miyajima",
+    "title": "File:Itsukushima Shrine Torii Gate (13890465459).jpg",
+    "alt": "The floating torii gate of Itsukushima Shrine, Miyajima",
+    "use": "region-chugoku",
+    "source": "https://commons.wikimedia.org/wiki/File:Itsukushima_Shrine_Torii_Gate_(13890465459).jpg",
+    "artist": "redlegsfan21",
+    "license": "CC BY-SA 2.0",
+    "credit": "Flickr"
+  },
+  {
+    "slug": "shikoku-iya",
+    "title": "File:Iya Valley seen from the Iya Valley Observatory 001.jpg",
+    "alt": "Forested ridges of the Iya Valley seen from above",
+    "use": "region-shikoku",
+    "source": "https://commons.wikimedia.org/wiki/File:Iya_Valley_seen_from_the_Iya_Valley_Observatory_001.jpg",
+    "artist": "Naokijp",
+    "license": "CC BY-SA 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "shikoku-naoshima",
+    "title": "File:Beachside Torii, Naoshima.jpg",
+    "alt": "A small torii gate on the shore of Naoshima",
+    "use": "region-shikoku",
+    "source": "https://commons.wikimedia.org/wiki/File:Beachside_Torii,_Naoshima.jpg",
+    "artist": "Japanexperterna.se",
+    "license": "CC BY-SA 3.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "kyushu-kurokawa",
+    "title": "File:Kurokawa-Onsen Light-up.jpg",
+    "alt": "Warm lights along the river in Kurokawa Onsen",
+    "use": "region-kyushu",
+    "source": "https://commons.wikimedia.org/wiki/File:Kurokawa-Onsen_Light-up.jpg",
+    "artist": "MaedaAkihiko",
+    "license": "CC0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "kyushu-aso",
+    "title": "File:Mount Aso from Aso Volcano Museum.jpg",
+    "alt": "The volcanic caldera of Mount Aso",
+    "use": "region-kyushu",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Aso_from_Aso_Volcano_Museum.jpg",
+    "artist": "STA3816",
+    "license": "CC BY-SA 3.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "okinawa-kerama",
+    "title": "File:Okinawa kerama islands.jpg",
+    "alt": "Turquoise water and white sand in the Kerama Islands",
+    "use": "region-okinawa",
+    "source": "https://commons.wikimedia.org/wiki/File:Okinawa_kerama_islands.jpg",
+    "artist": "Paipateroma",
+    "license": "CC BY-SA 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "season-spring",
+    "title": "File:Mount Fuji April Cherry Blossom.jpg",
+    "alt": "Mount Fuji framed by cherry blossoms in spring",
+    "use": "season-spring",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_April_Cherry_Blossom.jpg",
+    "artist": "SRP1998",
+    "license": "CC BY-SA 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "season-summer",
+    "title": "File:Kouno Summer Festival Fireworks 2019.jpg",
+    "alt": "Fireworks over a Japanese summer festival",
+    "use": "season-summer",
+    "source": "https://commons.wikimedia.org/wiki/File:Kouno_Summer_Festival_Fireworks_2019.jpg",
+    "artist": "藤谷良秀(Fujitani Yoshihide)",
+    "license": "CC BY-SA 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "season-autumn",
+    "title": "File:Autumn Leaves in Kiyomizudera Temple 2.JPG",
+    "alt": "Maple leaves around Kiyomizu-dera in autumn",
+    "use": "season-autumn",
+    "source": "https://commons.wikimedia.org/wiki/File:Autumn_Leaves_in_Kiyomizudera_Temple_2.JPG",
+    "artist": "そらみみ",
+    "license": "CC BY-SA 3.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "season-winter",
+    "title": "File:Shirakawa-go 20170202.jpg",
+    "alt": "Shirakawa-go's thatched houses under deep winter snow",
+    "use": "season-winter",
+    "source": "https://commons.wikimedia.org/wiki/File:Shirakawa-go_20170202.jpg",
+    "artist": "Suicasmo",
+    "license": "CC BY-SA 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "experience-onsen",
+    "title": "File:Tsurunoyu onsen rotenburo2.JPG",
+    "alt": "A steaming outdoor onsen surrounded by forest",
+    "use": "experience-onsen",
+    "source": "https://commons.wikimedia.org/wiki/File:Tsurunoyu_onsen_rotenburo2.JPG",
+    "artist": "Markmark28",
+    "license": "CC BY-SA 3.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "experience-garden",
+    "title": "File:Kenroku-en Gankobashi under blooming sakura.jpg",
+    "alt": "A stone bridge in Kenroku-en beneath cherry blossoms",
+    "use": "experience-garden",
+    "source": "https://commons.wikimedia.org/wiki/File:Kenroku-en_Gankobashi_under_blooming_sakura.jpg",
+    "artist": "SOHAFun",
+    "license": "CC BY-SA 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "experience-anime",
+    "title": "File:Akihabara Night.jpg",
+    "alt": "Akihabara's glowing arcades at night",
+    "use": "experience-anime",
+    "source": "https://commons.wikimedia.org/wiki/File:Akihabara_Night.jpg",
+    "artist": "ElHeineken",
+    "license": "CC BY 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "experience-hiking",
+    "title": "File:Japan Northern Alps Hiking (53618478118).jpg",
+    "alt": "Hikers on a ridge in the Northern Japan Alps",
+    "use": "experience-hiking",
+    "source": "https://commons.wikimedia.org/wiki/File:Japan_Northern_Alps_Hiking_(53618478118).jpg",
+    "artist": "Raita Futo from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "credit": "Japan Northern Alps Hiking"
+  },
+  {
+    "slug": "experience-castle",
+    "title": "File:Himeji castle in may 2015.jpg",
+    "alt": "The white keep of Himeji Castle",
+    "use": "experience-castle",
+    "source": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg",
+    "artist": "Nikos Kitsakis",
+    "license": "CC BY-SA 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "experience-flowers",
+    "title": "File:Nemophila flower fields (51847121931).jpg",
+    "alt": "A hill of blue nemophila flowers at Hitachi Seaside Park",
+    "use": "experience-flowers",
+    "source": "https://commons.wikimedia.org/wiki/File:Nemophila_flower_fields_(51847121931).jpg",
+    "artist": "Raita Futo from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "credit": "Nemophila flower fields"
+  },
+  {
+    "slug": "experience-temple",
+    "title": "File:Kinkakuji Temple (Golden Pavilion) (13547766763).jpg",
+    "alt": "The golden pavilion reflected in its pond, Kyoto",
+    "use": "experience-temple",
+    "source": "https://commons.wikimedia.org/wiki/File:Kinkakuji_Temple_(Golden_Pavilion)_(13547766763).jpg",
+    "artist": "Floyd Manzano from Mililani, United States",
+    "license": "CC BY 2.0",
+    "credit": "Kinkakuji Temple (Golden Pavilion)"
+  },
+  {
+    "slug": "experience-shopping",
+    "title": "File:Asakusa Nakamise 2021-12 ac.jpg",
+    "alt": "Nakamise shopping street leading to Senso-ji",
+    "use": "experience-shopping",
+    "source": "https://commons.wikimedia.org/wiki/File:Asakusa_Nakamise_2021-12_ac.jpg",
+    "artist": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "credit": "Own work"
+  },
+  {
+    "slug": "sapporo-snow",
+    "title": "File:Sapporo Snow Festival 2025 (8846078).jpg",
+    "alt": "A huge snow sculpture at the Sapporo Snow Festival",
+    "use": "journal",
+    "source": "https://commons.wikimedia.org/wiki/File:Sapporo_Snow_Festival_2025_(8846078).jpg",
+    "artist": "U.S. Navy photo by Petty Officer 2nd Class Matthew Fischer",
+    "license": "Public domain",
+    "credit": "This image was released by the United States Navy with the ID 250129-N-YS746-1033 (next). This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing. العربية ∙ বাংলা ∙ Bahasa Indonesia ∙ Bahaso Jambi ∙ Deutsch ∙ Deutsch (Sie-Form) ∙ English ∙ español ∙ euskara ∙ فارسی ∙ français ∙ italiano ∙ 日本語 ∙ 한국어 ∙ македонски ∙ മലയാളം ∙ Plattdüütsch ∙ Nederlands ∙ polski ∙ پښتو ∙ português ∙ русский ∙ slovenščina ∙ svenska ∙ Türkçe ∙ українська ∙ 简体中文 ∙ 繁體中文 ∙ +/−"
+  },
+  {
+    "slug": "takachiho-gorge",
+    "title": "File:Takachiho Gorge (52133238863).jpg",
+    "alt": "The basalt cliffs and waterfall of Takachiho Gorge",
+    "use": "journal",
+    "source": "https://commons.wikimedia.org/wiki/File:Takachiho_Gorge_(52133238863).jpg",
+    "artist": "Raita Futo from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "credit": "Takachiho Gorge"
+  },
+  {
+    "slug": "fukuoka-yatai",
+    "title": "File:Yatai beside Naka-gawa, Fukuoka, Japan - 20110525-01.jpg",
+    "alt": "Food stalls along the Naka River in Fukuoka",
+    "use": "journal",
+    "source": "https://commons.wikimedia.org/wiki/File:Yatai_beside_Naka-gawa,_Fukuoka,_Japan_-_20110525-01.jpg",
+    "artist": "Jacklee.",
+    "license": "CC BY-SA 3.0",
+    "credit": "Own work."
+  },
+  {
+    "slug": "okinawa-manza",
+    "title": "File:ANA InterContinental Manza Beach Resort from Cape Manzamo.JPG",
+    "alt": "Manza Beach on the Okinawan coast from Cape Manzamo",
+    "use": "journal",
+    "source": "https://commons.wikimedia.org/wiki/File:ANA_InterContinental_Manza_Beach_Resort_from_Cape_Manzamo.JPG",
+    "artist": "そらみみ (Soramimi)",
+    "license": "CC BY-SA 4.0",
+    "credit": "Own work"
+  }
+]

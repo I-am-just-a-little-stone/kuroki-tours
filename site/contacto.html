@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Kuroki Tours</title>
+  <meta name="description" content="Questions about a Kuroki route, accessibility, timing or a custom trip? Write to the studio. Real answers, no sales script.">
+  <meta property="og:title" content="Contact — Kuroki Tours">
+  <meta property="og:description" content="Questions about a route, timing or a custom trip? Write to the studio.">
+  <meta property="og:image" content="assets/img/fuji-water-1600.jpg">
+  <meta name="theme-color" content="#0B1B2B">
+  <link rel="icon" href="assets/brand/kuroki-favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/premium.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var stored = localStorage.getItem('kuroki.season');
+        var season = stored ? JSON.parse(stored) : null;
+        var month = new Date().getMonth();
+        var auto = month >= 2 && month <= 4 ? 'spring' : month >= 5 && month <= 7 ? 'summer' : month >= 8 && month <= 10 ? 'autumn' : 'winter';
+        root.setAttribute('data-season', ['spring', 'summer', 'autumn', 'winter'].indexOf(season) !== -1 ? season : auto);
+      } catch (error) {
+        root.setAttribute('data-season', 'winter');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  
+  <header class="site-header site-header--atelier " data-header>
+    <div class="site-header__inner container container--wide">
+      <a class="brand" href="index.html" aria-label="Kuroki Tours — home">
+        <img class="brand__logo brand__logo--light" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours">
+        <img class="brand__logo brand__logo--dark" src="assets/brand/kuroki-logo-horizontal.svg" alt="" aria-hidden="true">
+      </a>
+      <nav class="main-nav main-nav--wide" aria-label="Primary">
+        <button class="nav-button" type="button" aria-expanded="false" aria-controls="mega-destinations" data-mega-toggle>
+          Destinations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <a href="interests.html">Experiences</a><a href="plan.html">Plan</a><a href="journal.html">Journal</a><a href="seasonal.html">Seasons</a><a href="mapa.html">Map</a><a href="sobre.html">Studio</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="season-chip" href="seasonal.html" data-season-chip><i></i><span data-season-label>Winter 2026/27</span></a>
+        <a class="btn btn--small btn--light" href="contacto.html">
+          Plan a trip <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mega-menu" id="mega-destinations" data-mega aria-hidden="true">
+    <div class="mega-menu__inner container container--wide">
+      <div class="mega-menu__intro">
+        <span class="eyebrow">209 places · 9 regions</span>
+        <h2>One country, edited properly.</h2>
+        <p>Regional field guides, mapped places and routes that leave room for the weather to change your mind.</p>
+        <a class="link-arrow" href="destinations.html">Open the destination atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="mega-regions">
+        <a href="region-hokkaido.html"><span>Hokkaido</span><span>20</span></a><a href="region-tohoku.html"><span>Tohoku</span><span>28</span></a><a href="region-kanto.html"><span>Kanto</span><span>26</span></a><a href="region-chubu.html"><span>Chubu</span><span>43</span></a><a href="region-kansai.html"><span>Kansai</span><span>20</span></a><a href="region-chugoku.html"><span>Chugoku</span><span>20</span></a><a href="region-shikoku.html"><span>Shikoku</span><span>13</span></a><a href="region-kyushu.html"><span>Kyushu</span><span>34</span></a><a href="region-okinawa.html"><span>Okinawa</span><span>05</span></a>
+      </div>
+      <aside class="mega-menu__aside">
+        <h3>Start with</h3>
+        <a href="mapa.html">The interactive map</a>
+        <a href="interests.html">Experiences</a>
+        <a href="plan.html">Plan your trip</a>
+        <a href="journal.html">The journal</a>
+        <a href="seasonal.html">Seasonal guide</a>
+        <a href="pacotes.html">Routes &amp; prices</a>
+        <a class="mega-menu__season" href="seasonal.html"><i></i><span data-season-label>Winter 2026/27</span></a>
+      </aside>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" data-menu>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="destinations.html">Destinations <span>01</span></a>
+      <a href="interests.html">Experiences <span>02</span></a>
+      <a href="plan.html">Plan your trip <span>03</span></a>
+      <a href="journal.html">Journal <span>04</span></a>
+      <a href="seasonal.html">Seasons <span>05</span></a>
+      <a href="mapa.html">The map <span>06</span></a>
+      <a href="sobre.html">Studio <span>07</span></a>
+      <a href="contacto.html">Contact <span>08</span></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <div class="mobile-menu__group">
+        <span class="mobile-menu__group-label">Regions</span>
+        <div class="mobile-menu__regions">
+          <a href="region-hokkaido.html">Hokkaido</a><a href="region-tohoku.html">Tohoku</a><a href="region-kanto.html">Kanto</a><a href="region-chubu.html">Chubu</a><a href="region-kansai.html">Kansai</a><a href="region-chugoku.html">Chugoku</a><a href="region-shikoku.html">Shikoku</a><a href="region-kyushu.html">Kyushu</a><a href="region-okinawa.html">Okinawa</a>
+        </div>
+      </div>
+      <span class="mono">Kuroki Tours — Japan</span>
+      <a href="mailto:hello@kurokitours.com">hello@kurokitours.com</a>
+      <span class="small">One country, nine regions, 209 places worth getting to know.</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero hero--compact contact-hero" aria-labelledby="contact-title">
+      <div class="hero__media">
+        <picture>
+          <source media="(max-width: 640px)" srcset="assets/img/fuji-water-900.jpg">
+          <img src="assets/img/fuji-water-2400.jpg"
+               srcset="assets/img/fuji-water-900.jpg 900w, assets/img/fuji-water-1600.jpg 1600w, assets/img/fuji-water-2400.jpg 2400w"
+               sizes="100vw" fetchpriority="high" style="object-position:center 62%;"
+               alt="Mount Fuji reflected across still water at dawn">
+        </picture>
+      </div>
+      <div class="hero__scrim"></div>
+      <div class="hero__inner container container--wide">
+        <div class="hero__content">
+          <nav class="crumbs" aria-label="Breadcrumb" style="margin-bottom:22px;">
+            <a href="index.html">Home</a><span>/</span><span>Contact</span>
+          </nav>
+          <p class="eyebrow hero__kicker">Contact · The studio</p>
+          <h1 class="hero__title" id="contact-title" style="max-width:12ch;">
+            <span class="line"><span>Tell us about</span></span>
+            <span class="line"><span><em>your Japan.</em></span></span>
+          </h1>
+          <div class="hero__sub">
+            <p>Dates, doubts, dietary needs, a route that almost fits. Write it down — a person reads every message, and the answer is usually useful.</p>
+            <div class="hero__actions">
+              <a class="btn btn--red" href="#enquiry">
+                Start a note
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg>
+              </a>
+              <a class="btn btn--ghost-light" href="mailto:hello@kurokitours.com">hello@kurokitours.com
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="enquiry" aria-labelledby="enquiry-title">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <div>
+              <p class="eyebrow" data-reveal>Before you write</p>
+              <h2 id="enquiry-title" data-reveal style="margin-top:18px;max-width:12ch;">A real reply, not a sales script.</h2>
+              <p class="lead" data-reveal style="margin-top:18px;">Tell us what you’re trying to make happen. We’ll tell you honestly whether one of the routes fits — or whether you’d be better off with a different kind of trip.</p>
+            </div>
+
+            <div class="contact-info__block" data-reveal>
+              <span class="mono">Email</span>
+              <a href="mailto:hello@kurokitours.com">hello@kurokitours.com</a>
+              <p style="margin-top:8px;">For route questions, accessibility needs, press or collaborations.</p>
+            </div>
+            <div class="contact-info__block" data-reveal>
+              <span class="mono">Response</span>
+              <p>Within two working days, usually faster. If you’re already in Japan and something is urgent, put “on the ground” in the subject line.</p>
+            </div>
+            <div class="contact-info__block" data-reveal>
+              <span class="mono">The honest bit</span>
+              <p>Kuroki is a concept project. The guides and map are complete prototypes; there is no live checkout and no bookings are taken. We’re happy to talk through the thinking anyway.</p>
+            </div>
+            <div class="contact-info__block" data-reveal>
+              <span class="mono">Elsewhere</span>
+              <p>No social accounts to keep up with. The map is the best place to see what we’re about.</p>
+              <a class="link-arrow" href="mapa.html" style="margin-top:10px;">Open the map
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-card" data-reveal>
+            <p class="mono muted" style="margin-bottom:8px;">Enquiry form</p>
+            <h2 class="display" style="font-size:clamp(1.9rem,3vw,2.6rem);margin-bottom:24px;">A few details help.</h2>
+
+            <form class="form" data-contact-form novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Your name</label>
+                  <input id="name" name="name" type="text" autocomplete="name" placeholder="How should we address you?" required>
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="route">Route you’re curious about</label>
+                  <select id="route" name="route">
+                    <option value="">Not sure yet</option>
+                    <option value="Essencial">Essencial — 3 days, Tokyo</option>
+                    <option value="Explorador">Explorador — 6 days, Tokyo + Kyoto</option>
+                    <option value="Imersão">Imersão — 9 days, three cities</option>
+                    <option value="Something else">Something else</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="dates">Travel window</label>
+                  <input id="dates" name="dates" type="text" placeholder="e.g. late March 2027, 8 nights">
+                </div>
+              </div>
+              <div class="field">
+                <label for="message">What are you trying to make happen?</label>
+                <textarea id="message" name="message" placeholder="Tell us about the trip, the people, and anything that would make a route work or not work for you." required></textarea>
+              </div>
+              <label class="check" for="consent">
+                <input id="consent" name="consent" type="checkbox" required>
+                <span>I understand this is a concept project and that submitting this form opens my email app. No data is stored on this site.</span>
+              </label>
+              <div class="form__foot">
+                <button class="btn btn--red" type="submit">
+                  Send enquiry
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <span class="form__note">No mailing list · no tracking</span>
+              </div>
+              <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper-2" id="practical" aria-labelledby="practical-title">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-head__label">
+            <span class="eyebrow">Practical info</span>
+            <span class="mono">Quick answers</span>
+          </div>
+          <div class="sec-head__body">
+            <h2 class="sec-head__title" id="practical-title">The boring parts, answered.</h2>
+            <p class="sec-head__copy">Because “we’ll send details later” is not a plan. These are the things people usually ask before choosing a route.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-3 section-body">
+          <div class="feature" data-reveal>
+            <span class="feature__icon"><img src="assets/icons/wallet-linear.svg" alt="" aria-hidden="true"></span>
+            <h3>Flights &amp; hotels</h3>
+            <p>Not included. You book directly, which keeps you free to use points, stay with friends or choose your own comfort level. We tell you which neighbourhoods make each route work.</p>
+          </div>
+          <div class="feature" data-reveal>
+            <span class="feature__icon"><img src="assets/icons/calendar-linear.svg" alt="" aria-hidden="true"></span>
+            <h3>When to go</h3>
+            <p>Spring and autumn are the postcard seasons, and the busiest. The guides include seasonal variants and early-start sequences for both, plus honest notes on heat, rain and crowds.</p>
+          </div>
+          <div class="feature" data-reveal>
+            <span class="feature__icon"><img src="assets/icons/bus-linear.svg" alt="" aria-hidden="true"></span>
+            <h3>Getting around</h3>
+            <p>Every stop includes the nearest station and exit. Transport requests hand off to Google Maps for live directions; the concept site does not book or pay for tickets.</p>
+          </div>
+          <div class="feature" data-reveal>
+            <span class="feature__icon"><img src="assets/icons/ticket-linear.svg" alt="" aria-hidden="true"></span>
+            <h3>Access period</h3>
+            <p>Guides are designed for twelve months of access from first open. That covers a moved trip, a return visit, or a friend borrowing the route for their own journey.</p>
+          </div>
+          <div class="feature" data-reveal>
+            <span class="feature__icon"><img src="assets/icons/letter-linear.svg" alt="" aria-hidden="true"></span>
+            <h3>Language</h3>
+            <p>The guides are in English, with Japanese place names and phrases where they help. Station names are written in both scripts so you can match a sign.</p>
+          </div>
+          <div class="feature" data-reveal>
+            <span class="feature__icon"><img src="assets/icons/compass-linear.svg" alt="" aria-hidden="true"></span>
+            <h3>Accessibility</h3>
+            <p>Routes flag step-heavy temples, narrow alleys and long walking days. If you have mobility requirements, write before choosing — we’ll tell you what genuinely works.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-head__label">
+            <span class="eyebrow">FAQ</span>
+            <span class="mono">Before you write</span>
+          </div>
+          <div class="sec-head__body">
+            <h2 class="sec-head__title" id="faq-title">Maybe it’s already here.</h2>
+            <p class="sec-head__copy">A few questions that come up often. If yours isn’t answered, use the form above — we don’t mind.</p>
+          </div>
+        </div>
+
+        <div class="section-body" style="max-width:900px;">
+          <details class="acc" open>
+            <summary class="acc__summary">
+              <span class="acc__num">01</span>
+              <span class="acc__title">Can you build a custom route?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__body"><p>The three routes are designed to cover most first trips. If your dates or interests sit outside them — a family with young children, a food-focused week, a slower pace — tell us what you need. Custom work is considered case by case, and we’ll say no if we can’t do it well.</p></div>
+          </details>
+          <details class="acc">
+            <summary class="acc__summary">
+              <span class="acc__num">02</span>
+              <span class="acc__title">Is the map free to use?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__body"><p>Yes. The interactive map is open to browse, including spot notes and transport hand-offs. It’s a preview of the kind of detail inside the guides, not a replacement for the day-by-day route.</p></div>
+          </details>
+          <details class="acc">
+            <summary class="acc__summary">
+              <span class="acc__num">03</span>
+              <span class="acc__title">Do you accept commissions or sponsored spots?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__body"><p>No. Nothing on a route is paid placement, and no venue has approved or sponsored its inclusion. If that changes, it will be labelled in the guide. The point of a recommendation is that you can trust it.</p></div>
+          </details>
+          <details class="acc">
+            <summary class="acc__summary">
+              <span class="acc__num">04</span>
+              <span class="acc__title">I’m travelling solo. Is that fine?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__body"><p>Very. All three routes work well solo, and the notes include counter seating, late-night safety and the etiquette of eating alone. Japan is one of the easiest countries in the world to travel by yourself; the guide just removes the small frictions.</p></div>
+          </details>
+          <details class="acc">
+            <summary class="acc__summary">
+              <span class="acc__num">05</span>
+              <span class="acc__title">Who made this site and its photography?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__body"><p>This is an independent concept project. The identity, layout and vector page files were designed for it. Photography is licensed from Unsplash, with credits listed in the project README. Map data is © OpenStreetMap contributors, using standard OpenStreetMap tiles. No real customer reviews are presented.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--flush-top" aria-label="Map link">
+      <div class="container">
+        <div class="cta-panel" data-reveal>
+          <img src="assets/img/lantern-alley-2400.jpg" srcset="assets/img/lantern-alley-900.jpg 900w, assets/img/lantern-alley-1600.jpg 1600w, assets/img/lantern-alley-2400.jpg 2400w" sizes="100vw" loading="lazy" alt="A narrow night alley with a red paper lantern">
+          <div class="cta-panel__body">
+            <p class="eyebrow eyebrow--plain" style="margin-bottom:16px;">Or just start looking</p>
+            <h2>Let the map answer first.</h2>
+            <p>Twenty-four stops, three cities, and a better sense of what each route feels like. No form required.</p>
+            <div class="cta-panel__actions">
+              <a class="btn btn--red" href="mapa.html">
+                Open the map
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s7-6.1 7-12A7 7 0 0 0 5 9c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.2"/></svg>
+              </a>
+              <a class="btn btn--ghost-light" href="pacotes.html">See the routes
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer class="site-footer site-footer--atelier">
+    <div class="container container--wide">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <img class="site-footer__logo" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours" width="200" height="72">
+          <p>A small travel atelier for Japan: nine regions, 209 mapped places and field guides written like a friend lives there. Independent, unhurried, and allergic to tour buses.</p>
+          <div class="site-footer__newsletter">
+            <span class="mono">Postcards, monthly</span>
+            <form data-newsletter novalidate>
+              <label class="sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" type="email" name="email" placeholder="you@example.com" required>
+              <button type="submit">Join</button>
+            </form>
+            <span class="newsletter-form__status" data-newsletter-status role="status"></span>
+          </div>
+          <a class="link-arrow link-arrow--light" href="mailto:hello@kurokitours.com">hello@kurokitours.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <div class="footer-links">
+            <a href="destinations.html">All destinations</a>
+            <a href="interests.html">Experiences</a>
+            <a href="interests.html">Temples &amp; shrines</a>
+            <a href="mapa.html">Interactive map</a>
+            <a href="seasonal.html">Seasons</a>
+          </div>
+        </div>
+        <div>
+          <h2>Plan</h2>
+          <div class="footer-links">
+            <a href="plan-before-you-go.html">Before you go</a>
+            <a href="plan-itineraries.html">Itineraries</a>
+            <a href="plan-transport.html">Getting around</a>
+            <a href="plan-stay.html">Where to stay</a>
+            <a href="pacotes.html">Routes &amp; prices</a>
+          </div>
+        </div>
+        <div>
+          <h2>Journal</h2>
+          <div class="footer-links">
+            <a href="journal.html">All field notes</a>
+            <a href="series-recovery-reports.html">3.11 Recovery Reports</a>
+            <a href="series-wild-japan.html">Wild Japan</a>
+            <a href="news.html">Travel news</a>
+            <a href="forum.html">The forum</a>
+          </div>
+        </div>
+        <div>
+          <h2>Studio</h2>
+          <div class="footer-links">
+            <a href="sobre.html">About Kuroki</a>
+            <a href="contacto.html">Contact</a>
+            <a href="newsletter.html">Postcards</a>
+            <a href="advertise.html">Advertise</a>
+            <a href="careers.html">Careers</a>
+            <a href="admin.html">Admin demo</a>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> Kuroki Tours. Concept travel project, not a live booking service. Prices are indicative. Photography: Unsplash and Wikimedia Commons (see <a href="credits.html">credits</a>). Reviews are sample editorial content. Map data © OpenStreetMap contributors; map tiles need an internet connection.</p>
+        <p><a href="privacy.html">Privacy &amp; terms</a> · <a href="404.html">Not found?</a> · No cookies, no trackers, no group flag.</p>
+      </div>
+      <div class="site-footer__word" aria-hidden="true">KUROKI</div>
+    </div>
+  </footer>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

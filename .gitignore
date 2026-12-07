@@ -1,0 +1,37 @@
+# Delivery archives are distributed separately.
+# Both exceed GitHub's 100 MB per-file limit.
+*.zip
+SHA256SUMS.txt
+
+# Local QA output and screenshots (keep the machine-readable report)
+tools/qa/*
+!tools/qa/report.json
+
+# Tooling dependencies and caches
+tools/node_modules/
+__pycache__/
+*.pyc
+*.bak
+.DS_Store
+Thumbs.db
+
+# One-off development helpers and working files
+chars.txt
+count-chars.py
+fix-comments.py
+fix-footers.py
+fix-mojibake.py
+list-bad.py
+show-lines.py
+tools/_*
+tools/debug-index.mjs
+tools/find-overflow.mjs
+tools/shoot-pricing.mjs
+tools/guide-photo-contact.jpg
+tools/guide-photo-finalists.jpg
+tools/logo-*.png
+tools/logo-preview.html
+tools/figma-fonts.css
+tools/image-candidates.txt
+tools/more-candidates.txt
+tools/wiki-page-images.txt

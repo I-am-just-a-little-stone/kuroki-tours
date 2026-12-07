@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hakodate — Hokkaido field guide | Kuroki Tours</title>
+  <meta name="description" content="A port city with a morning market, a mountain night view and a waterfront that remembers the Meiji era. It is the natural last stop in Hokkaido, and a good">
+  <meta property="og:title" content="Hakodate — Hokkaido field guide | Kuroki Tours">
+  <meta property="og:description" content="A port city with a morning market, a mountain night view and a waterfront that remembers the Meiji era. It is the natural last stop in Hokkaido, and a good">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/hokkaido-hakodate-1600.jpg">
+  <meta name="theme-color" content="#0B1B2B">
+  <link rel="icon" href="assets/brand/kuroki-favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/hokkaido-hakodate-1600.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/premium.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/vendor/leaflet.css">
+  <link rel="stylesheet" href="assets/vendor/MarkerCluster.css">
+  <link rel="stylesheet" href="assets/vendor/MarkerCluster.Default.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristDestination","name":"Hakodate","description":"A port city with a morning market, a mountain night view and a waterfront that remembers the Meiji era. It is the natura","geo":{"@type":"GeoCoordinates","latitude":41.76879,"longitude":140.72901},"address":{"@type":"PostalAddress","addressCountry":"JP"}}</script>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var stored = localStorage.getItem('kuroki.season');
+        var season = stored ? JSON.parse(stored) : null;
+        var month = new Date().getMonth();
+        var auto = month >= 2 && month <= 4 ? 'spring' : month >= 5 && month <= 7 ? 'summer' : month >= 8 && month <= 10 ? 'autumn' : 'winter';
+        root.setAttribute('data-season', ['spring', 'summer', 'autumn', 'winter'].indexOf(season) !== -1 ? season : auto);
+      } catch (error) {
+        root.setAttribute('data-season', 'winter');
+      }
+    })();
+  </script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header site-header--atelier " data-header>
+    <div class="site-header__inner container container--wide">
+      <a class="brand" href="index.html" aria-label="Kuroki Tours — home">
+        <img class="brand__logo brand__logo--light" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours">
+        <img class="brand__logo brand__logo--dark" src="assets/brand/kuroki-logo-horizontal.svg" alt="" aria-hidden="true">
+      </a>
+      <nav class="main-nav main-nav--wide" aria-label="Primary">
+        <button class="nav-button" type="button" aria-expanded="false" aria-controls="mega-destinations" data-mega-toggle>
+          Destinations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <a href="interests.html">Experiences</a><a href="plan.html">Plan</a><a href="journal.html">Journal</a><a href="seasonal.html">Seasons</a><a href="mapa.html">Map</a><a href="sobre.html">Studio</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="season-chip" href="seasonal.html" data-season-chip><i></i><span data-season-label>Winter 2026/27</span></a>
+        <a class="btn btn--small btn--light" href="contacto.html">
+          Plan a trip <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mega-menu" id="mega-destinations" data-mega aria-hidden="true">
+    <div class="mega-menu__inner container container--wide">
+      <div class="mega-menu__intro">
+        <span class="eyebrow">209 places · 9 regions</span>
+        <h2>One country, edited properly.</h2>
+        <p>Regional field guides, mapped places and routes that leave room for the weather to change your mind.</p>
+        <a class="link-arrow" href="destinations.html">Open the destination atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="mega-regions">
+        <a href="region-hokkaido.html"><span>Hokkaido</span><span>20</span></a><a href="region-tohoku.html"><span>Tohoku</span><span>28</span></a><a href="region-kanto.html"><span>Kanto</span><span>26</span></a><a href="region-chubu.html"><span>Chubu</span><span>43</span></a><a href="region-kansai.html"><span>Kansai</span><span>20</span></a><a href="region-chugoku.html"><span>Chugoku</span><span>20</span></a><a href="region-shikoku.html"><span>Shikoku</span><span>13</span></a><a href="region-kyushu.html"><span>Kyushu</span><span>34</span></a><a href="region-okinawa.html"><span>Okinawa</span><span>05</span></a>
+      </div>
+      <aside class="mega-menu__aside">
+        <h3>Start with</h3>
+        <a href="mapa.html">The interactive map</a>
+        <a href="interests.html">Experiences</a>
+        <a href="plan.html">Plan your trip</a>
+        <a href="journal.html">The journal</a>
+        <a href="seasonal.html">Seasonal guide</a>
+        <a href="pacotes.html">Routes &amp; prices</a>
+        <a class="mega-menu__season" href="seasonal.html"><i></i><span data-season-label>Winter 2026/27</span></a>
+      </aside>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" data-menu>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="destinations.html">Destinations <span>01</span></a>
+      <a href="interests.html">Experiences <span>02</span></a>
+      <a href="plan.html">Plan your trip <span>03</span></a>
+      <a href="journal.html">Journal <span>04</span></a>
+      <a href="seasonal.html">Seasons <span>05</span></a>
+      <a href="mapa.html">The map <span>06</span></a>
+      <a href="sobre.html">Studio <span>07</span></a>
+      <a href="contacto.html">Contact <span>08</span></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <div class="mobile-menu__group">
+        <span class="mobile-menu__group-label">Regions</span>
+        <div class="mobile-menu__regions">
+          <a href="region-hokkaido.html">Hokkaido</a><a href="region-tohoku.html">Tohoku</a><a href="region-kanto.html">Kanto</a><a href="region-chubu.html">Chubu</a><a href="region-kansai.html">Kansai</a><a href="region-chugoku.html">Chugoku</a><a href="region-shikoku.html">Shikoku</a><a href="region-kyushu.html">Kyushu</a><a href="region-okinawa.html">Okinawa</a>
+        </div>
+      </div>
+      <span class="mono">Kuroki Tours — Japan</span>
+      <a href="mailto:hello@kurokitours.com">hello@kurokitours.com</a>
+      <span class="small">One country, nine regions, 209 places worth getting to know.</span>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <section class="dest-hero">
+      <div class="dest-hero__media">
+        <img src="assets/img/hokkaido-hakodate-2400.jpg" srcset="assets/img/hokkaido-hakodate-900.jpg 900w, assets/img/hokkaido-hakodate-1600.jpg 1600w, assets/img/hokkaido-hakodate-2400.jpg 2400w" sizes="100vw" alt="Hakodate, Hokkaido, Japan" loading="eager" decoding="async" fetchpriority="high">
+      </div>
+      <div class="dest-hero__inner container container--wide">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="destinations.html">Japan</a><span aria-hidden="true">/</span><a href="region-hokkaido.html">Hokkaido</a><span aria-hidden="true">/</span><span>Hakodate</span></nav>
+        <div class="dest-hero__top" style="margin-top:22px;">
+          <span class="pill pill--glass">Hokkaido</span>
+          <a class="pill pill--outline-light" href="interest-food.html">Food &amp; drink</a>
+        </div>
+        <h1>Hakodate</h1>
+        <p class="dest-hero__lead">A port city with a morning market, a mountain night view and a waterfront that remembers the Meiji era. It is the natural last stop in Hokkaido, and a good one.</p>
+        <div class="dest-hero__meta">
+          <span>Field guide Hakodate</span>
+          <span>June to October · February for snow</span>
+          <span>41.769°N · 140.729°E</span>
+          <a href="mapa.html?spot=hakodate">Open in map</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="dest-layout">
+          <div class="dest-content">
+            <div data-reveal>
+              <span class="eyebrow">01 / The place</span>
+              <h2 style="margin-top:16px;">Why Hakodate belongs on the list.</h2>
+              <div class="dest-prose mt-2">
+                <p>A port city with a morning market, a mountain night view and a waterfront that remembers the Meiji era. It is the natural last stop in Hokkaido, and a good one.</p>
+                <p>Hakodate is best approached through its kitchens. Start with the market or the station counter, take one long lunch, and leave dinner to a place with a short menu and a full room. The point is not to tick off famous restaurants; it is to eat where the city actually eats.</p>
+                <p>The Hokkaido chapter of the atlas runs on a simple idea: the north, in full. We keep Hakodate in the field guide because it rewards the kind of traveller who would rather stay one night longer than see one more thing.</p>
+              </div>
+            </div>
+
+            <figure class="pull-quote" data-reveal>
+              <p>“The best table is rarely the one with the longest queue.”</p>
+              <cite>Kuroki field note · Hakodate</cite>
+            </figure>
+
+            <div data-reveal>
+              <span class="eyebrow">02 / A day, well spent</span>
+              <h2 style="margin-top:16px;">The shape of the day.</h2>
+              <div class="day-plan mt-2">
+                <div class="day-plan__item"><span class="day-plan__time">07:30</span><div><h3>Market breakfast</h3><p>Go early, buy one thing you cannot name, and eat it standing up. Save the famous restaurant for another day.</p></div></div>
+                <div class="day-plan__item"><span class="day-plan__time">13:00</span><div><h3>The middle hours</h3><p>One long lunch, then a food hall or a market street. Walk between the two rather than taking the train.</p></div></div>
+                <div class="day-plan__item"><span class="day-plan__time">18:30</span><div><h3>Evening</h3><p>One counter, a short menu and a local sake. Ask the server what they would order.</p></div></div>
+              </div>
+            </div>
+
+            <div data-reveal>
+              <span class="eyebrow">03 / Practical</span>
+              <h2 style="margin-top:16px;">The details that matter.</h2>
+              <div class="practical-grid">
+                <div><span class="mono">Best months</span><p>June to October · February for snow</p></div>
+                <div><span class="mono">Suggested stay</span><p>2 nights. Add a night if you are coming from far away.</p></div>
+                <div><span class="mono">Getting there</span><p>Main regional gateways: New Chitose (CTS). Use the map pin for the last mile.</p></div>
+                <div><span class="mono">With Kuroki</span><p>Fold Hakodate into a <a href="plan-itineraries.html">custom itinerary</a> or use it as a day inside a fixed route.</p></div>
+                <div><span class="mono">Access</span><p>The pin is approximate. Check seasonal roads, trail closures and the last bus before you commit the day.</p></div>
+                <div><span class="mono">Pair it with</span><p>Shiretoko, Daisetsuzan, Sapporo</p></div>
+              </div>
+            </div>
+
+            <div data-reveal>
+              <span class="eyebrow">04 / Nearby</span>
+              <h2 style="margin-top:16px;">Keep going.</h2>
+              <div class="dest-grid mt-2">
+        <a class="dest-card" href="dest-shiretoko.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/hokkaido-shiretoko-2400.jpg" srcset="assets/img/hokkaido-shiretoko-900.jpg 900w, assets/img/hokkaido-shiretoko-1600.jpg 1600w, assets/img/hokkaido-shiretoko-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Shiretoko, Hokkaido" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Shiretoko</h3>
+            <p class="dest-card__note">A UNESCO peninsula at the end of Hokkaido, where the forest falls directly into the Okhotsk Sea. Come for drift ice in winter, bears on the far shore and a sense of edge that no other Japanese landscape gives you.</p>
+            <div class="dest-card__foot">
+              <span>Nature, Hiking</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-daisetsuzan.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/hokkaido-daisetsuzan-2400.jpg" srcset="assets/img/hokkaido-daisetsuzan-900.jpg 900w, assets/img/hokkaido-daisetsuzan-1600.jpg 1600w, assets/img/hokkaido-daisetsuzan-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Daisetsuzan, Hokkaido" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Daisetsuzan</h3>
+            <p class="dest-card__note">Japan&#x27;s largest national park is a high volcanic playground of alpine meadows and early autumn colour. In September the slopes turn first, while the rest of the country is still in summer.</p>
+            <div class="dest-card__foot">
+              <span>Nature, Hiking</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-sapporo.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/hokkaido-sapporo-900.jpg" srcset="assets/img/hokkaido-sapporo-900.jpg 900w" sizes="(max-width: 760px) 50vw, 25vw" alt="Sapporo, Hokkaido" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Sapporo</h3>
+            <p class="dest-card__note">A city that takes both snow and dinner seriously. Sapporo is the right first night in Hokkaido: easy rail, lamb grills, late-night ramen and a grid that is unusually simple to read.</p>
+            <div class="dest-card__foot">
+              <span>City, Food &amp; drink</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a></div>
+            </div>
+
+            <div class="article-foot">
+              <a class="btn btn--ghost btn--small" href="region-hokkaido.html">Back to Hokkaido <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="link-arrow" href="mapa.html?spot=hakodate">Open Hakodate on the map <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+
+          <aside class="side-sticky">
+            <div class="side-card">
+              <h2>Field notes</h2>
+              <dl class="side-facts">
+                <div><dt>Region</dt><dd>Hokkaido</dd></div>
+                <div><dt>Prefectures</dt><dd>1</dd></div>
+                <div><dt>Best months</dt><dd>June to October · February for snow</dd></div>
+                <div><dt>Suggested stay</dt><dd>2 nights</dd></div>
+                <div><dt>Interest</dt><dd><a href="interest-food.html">Food &amp; drink</a></dd></div>
+              </dl>
+            </div>
+            <div class="side-map" data-map-single="{&quot;lat&quot;: 41.76879, &quot;lng&quot;: 140.72901, &quot;name&quot;: &quot;Hakodate&quot;, &quot;page&quot;: &quot;dest-hakodate.html&quot;, &quot;region&quot;: &quot;Hokkaido&quot;, &quot;slug&quot;: &quot;hakodate&quot;}" aria-label="Map of Hakodate"></div>
+            <div class="side-card side-card--ink">
+              <h2>Build it into a trip</h2>
+              <p>Tell us what you are trying to make happen — a first trip, a return visit, a slow week with one mountain in the middle.</p>
+              <a class="btn btn--light btn--small" href="contacto.html?route=hakodate">Ask the studio <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+            <div class="side-card">
+              <h2>More Hokkaido</h2>
+              <div class="side-links">
+                <a href="dest-shiretoko.html">Shiretoko<span>Guide</span></a><a href="dest-daisetsuzan.html">Daisetsuzan<span>Guide</span></a><a href="dest-sapporo.html">Sapporo<span>Guide</span></a>
+                <a href="region-hokkaido.html">All 20 places<span>Region</span></a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper-2">
+      <div class="container">
+        <div class="newsletter-band">
+          <div>
+            <span class="eyebrow eyebrow--plain" style="color:var(--season-accent-soft);">Next step</span>
+            <h2 style="margin-top:14px;">Put Hakodate in a route.</h2>
+            <p>We can build a day, a week or three weeks around this place. No booking engine, no group flag — just a plan written for your dates.</p>
+          </div>
+          <div style="display:grid;gap:10px;">
+            <a class="btn btn--red" href="contacto.html?route=hakodate">Start a plan <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost-light" href="pacotes.html">See fixed routes</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer site-footer--atelier">
+    <div class="container container--wide">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <img class="site-footer__logo" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours" width="200" height="72">
+          <p>A small travel atelier for Japan: nine regions, 209 mapped places and field guides written like a friend lives there. Independent, unhurried, and allergic to tour buses.</p>
+          <div class="site-footer__newsletter">
+            <span class="mono">Postcards, monthly</span>
+            <form data-newsletter novalidate>
+              <label class="sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" type="email" name="email" placeholder="you@example.com" required>
+              <button type="submit">Join</button>
+            </form>
+            <span class="newsletter-form__status" data-newsletter-status role="status"></span>
+          </div>
+          <a class="link-arrow link-arrow--light" href="mailto:hello@kurokitours.com">hello@kurokitours.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <div class="footer-links">
+            <a href="destinations.html">All destinations</a>
+            <a href="interests.html">Experiences</a>
+            <a href="interests.html">Temples &amp; shrines</a>
+            <a href="mapa.html">Interactive map</a>
+            <a href="seasonal.html">Seasons</a>
+          </div>
+        </div>
+        <div>
+          <h2>Plan</h2>
+          <div class="footer-links">
+            <a href="plan-before-you-go.html">Before you go</a>
+            <a href="plan-itineraries.html">Itineraries</a>
+            <a href="plan-transport.html">Getting around</a>
+            <a href="plan-stay.html">Where to stay</a>
+            <a href="pacotes.html">Routes &amp; prices</a>
+          </div>
+        </div>
+        <div>
+          <h2>Journal</h2>
+          <div class="footer-links">
+            <a href="journal.html">All field notes</a>
+            <a href="series-recovery-reports.html">3.11 Recovery Reports</a>
+            <a href="series-wild-japan.html">Wild Japan</a>
+            <a href="news.html">Travel news</a>
+            <a href="forum.html">The forum</a>
+          </div>
+        </div>
+        <div>
+          <h2>Studio</h2>
+          <div class="footer-links">
+            <a href="sobre.html">About Kuroki</a>
+            <a href="contacto.html">Contact</a>
+            <a href="newsletter.html">Postcards</a>
+            <a href="advertise.html">Advertise</a>
+            <a href="careers.html">Careers</a>
+            <a href="admin.html">Admin demo</a>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> Kuroki Tours. Concept travel project, not a live booking service. Prices are indicative. Photography: Unsplash and Wikimedia Commons (see <a href="credits.html">credits</a>). Reviews are sample editorial content. Map data © OpenStreetMap contributors; map tiles need an internet connection.</p>
+        <p><a href="privacy.html">Privacy &amp; terms</a> · <a href="404.html">Not found?</a> · No cookies, no trackers, no group flag.</p>
+      </div>
+      <div class="site-footer__word" aria-hidden="true">KUROKI</div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/vendor/leaflet.js"></script>
+  <script src="assets/vendor/leaflet.markercluster.js"></script>
+  <script src="assets/js/map.js"></script>
+</body>
+</html>

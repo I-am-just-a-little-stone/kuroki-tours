@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delivery report — Kuroki Tours</title>
+  <meta name="description" content="Delivery report for the Kuroki Tours website: scope, content inventory, admin demo, quality assurance, asset credits and known limitations.">
+  <meta name="theme-color" content="#0B1B2B">
+  <link rel="icon" href="assets/brand/kuroki-favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face {
+      font-family: "Fraunces";
+      src: url("assets/fonts/fraunces-variable-latin.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Jakarta";
+      src: url("assets/fonts/plus-jakarta-sans-variable-latin.woff2") format("woff2");
+      font-weight: 200 800;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Plex Mono";
+      src: url("assets/fonts/ibm-plex-mono-regular-latin.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      --ink: #0b1b2b;
+      --ink-2: #13283d;
+      --paper: #f4f0e6;
+      --paper-2: #ece6d8;
+      --white: #fffdf8;
+      --red: #d6202a;
+      --muted: #5d6a74;
+      --line: rgba(11, 27, 43, 0.14);
+      --line-strong: rgba(11, 27, 43, 0.3);
+      --display: "Fraunces", Georgia, serif;
+      --body: "Jakarta", "Segoe UI", sans-serif;
+      --mono: "Plex Mono", "Consolas", monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--body);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    h1, h2, h3, p, ul, ol, figure { margin: 0; }
+    .mono {
+      font-family: var(--mono);
+      font-size: 9px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .wrap { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(244, 240, 230, 0.92);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(14px);
+    }
+    .topbar__in {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 68px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand img { width: 88px; height: auto; display: block; }
+    .brand span { font-family: var(--mono); font-size: 8px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+    .topbar__links { display: flex; align-items: center; gap: 18px; }
+    .topbar__links a {
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--muted);
+    }
+    .topbar__links a:hover { color: var(--red); }
+    .topbar__links .cta {
+      padding: 9px 14px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      color: var(--ink);
+    }
+    .hero { padding: 82px 0 62px; border-bottom: 1px solid var(--line); }
+    .hero__grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 60px; align-items: end; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--red);
+    }
+    .eyebrow::before { content: ""; width: 26px; height: 1px; background: currentColor; }
+    h1 {
+      margin-top: 22px;
+      font-family: var(--display);
+      font-weight: 350;
+      font-size: clamp(3.4rem, 7.6vw, 6.8rem);
+      line-height: 0.94;
+      letter-spacing: -0.04em;
+      max-width: 11ch;
+    }
+    h1 em { font-style: italic; font-weight: 300; color: var(--red); }
+    .hero__lead { max-width: 52ch; margin-top: 26px; color: var(--muted); font-size: 1rem; line-height: 1.7; }
+    .hero__meta {
+      display: grid;
+      gap: 0;
+      border-top: 1px solid var(--line-strong);
+    }
+    .hero__meta div {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .hero__meta strong { color: var(--ink); font-weight: 400; text-align: right; }
+    main { padding-bottom: 70px; }
+    section { padding: 58px 0; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; }
+    .section-head { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 50px; margin-bottom: 34px; }
+    .section-head h2 {
+      font-family: var(--display);
+      font-weight: 350;
+      font-size: clamp(2rem, 3.6vw, 3.2rem);
+      line-height: 1;
+      letter-spacing: -0.03em;
+    }
+    .section-head p { color: var(--muted); max-width: 66ch; }
+    .section-head p + p { margin-top: 12px; }
+    .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+    .stat { background: var(--white); padding: 22px 20px; }
+    .stat strong { display: block; font-family: var(--display); font-weight: 350; font-size: clamp(2.1rem, 3.4vw, 3.2rem); line-height: 1; letter-spacing: -0.03em; }
+    .stat span { display: block; margin-top: 8px; font-family: var(--mono); font-size: 7.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .card { background: var(--white); border: 1px solid var(--line); padding: 24px; }
+    .card h3 { font-family: var(--display); font-weight: 400; font-size: 1.45rem; line-height: 1.1; margin-bottom: 10px; }
+    .card p, .card li { color: var(--muted); font-size: 0.88rem; line-height: 1.65; }
+    .card ul { padding-left: 18px; display: grid; gap: 6px; }
+    .card--dark { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+    .card--dark h3 { color: var(--paper); }
+    .card--dark p, .card--dark li { color: rgba(244, 240, 230, 0.7); }
+    .card--dark a { color: var(--paper); }
+    .card__label { display: block; margin-bottom: 14px; font-family: var(--mono); font-size: 7.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--line); background: var(--white); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+    th, td { padding: 11px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th {
+      font-family: var(--mono);
+      font-size: 7.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 400;
+      background: var(--paper-2);
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: 0; }
+    td strong { font-weight: 600; }
+    .ok { color: #2f6b47; font-family: var(--mono); font-size: 8px; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
+    .note { color: var(--muted); font-size: 0.86rem; line-height: 1.65; margin-top: 14px; max-width: 82ch; }
+    .callout {
+      border-left: 3px solid var(--red);
+      background: var(--paper-2);
+      padding: 18px 20px;
+      margin-top: 18px;
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: var(--ink-2);
+    }
+    .callout strong { font-family: var(--mono); font-size: 8px; letter-spacing: 0.1em; text-transform: uppercase; display: block; margin-bottom: 5px; }
+    .checklist { list-style: none; padding: 0; display: grid; gap: 10px; }
+    .checklist li { position: relative; padding-left: 24px; color: var(--muted); font-size: 0.88rem; line-height: 1.6; }
+    .checklist li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--red); font-size: 12px; }
+    .footer { background: var(--ink); color: var(--paper); padding: 52px 0; }
+    .footer__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; }
+    .footer h3 { font-family: var(--display); font-weight: 350; font-size: 2rem; line-height: 1.05; letter-spacing: -0.02em; max-width: 16ch; }
+    .footer p, .footer a { color: rgba(244, 240, 230, 0.66); font-size: 0.82rem; line-height: 1.7; }
+    .footer a { text-decoration: none; }
+    .footer a:hover { color: var(--paper); }
+    .footer__col span { display: block; margin-bottom: 10px; font-family: var(--mono); font-size: 7.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(244, 240, 230, 0.4); }
+    .footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 42px; padding-top: 18px; border-top: 1px solid rgba(244, 240, 230, 0.16); font-family: var(--mono); font-size: 7.5px; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(244, 240, 230, 0.38); }
+    @media (max-width: 900px) {
+      .wrap { width: calc(100% - 40px); }
+      .hero__grid, .section-head { grid-template-columns: 1fr; gap: 28px; }
+      .hero { padding-top: 56px; }
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .footer__grid { grid-template-columns: 1fr; gap: 28px; }
+      .topbar__links a:not(.cta) { display: none; }
+    }
+    @media (max-width: 540px) {
+      .stats { grid-template-columns: 1fr; }
+      .section-head h2 { font-size: 2rem; }
+    }
+    @media print {
+      @page { size: A4; margin: 16mm 15mm; }
+      body { background: #fff; font-size: 10.5pt; color: #111; }
+      .topbar, .print-hide { display: none !important; }
+      .hero { padding: 0 0 24px; }
+      h1 { font-size: 42pt; }
+      section { padding: 22px 0; page-break-inside: avoid; }
+      .section-head { grid-template-columns: 1fr; gap: 8px; margin-bottom: 18px; }
+      .section-head h2 { font-size: 22pt; }
+      .stats { grid-template-columns: repeat(4, 1fr); }
+      .stat { padding: 12px; }
+      .stat strong { font-size: 25pt; }
+      .card { padding: 14px; break-inside: avoid; }
+      .grid-2, .grid-3 { gap: 10px; }
+      .table-wrap { overflow: visible; }
+      table { font-size: 8pt; }
+      th, td { padding: 6px 8px; }
+      .footer { background: #111; padding: 22px 0; }
+      a { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap topbar__in">
+      <a class="brand" href="index.html">
+        <img src="assets/brand/kuroki-logo-horizontal.svg" alt="Kuroki Tours">
+        <span>Delivery report</span>
+      </a>
+      <nav class="topbar__links" aria-label="Report links">
+        <a href="index.html">Home</a>
+        <a href="mapa.html">Atlas</a>
+        <a href="admin.html">Admin demo</a>
+        <a class="cta" href="#" onclick="window.print(); return false;">Print / PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <span class="eyebrow">Delivery report · December 2026</span>
+        <h1>One country.<br>Nine regions.<br><em>Everything delivered.</em></h1>
+        <p class="hero__lead">The complete Kuroki Tours private travel-agency website: 137 pages, 209 mapped destinations, 69 field guides, a four-season layer, a working static admin demo, local brand and photography assets, a Figma-ready vector bundle, and this report.</p>
+      </div>
+      <div class="hero__meta" aria-label="Project metadata">
+        <div><span>Project</span><strong>Kuroki Tours</strong></div>
+        <div><span>Market</span><strong>Japan · English</strong></div>
+        <div><span>Build</span><strong>Static HTML / CSS / JS</strong></div>
+        <div><span>Pages</span><strong>137 HTML files</strong></div>
+        <div><span>Version</span><strong>1.0 · 2026/27 edition</strong></div>
+        <div><span>Status</span><strong>Delivered for review</strong></div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section id="scope">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">01 / Scope</span>
+            <h2>What is in the box.</h2>
+          </div>
+          <p>The site is a complete, plain-HTML build that runs from a folder. There is no framework, build step or database required. All fonts, icons, scripts and photography are stored locally; only the OpenStreetMap tiles in the atlas need a connection.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>137</strong><span>HTML pages</span></div>
+          <div class="stat"><strong>209</strong><span>mapped destinations</span></div>
+          <div class="stat"><strong>69</strong><span>priority field guides</span></div>
+          <div class="stat"><strong>9</strong><span>regional hubs</span></div>
+        </div>
+        <div class="grid-3" style="margin-top:22px;">
+          <div class="card">
+            <span class="card__label">The site</span>
+            <h3>Editorial travel system</h3>
+            <p>Ink, vermilion and paper; Fraunces display, Plus Jakarta Sans body, IBM Plex Mono labels. A rotating hero, nine regional atlases, interest collections, planning pages, journal series, seasonal hub, news, community and a full destination map.</p>
+          </div>
+          <div class="card">
+            <span class="card__label">The content</span>
+            <h3>209 places, 69 guides</h3>
+            <p>Every destination has a region, coordinates, interest, stay note and editorial blurb. Sixty-nine have full field guides with day plans, practical notes, nearby places, a single-place map and a distinct photograph. The remaining 140 appear in regional hubs and the searchable atlas.</p>
+          </div>
+          <div class="card card--dark">
+            <span class="card__label">The control room</span>
+            <h3>Admin demo included</h3>
+            <p>A static back office at <a href="admin.html">admin.html</a> demonstrates season and year changes, page visibility, custom pages, sample review management, settings, data export and reset. It is deliberately a front-end demo, not a CMS.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="inventory">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">02 / Inventory</span>
+            <h2>The page count, explained.</h2>
+          </div>
+          <p>The generated set is 134 pages including the 404, plus the admin, the custom-page shell and this report: 137 HTML files. The page registry in the admin lists 133 public pages and excludes the admin, the 404, the custom shell and this report.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Group</th><th>Count</th><th>Examples / notes</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Home</td><td>1</td><td>The rotating hero, seasonal board, atlas preview, journal and community entry points.</td></tr>
+              <tr><td>Atlas</td><td>2</td><td>Destinations index and the full 209-place map.</td></tr>
+              <tr><td>Routes and prices</td><td>4</td><td>Packages index, Essencial, Explorador and Imersão.</td></tr>
+              <tr><td>Studio and core</td><td>2</td><td>Studio page and contact page.</td></tr>
+              <tr><td>Experiences</td><td>11</td><td>Index plus ten interest collections: onsen, food, temples, shrines, castles, gardens, hiking, flowers, anime, shopping.</td></tr>
+              <tr><td>Regional hubs</td><td>9</td><td>Hokkaido, Tohoku, Kanto, Chubu, Kansai, Chugoku, Shikoku, Kyushu, Okinawa.</td></tr>
+              <tr><td>Destination field guides</td><td>69</td><td>Eight per region plus five for Okinawa. Day plan, practical notes, nearby places, map.</td></tr>
+              <tr><td>Plan your trip</td><td>8</td><td>Index plus before you go, itineraries, transport, stay, living, tours and learn Japan.</td></tr>
+              <tr><td>Journal</td><td>13</td><td>Index plus twelve editorial series with issue lists and reading pages.</td></tr>
+              <tr><td>News and seasons</td><td>7</td><td>Seasonal hub, news hub, cherry, autumn, closures, alerts and travel news.</td></tr>
+              <tr><td>Community and studio</td><td>7</td><td>Forum, newsletter, sumo guide, advertise, privacy, careers and credits.</td></tr>
+              <tr><td>System and tools</td><td>4</td><td>404, admin demo, custom-page shell and this report.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Spot counts are current for the 2026/27 edition: Essencial €25 / $29, Explorador €65 / $75, Imersão €135 / $150, all one-time with 12 months of access. The packages page also compares those prices with published Japan costs (checked December 2026, sources on the page) and lists optional add-ons from €12 to €49, city chapters €15–€19, gift cards €25–€135 and custom routes from €180.</p>
+      </div>
+    </section>
+
+    <section id="admin">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">03 / Admin</span>
+            <h2>A working demo, with the seams shown.</h2>
+          </div>
+          <p>The admin is a real, usable interface built on browser storage. It is intended to demonstrate the workflow and let you test content changes without a server. It cannot publish to other visitors, authenticate users or delete files from disk.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <span class="card__label">Open it</span>
+            <h3>Sign in and try it.</h3>
+            <ul>
+              <li>Page: <strong>admin.html</strong></li>
+              <li>Studio name: <code>studio</code></li>
+              <li>Password: <code>kuroki</code></li>
+              <li>Session is stored in this browser only.</li>
+            </ul>
+            <p style="margin-top:14px;"><a href="admin.html" style="color:var(--red); text-decoration:underline; text-underline-offset:3px;">Open the back office →</a></p>
+          </div>
+          <div class="card">
+            <span class="card__label">Controls</span>
+            <h3>What it actually does.</h3>
+            <ul>
+              <li>Change season and edition year across every page that loads <code>site.js</code>.</li>
+              <li>Search 133 registry pages, hide them from navigation, or restore them.</li>
+              <li>Create, edit, publish, unpublish and delete custom pages. Published pages appear in the footer and render through <code>custom.html?slug=…</code>.</li>
+              <li>Add, edit and remove the sample reviews shown on the homepage.</li>
+              <li>Turn the announcement strip and maintenance screen on and off.</li>
+              <li>Read newsletter demo entries, export state as JSON, import it, or reset everything.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout"><strong>Honest limitation</strong>All admin changes live in <code>localStorage</code> under <code>kuroki.*</code> keys. They are per-browser and per-device. Hiding a page removes its navigation links but the HTML file remains reachable by direct URL. Custom pages are records rendered by one shell, not new files. Passwords and sessions are client-side and provide no security. A production build needs a server, a database, real authentication and a deployment pipeline.</div>
+      </div>
+    </section>
+
+    <section id="qa">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">04 / Quality</span>
+            <h2>What was tested.</h2>
+          </div>
+          <p>The build was checked page by page in Chromium at 1440 px and 390 px widths, with reduced motion enabled for the structural pass. The checks cover links, images, horizontal overflow, console errors, the map, the mobile menu, the pricing layouts and the admin persistence flows.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Check</th><th>Result</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Internal links</td><td class="ok">Pass</td><td>All generated and legacy page targets resolve. External links are marked <code>target="_blank" rel="noopener"</code>.</td></tr>
+              <tr><td>Local assets</td><td class="ok">Pass</td><td>Photo, font, icon, script and stylesheet references resolve. Lazy-loaded images were verified as files, not only in-viewport loads.</td></tr>
+              <tr><td>Photography coverage</td><td class="ok">Pass</td><td>All 69 priority guides resolve to a distinct image. The four package pages share no hero or gallery image.</td></tr>
+              <tr><td>Responsive overflow</td><td class="ok">Pass</td><td>No horizontal page overflow at 1440 px, 390 px or 360 px on the sampled page set. The package pages and the new pricing layouts were checked at both widths.</td></tr>
+              <tr><td>JavaScript</td><td class="ok">Pass</td><td>No page or console errors on the core pages after the admin fix. Map tile requests depend on the network by design.</td></tr>
+              <tr><td>Atlas</td><td class="ok">Pass</td><td>209 rows, region and category filters, search, clustering, popups, transport hand-off and deep links tested.</td></tr>
+              <tr><td>Admin flows</td><td class="ok">Pass</td><td>Login, season save, page hide/restore, custom page create/render/delete, review add, settings and reset tested.</td></tr>
+              <tr><td>Accessibility basics</td><td class="ok">Pass</td><td>Skip link, semantic landmarks, labelled controls, visible focus states, reduced-motion fallbacks, decorative SVGs hidden.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">The map's OpenStreetMap tiles are the one intentional network dependency. Without a connection the page still loads, filters and lists every destination, but the tile canvas stays blank. Pins are approximate and intended for orientation, not navigation.</p>
+      </div>
+    </section>
+
+    <section id="assets">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">05 / Assets</span>
+            <h2>Credits and licences.</h2>
+          </div>
+          <p>Photography, fonts, icons and libraries are credited in the site's <a href="credits.html" style="text-decoration:underline; text-underline-offset:3px;">credits page</a>. The full attribution list for Wikimedia Commons photographs is included there and in the asset manifests in the delivery.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <span class="card__label">Typography</span>
+            <h3>Fraunces · Plus Jakarta Sans · IBM Plex Mono</h3>
+            <p>All three families are open source and bundled locally as WOFF2 for the site and TTF for design work. Fraunces is used for display, Plus Jakarta Sans for body copy and IBM Plex Mono for labels.</p>
+          </div>
+          <div class="card">
+            <span class="card__label">Imagery</span>
+            <h3>Unsplash + Wikimedia Commons</h3>
+            <p>Base photography is from Unsplash. Regional, seasonal and destination-guide images are from Wikimedia Commons under their respective licences, with author and licence recorded in <code>tools/regional-photo-manifest.json</code>, <code>tools/guide-photo-manifest.json</code> and on the credits page. All 69 priority guides use distinct images.</p>
+          </div>
+          <div class="card">
+            <span class="card__label">Code</span>
+            <h3>Local vendor copies</h3>
+            <p>Leaflet 1.9.4 (BSD-2-Clause), Leaflet.markercluster 1.5.3 (MIT), GSAP and ScrollTrigger, and Lenis are stored locally. No CDN is required at runtime.</p>
+          </div>
+          <div class="card">
+            <span class="card__label">Brand</span>
+            <h3>Original Kuroki marks</h3>
+            <p>The horizontal, stacked, mono and reversed logos, symbol, favicon and app icon are original SVGs created for this project. Source SVGs and PNG previews are in the Figma bundle.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="limits">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">06 / Limits</span>
+            <h2>What this is not.</h2>
+          </div>
+          <p>The delivery is a complete static site, not a booking platform. These limits are intentional and are mirrored in the README and in the admin interface.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <ul class="checklist">
+              <li>No real checkout, payment or user accounts. Package CTAs lead to the enquiry form.</li>
+              <li>Package prices, add-on prices and the Japan cost table are fixed editorial content for the 2026/27 edition, not live quotes or availability.</li>
+              <li>Contact and newsletter forms validate and confirm in the browser; they do not send email or store data on a server.</li>
+              <li>The admin is a local demo, not a multi-user CMS. State is per browser.</li>
+              <li>Sample reviews are invented and labelled as sample editorial content.</li>
+              <li>Destination positions are approximate. Transport links hand off to Google Maps.</li>
+            </ul>
+          </div>
+          <div class="card card--dark">
+            <span class="card__label">If this goes live</span>
+            <h3>The next build.</h3>
+            <p>A production version would add a real backend for enquiries and newsletter subscriptions, authenticated CMS users, server-rendered or deployed pages, analytics with consent, image CDN delivery, uptime monitoring and a booking/payment provider. The static build is structured so those pieces can be added without redesigning the front end.</p>
+          </div>
+        </div>
+        <div class="callout"><strong>Delivery note</strong>The ZIP packages include the full site folder, the Figma bundle, this report, the README and the build tools. The build tools are included for reproducibility but are not needed to view the site. Open <code>site/index.html</code> to start.</div>
+      </div>
+    </section>
+
+    <section id="run">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">07 / Run</span>
+            <h2>Three ways to open it.</h2>
+          </div>
+          <p>For a quick look, open <code>site/index.html</code> in a modern browser. For the map and the cleanest relative-path behaviour, serve the folder over a local HTTP server. For design review, import the SVGs from the Figma bundle.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <span class="card__label">Option 01</span>
+            <h3>Direct file</h3>
+            <p>Double-click <code>site/index.html</code>. All local pages, fonts and images work. Map tiles may be blocked by the browser's file:// policy; use option 02 for the atlas.</p>
+          </div>
+          <div class="card">
+            <span class="card__label">Option 02</span>
+            <h3>Local server</h3>
+            <p>From the project folder run <code>python -m http.server 8000 --directory site</code>, then visit <code>http://localhost:8000</code>. This is the recommended review mode.</p>
+          </div>
+          <div class="card">
+            <span class="card__label">Option 03</span>
+            <h3>Figma review</h3>
+            <p>Import the six page SVGs in <code>figma/pages</code>, install the three TTF families from <code>figma/fonts</code>, and use the brand SVGs for identity. See <code>figma/README.md</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <span class="eyebrow" style="color:#e8656b;">Kuroki Tours</span>
+          <h3>A quiet site for a country that rewards attention.</h3>
+        </div>
+        <div class="footer__col">
+          <span>Review</span>
+          <p><a href="index.html">Homepage</a><br><a href="destinations.html">Destination atlas</a><br><a href="mapa.html">The map</a><br><a href="seasonal.html">Seasonal hub</a></p>
+        </div>
+        <div class="footer__col">
+          <span>Control</span>
+          <p><a href="admin.html">Admin demo</a><br><a href="credits.html">Credits</a><br><a href="contacto.html">Contact the studio</a></p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>Kuroki Tours · delivery report · December 2026</span>
+        <span>137 pages · 209 places · 69 guides · 9 regions</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kuroki Tours — Japan, without the guesswork</title>
+  <meta name="description" content="Nine regions, 209 mapped destinations and 69 field guides across Japan. Self-guided routes, a live map and seasonal notes from a small travel studio.">
+  <meta property="og:title" content="Kuroki Tours — Japan, without the guesswork">
+  <meta property="og:description" content="Nine regions, 209 mapped destinations and 69 field guides across Japan. Self-guided routes, a live map and seasonal notes from a small travel studio.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/kanto-tokyo-1600.jpg">
+  <meta name="theme-color" content="#0B1B2B">
+  <link rel="icon" href="assets/brand/kuroki-favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/kanto-tokyo-2400.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/premium.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/vendor/leaflet.css">
+  <link rel="stylesheet" href="assets/vendor/MarkerCluster.css">
+  <link rel="stylesheet" href="assets/vendor/MarkerCluster.Default.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var stored = localStorage.getItem('kuroki.season');
+        var season = stored ? JSON.parse(stored) : null;
+        var month = new Date().getMonth();
+        var auto = month >= 2 && month <= 4 ? 'spring' : month >= 5 && month <= 7 ? 'summer' : month >= 8 && month <= 10 ? 'autumn' : 'winter';
+        root.setAttribute('data-season', ['spring', 'summer', 'autumn', 'winter'].indexOf(season) !== -1 ? season : auto);
+      } catch (error) {
+        root.setAttribute('data-season', 'winter');
+      }
+    })();
+  </script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header site-header--atelier " data-header>
+    <div class="site-header__inner container container--wide">
+      <a class="brand" href="index.html" aria-label="Kuroki Tours — home">
+        <img class="brand__logo brand__logo--light" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours">
+        <img class="brand__logo brand__logo--dark" src="assets/brand/kuroki-logo-horizontal.svg" alt="" aria-hidden="true">
+      </a>
+      <nav class="main-nav main-nav--wide" aria-label="Primary">
+        <button class="nav-button" type="button" aria-expanded="false" aria-controls="mega-destinations" data-mega-toggle>
+          Destinations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <a href="interests.html">Experiences</a><a href="plan.html">Plan</a><a href="journal.html">Journal</a><a href="seasonal.html">Seasons</a><a href="mapa.html">Map</a><a href="sobre.html">Studio</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="season-chip" href="seasonal.html" data-season-chip><i></i><span data-season-label>Winter 2026/27</span></a>
+        <a class="btn btn--small btn--light" href="contacto.html">
+          Plan a trip <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mega-menu" id="mega-destinations" data-mega aria-hidden="true">
+    <div class="mega-menu__inner container container--wide">
+      <div class="mega-menu__intro">
+        <span class="eyebrow">209 places · 9 regions</span>
+        <h2>One country, edited properly.</h2>
+        <p>Regional field guides, mapped places and routes that leave room for the weather to change your mind.</p>
+        <a class="link-arrow" href="destinations.html">Open the destination atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="mega-regions">
+        <a href="region-hokkaido.html"><span>Hokkaido</span><span>20</span></a><a href="region-tohoku.html"><span>Tohoku</span><span>28</span></a><a href="region-kanto.html"><span>Kanto</span><span>26</span></a><a href="region-chubu.html"><span>Chubu</span><span>43</span></a><a href="region-kansai.html"><span>Kansai</span><span>20</span></a><a href="region-chugoku.html"><span>Chugoku</span><span>20</span></a><a href="region-shikoku.html"><span>Shikoku</span><span>13</span></a><a href="region-kyushu.html"><span>Kyushu</span><span>34</span></a><a href="region-okinawa.html"><span>Okinawa</span><span>05</span></a>
+      </div>
+      <aside class="mega-menu__aside">
+        <h3>Start with</h3>
+        <a href="mapa.html">The interactive map</a>
+        <a href="interests.html">Experiences</a>
+        <a href="plan.html">Plan your trip</a>
+        <a href="journal.html">The journal</a>
+        <a href="seasonal.html">Seasonal guide</a>
+        <a href="pacotes.html">Routes &amp; prices</a>
+        <a class="mega-menu__season" href="seasonal.html"><i></i><span data-season-label>Winter 2026/27</span></a>
+      </aside>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" data-menu>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="destinations.html">Destinations <span>01</span></a>
+      <a href="interests.html">Experiences <span>02</span></a>
+      <a href="plan.html">Plan your trip <span>03</span></a>
+      <a href="journal.html">Journal <span>04</span></a>
+      <a href="seasonal.html">Seasons <span>05</span></a>
+      <a href="mapa.html">The map <span>06</span></a>
+      <a href="sobre.html">Studio <span>07</span></a>
+      <a href="contacto.html">Contact <span>08</span></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <div class="mobile-menu__group">
+        <span class="mobile-menu__group-label">Regions</span>
+        <div class="mobile-menu__regions">
+          <a href="region-hokkaido.html">Hokkaido</a><a href="region-tohoku.html">Tohoku</a><a href="region-kanto.html">Kanto</a><a href="region-chubu.html">Chubu</a><a href="region-kansai.html">Kansai</a><a href="region-chugoku.html">Chugoku</a><a href="region-shikoku.html">Shikoku</a><a href="region-kyushu.html">Kyushu</a><a href="region-okinawa.html">Okinawa</a>
+        </div>
+      </div>
+      <span class="mono">Kuroki Tours — Japan</span>
+      <a href="mailto:hello@kurokitours.com">hello@kurokitours.com</a>
+      <span class="small">One country, nine regions, 209 places worth getting to know.</span>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <section class="hero hero--carousel" aria-label="Kuroki Tours" data-hero-carousel>
+      <div class="hero__slides" data-hero-slides>
+        
+        <div class="hero__slide is-active" data-hero-slide data-caption="Tokyo — After dark, the city becomes a set of small rooms." data-region="Kanto">
+          <img src="assets/img/kanto-tokyo-2400.jpg" srcset="assets/img/kanto-tokyo-900.jpg 900w, assets/img/kanto-tokyo-1600.jpg 1600w, assets/img/kanto-tokyo-2400.jpg 2400w" sizes="100vw" alt="Tokyo, Japan" loading="eager" decoding="async" fetchpriority="high">
+        </div>
+        <div class="hero__slide" data-hero-slide data-caption="Kyoto — Before eight, the old capital belongs to the people who live there." data-region="Kansai">
+          <img src="assets/img/kansai-kyoto-2400.jpg" srcset="assets/img/kansai-kyoto-900.jpg 900w, assets/img/kansai-kyoto-1600.jpg 1600w, assets/img/kansai-kyoto-2400.jpg 2400w" sizes="100vw" alt="Kyoto, Japan" loading="lazy" decoding="async">
+        </div>
+        <div class="hero__slide" data-hero-slide data-caption="Shirakawa-go — Winter edits the valley down to roofs, smoke and light." data-region="Chubu">
+          <img src="assets/img/chubu-shirakawago-2400.jpg" srcset="assets/img/chubu-shirakawago-900.jpg 900w, assets/img/chubu-shirakawago-1600.jpg 1600w, assets/img/chubu-shirakawago-2400.jpg 2400w" sizes="100vw" alt="Shirakawa-go, Japan" loading="lazy" decoding="async">
+        </div>
+        <div class="hero__slide" data-hero-slide data-caption="Okinawa — A different Japan, measured in tides and ferry times." data-region="Okinawa">
+          <img src="assets/img/okinawa-manza-2400.jpg" srcset="assets/img/okinawa-manza-900.jpg 900w, assets/img/okinawa-manza-1600.jpg 1600w, assets/img/okinawa-manza-2400.jpg 2400w" sizes="100vw" alt="Okinawa, Japan" loading="lazy" decoding="async">
+        </div>
+        <div class="hero__slide" data-hero-slide data-caption="Furano — July in Hokkaido: lavender, long light and no hurry." data-region="Hokkaido">
+          <img src="assets/img/hokkaido-furano-2400.jpg" srcset="assets/img/hokkaido-furano-900.jpg 900w, assets/img/hokkaido-furano-1600.jpg 1600w, assets/img/hokkaido-furano-2400.jpg 2400w" sizes="100vw" alt="Furano, Japan" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="hero__scrim"></div>
+      <div class="hero__inner container container--wide">
+        <div class="hero__content">
+          <p class="eyebrow hero__kicker">Nationwide field guides · 2026/27 edition</p>
+          <h1 class="hero__title">
+            <span class="line"><span>Japan,</span></span>
+            <span class="line"><span>without the</span></span>
+            <span class="line"><span><em>guesswork.</em></span></span>
+          </h1>
+          <div class="hero__sub">
+            <p>Nine regions, 209 mapped places and field guides written like a friend lives there. Independent travel, with the details already handled.</p>
+            <div class="hero__actions">
+              <a class="btn btn--red" href="destinations.html">Explore the atlas <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn btn--ghost-light" href="mapa.html">Open the map <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s7-6.1 7-12A7 7 0 0 0 5 9c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.2"/></svg></a>
+            </div>
+          </div>
+          <div class="hero__meta">
+            <ul>
+              <li class="mono"><span class="hero__meta-dot"></span>Hokkaido to Okinawa</li>
+              <li class="mono">9 regions</li>
+              <li class="mono">209 places</li>
+              <li class="mono">69 field guides</li>
+            </ul>
+            <span class="scroll-cue">Scroll to roam <span aria-hidden="true"></span></span>
+          </div>
+        </div>
+      </div>
+      <p class="hero__caption" data-hero-caption><span class="mono">Kanto · 01 / 05</span><strong>Tokyo, after dark</strong></p>
+      <div class="hero__carousel-controls" aria-label="Hero slideshow controls">
+        <div class="hero__dots" data-hero-dots><button type="button" data-hero-dot="0" aria-label="Show slide 1" aria-current="true"><i></i></button><button type="button" data-hero-dot="1" aria-label="Show slide 2" aria-current="false"><i></i></button><button type="button" data-hero-dot="2" aria-label="Show slide 3" aria-current="false"><i></i></button><button type="button" data-hero-dot="3" aria-label="Show slide 4" aria-current="false"><i></i></button><button type="button" data-hero-dot="4" aria-label="Show slide 5" aria-current="false"><i></i></button></div>
+        <button class="hero__arrow" type="button" data-hero-prev aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
+        <button class="hero__arrow" type="button" data-hero-next aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Hokkaido</span><span>Tohoku</span><span>Kanto</span><span>Chubu</span><span>Kansai</span><span>Chugoku</span><span>Shikoku</span><span>Kyushu</span><span>Okinawa</span><span>209 places</span><span>69 field guides</span><span>No group tours</span>
+        <span>Hokkaido</span><span>Tohoku</span><span>Kanto</span><span>Chubu</span><span>Kansai</span><span>Chugoku</span><span>Shikoku</span><span>Kyushu</span><span>Okinawa</span><span>209 places</span><span>69 field guides</span><span>No group tours</span>
+      </div>
+    </div>
+
+    <section class="section home-intro-section" aria-labelledby="intro-title">
+      <div class="container">
+        <div class="home-prologue">
+          <div class="home-prologue__media" data-reveal>
+            <img src="assets/img/chubu-takayama-2400.jpg" srcset="assets/img/chubu-takayama-900.jpg 900w, assets/img/chubu-takayama-1600.jpg 1600w, assets/img/chubu-takayama-2400.jpg 2400w" sizes="(max-width: 900px) 40vw, 30vw" alt="Timber houses and sake breweries in Takayama" loading="lazy" decoding="async">
+            <span class="pill pill--glass">Takayama, Gifu</span>
+            <div class="home-prologue__stamp"><span>Field note 014</span><span>36.14°N · 137.25°E</span></div>
+          </div>
+          <div class="home-prologue__body">
+            <div data-reveal>
+              <span class="eyebrow">01 / The idea</span>
+              <h2 id="intro-title">One country. <em>Two hundred and nine</em> ways in.</h2>
+            </div>
+            <div class="home-prologue__cols">
+              <div data-reveal><span class="mono">Leave the spreadsheet</span><p>Most Japan itineraries are a relay race between famous places. We build the other kind: a route with a morning market, a temple at opening, a train that follows the coast and enough empty space to follow a doorway you like.</p></div>
+              <div data-reveal><span class="mono">Nine regions, one voice</span><p>From drift ice in Shiretoko to the coral shallows of Kerama, every place is written by the same small studio, with the same rules: no filler, no affiliate ranking, no pretending the weather can be booked.</p></div>
+            </div>
+            <div class="prologue-stats" data-reveal>
+              <div><strong>209</strong><span>Places in the atlas</span></div>
+              <div><strong>69</strong><span>Full field guides</span></div>
+              <div><strong>9</strong><span>Regions</span></div>
+              <div><strong>4</strong><span>Seasons, properly</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper-2" id="routes" aria-labelledby="routes-title">
+      <div class="container">
+        
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">02 / Routes</span><span class="mono">Tokyo · Kyoto · Osaka</span></div>
+        <div class="section-head__body">
+          <h2>Three routes. <em>Twelve months</em> to use them.</h2>
+          <p>Our fixed self-guided journeys, in the order we recommend them. Each is a one-time purchase with twelve-month access, a live map and a short list of places we would actually go back to.</p>
+          <div class="section-head__actions"><a class="btn btn--ghost btn--small" href="pacotes.html">Compare all routes <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+      </div>
+        <div class="journey-grid section-body mt-3">
+          
+        <a class="journey-card" href="pacote-essencial.html" data-reveal>
+          <div class="journey-card__media">
+            <img src="assets/img/kanto-tokyo-2400.jpg" srcset="assets/img/kanto-tokyo-900.jpg 900w, assets/img/kanto-tokyo-1600.jpg 1600w, assets/img/kanto-tokyo-2400.jpg 2400w" sizes="(max-width: 680px) 100vw, 33vw" alt="Tokyo, Japan" loading="lazy" decoding="async">
+            <span class="journey-card__badge pill pill--paper">3 days</span>
+            <span class="journey-card__save" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s7-6.1 7-12A7 7 0 0 0 5 9c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.2"/></svg></span>
+          </div>
+          <div class="journey-card__body">
+            <div class="journey-card__top">
+              <div>
+                <span class="journey-card__eyebrow">Self-guided · Tokyo</span>
+                <h3 class="journey-card__title">Essencial</h3>
+              </div>
+              <div class="journey-card__price">€25 / $29<span>12-month access</span></div>
+            </div>
+            <p class="journey-card__desc">A sharp first look at Tokyo: markets, old lanes, one big view and enough time to get lost on purpose.</p>
+            <ul class="journey-card__meta"><li>8 stops</li><li>3 days</li><li>Digital guide</li></ul>
+            <div class="journey-card__foot">
+              <span class="journey-card__cta">View route <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              <span class="journey-card__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg> 4.9 · 128 trips</span>
+            </div>
+          </div>
+        </a>
+        <a class="journey-card journey-card--dark" href="pacote-explorador.html" data-reveal>
+          <div class="journey-card__media">
+            <img src="assets/img/kansai-kyoto-2400.jpg" srcset="assets/img/kansai-kyoto-900.jpg 900w, assets/img/kansai-kyoto-1600.jpg 1600w, assets/img/kansai-kyoto-2400.jpg 2400w" sizes="(max-width: 680px) 100vw, 33vw" alt="Tokyo + Kyoto, Japan" loading="lazy" decoding="async">
+            <span class="journey-card__badge pill pill--paper">6 days</span>
+            <span class="journey-card__save" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s7-6.1 7-12A7 7 0 0 0 5 9c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.2"/></svg></span>
+          </div>
+          <div class="journey-card__body">
+            <div class="journey-card__top">
+              <div>
+                <span class="journey-card__eyebrow">Self-guided · Tokyo + Kyoto</span>
+                <h3 class="journey-card__title">Explorador</h3>
+              </div>
+              <div class="journey-card__price">€65 / $75<span>12-month access</span></div>
+            </div>
+            <p class="journey-card__desc">Two cities, two rhythms. Tokyo in layers, Kyoto before the crowds, with the rail between them already worked out.</p>
+            <ul class="journey-card__meta"><li>16 stops</li><li>6 days</li><li>Digital guide</li></ul>
+            <div class="journey-card__foot">
+              <span class="journey-card__cta">View route <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              <span class="journey-card__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg> 4.9 · 128 trips</span>
+            </div>
+          </div>
+        </a>
+        <a class="journey-card" href="pacote-imersao.html" data-reveal>
+          <div class="journey-card__media">
+            <img src="assets/img/kansai-osaka-2400.jpg" srcset="assets/img/kansai-osaka-900.jpg 900w, assets/img/kansai-osaka-1600.jpg 1600w, assets/img/kansai-osaka-2400.jpg 2400w" sizes="(max-width: 680px) 100vw, 33vw" alt="Tokyo + Kyoto + Osaka, Japan" loading="lazy" decoding="async">
+            <span class="journey-card__badge pill pill--paper">9 days</span>
+            <span class="journey-card__save" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s7-6.1 7-12A7 7 0 0 0 5 9c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.2"/></svg></span>
+          </div>
+          <div class="journey-card__body">
+            <div class="journey-card__top">
+              <div>
+                <span class="journey-card__eyebrow">Self-guided · Tokyo + Kyoto + Osaka</span>
+                <h3 class="journey-card__title">Imersão</h3>
+              </div>
+              <div class="journey-card__price">€135 / $150<span>12-month access</span></div>
+            </div>
+            <p class="journey-card__desc">The full first journey: temples before breakfast, neon after dark, and a slower pace built into the middle.</p>
+            <ul class="journey-card__meta"><li>24 stops</li><li>9 days</li><li>Digital guide</li></ul>
+            <div class="journey-card__foot">
+              <span class="journey-card__cta">View route <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              <span class="journey-card__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg> 4.9 · 128 trips</span>
+            </div>
+          </div>
+        </a>
+        </div>
+        <p class="city-note">Prices are one-time and include 12-month access. Spot counts are current for the 2026/27 edition. Every route includes a shorter selection, so you never need to see it all.</p>
+      </div>
+    </section>
+
+    <section class="section section--white" id="regions" aria-labelledby="regions-title">
+      <div class="container container--wide">
+        
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">03 / Destinations</span><span class="mono">209 places · 69 guides</span></div>
+        <div class="section-head__body">
+          <h2>The country, region by region.</h2>
+          <p>Nine regions, each with its own weather, food and way of moving. Start with the field guides; the full atlas is never more than one search away.</p>
+          <div class="section-head__actions"><a class="link-arrow" href="destinations.html">Open the full atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+      </div>
+        <div class="region-mosaic section-body mt-3">
+          
+        <a class="region-card region-card--lead" href="region-hokkaido.html" data-reveal>
+          <img src="assets/img/hokkaido-shiretoko-2400.jpg" srcset="assets/img/hokkaido-shiretoko-900.jpg 900w, assets/img/hokkaido-shiretoko-1600.jpg 1600w, assets/img/hokkaido-shiretoko-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Hokkaido, Japan" loading="lazy" decoding="async">
+          <div class="region-card__top"><span class="mono">20 PLACES</span><span class="region-card__jp">北海道</span></div>
+          <div class="region-card__body">
+            <span class="mono">The north, in full.</span>
+            <h3 class="region-card__name">Hokkaido</h3>
+            <div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+          </div>
+        </a>
+        <a class="region-card" href="region-tohoku.html" data-reveal>
+          <img src="assets/img/tohoku-ginzan-2400.jpg" srcset="assets/img/tohoku-ginzan-900.jpg 900w, assets/img/tohoku-ginzan-1600.jpg 1600w, assets/img/tohoku-ginzan-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Tohoku, Japan" loading="lazy" decoding="async">
+          <div class="region-card__top"><span class="mono">28 PLACES</span><span class="region-card__jp">東北</span></div>
+          <div class="region-card__body">
+            <span class="mono">The Japan that keeps quiet.</span>
+            <h3 class="region-card__name">Tohoku</h3>
+            <div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+          </div>
+        </a>
+        <a class="region-card" href="region-kanto.html" data-reveal>
+          <img src="assets/img/kanto-hakone-2400.jpg" srcset="assets/img/kanto-hakone-900.jpg 900w, assets/img/kanto-hakone-1600.jpg 1600w, assets/img/kanto-hakone-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Kanto, Japan" loading="lazy" decoding="async">
+          <div class="region-card__top"><span class="mono">26 PLACES</span><span class="region-card__jp">関東</span></div>
+          <div class="region-card__body">
+            <span class="mono">City energy, country edges.</span>
+            <h3 class="region-card__name">Kanto</h3>
+            <div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+          </div>
+        </a>
+        <a class="region-card" href="region-chubu.html" data-reveal>
+          <img src="assets/img/chubu-shirakawago-2400.jpg" srcset="assets/img/chubu-shirakawago-900.jpg 900w, assets/img/chubu-shirakawago-1600.jpg 1600w, assets/img/chubu-shirakawago-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Chubu, Japan" loading="lazy" decoding="async">
+          <div class="region-card__top"><span class="mono">43 PLACES</span><span class="region-card__jp">中部</span></div>
+          <div class="region-card__body">
+            <span class="mono">The middle, at altitude.</span>
+            <h3 class="region-card__name">Chubu</h3>
+            <div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+          </div>
+        </a>
+        <a class="region-card" href="region-kansai.html" data-reveal>
+          <img src="assets/img/kansai-kyoto-2400.jpg" srcset="assets/img/kansai-kyoto-900.jpg 900w, assets/img/kansai-kyoto-1600.jpg 1600w, assets/img/kansai-kyoto-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Kansai, Japan" loading="lazy" decoding="async">
+          <div class="region-card__top"><span class="mono">20 PLACES</span><span class="region-card__jp">関西</span></div>
+          <div class="region-card__body">
+            <span class="mono">Old capital country.</span>
+            <h3 class="region-card__name">Kansai</h3>
+            <div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+          </div>
+        </a>
+        <a class="region-card" href="region-chugoku.html" data-reveal>
+          <img src="assets/img/chugoku-miyajima-2400.jpg" srcset="assets/img/chugoku-miyajima-900.jpg 900w, assets/img/chugoku-miyajima-1600.jpg 1600w, assets/img/chugoku-miyajima-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Chugoku, Japan" loading="lazy" decoding="async">
+          <div class="region-card__top"><span class="mono">20 PLACES</span><span class="region-card__jp">中国</span></div>
+          <div class="region-card__body">
+            <span class="mono">Water, stone and very good detours.</span>
+            <h3 class="region-card__name">Chugoku</h3>
+            <div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+          </div>
+        </a>
+        <a class="region-card" href="region-shikoku.html" data-reveal>
+          <img src="assets/img/shikoku-iya-2400.jpg" srcset="assets/img/shikoku-iya-900.jpg 900w, assets/img/shikoku-iya-1600.jpg 1600w, assets/img/shikoku-iya-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Shikoku, Japan" loading="lazy" decoding="async">
+          <div class="region-card__top"><span class="mono">13 PLACES</span><span class="region-card__jp">四国</span></div>
+          <div class="region-card__body">
+            <span class="mono">Off the main line, on purpose.</span>
+            <h3 class="region-card__name">Shikoku</h3>
+            <div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+          </div>
+        </a>
+        <a class="region-card" href="region-kyushu.html" data-reveal>
+          <img src="assets/img/kyushu-kurokawa-2400.jpg" srcset="assets/img/kyushu-kurokawa-900.jpg 900w, assets/img/kyushu-kurokawa-1600.jpg 1600w, assets/img/kyushu-kurokawa-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Kyushu, Japan" loading="lazy" decoding="async">
+          <div class="region-card__top"><span class="mono">34 PLACES</span><span class="region-card__jp">九州</span></div>
+          <div class="region-card__body">
+            <span class="mono">Steam, fire and appetite.</span>
+            <h3 class="region-card__name">Kyushu</h3>
+            <div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+          </div>
+        </a>
+        <a class="region-card" href="region-okinawa.html" data-reveal>
+          <img src="assets/img/okinawa-manza-2400.jpg" srcset="assets/img/okinawa-manza-900.jpg 900w, assets/img/okinawa-manza-1600.jpg 1600w, assets/img/okinawa-manza-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Okinawa, Japan" loading="lazy" decoding="async">
+          <div class="region-card__top"><span class="mono">05 PLACES</span><span class="region-card__jp">沖縄</span></div>
+          <div class="region-card__body">
+            <span class="mono">A different Japan, closer to the sea.</span>
+            <h3 class="region-card__name">Okinawa</h3>
+            <div class="region-card__foot"><span>5 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+          </div>
+        </a>
+        <a class="region-card region-card--cta" href="destinations.html" data-reveal>
+          <div class="region-card__top"><span class="mono">THE FULL ATLAS</span><span class="region-card__jp">全</span></div>
+          <div class="region-card__body">
+            <span class="mono">All nine regions, one searchable list</span>
+            <h3 class="region-card__name">209 places,<br>properly edited.</h3>
+            <div class="region-card__foot"><span>Open destinations</span>{svg_north_east()}</div>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section season-section" id="seasons" aria-labelledby="seasons-title">
+      <div class="container container--wide">
+        
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">04 / Seasons</span><span class="mono">Spring · Summer · Autumn · Winter</span></div>
+        <div class="section-head__body">
+          <h2>A year, not a brochure.</h2>
+          <p>Japan changes completely four times a year. The panel is the short version: when to go, what is happening and which parts of the country are at their best.</p>
+          <div class="section-head__actions"><a class="link-arrow link-arrow--light" href="seasonal.html">The seasonal guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+      </div>
+        <div class="season-board" data-season-board>
+          <div class="season-tabs" role="tablist" aria-label="Seasons">
+          <button class="season-tab" type="button" role="tab" aria-selected="true" aria-controls="season-panel-spring" id="season-tab-spring" data-season-tab="spring">
+            <span>March — May</span>
+            <strong>Spring</strong>
+          </button>
+          <button class="season-tab" type="button" role="tab" aria-selected="false" aria-controls="season-panel-summer" id="season-tab-summer" data-season-tab="summer">
+            <span>June — August</span>
+            <strong>Summer</strong>
+          </button>
+          <button class="season-tab" type="button" role="tab" aria-selected="false" aria-controls="season-panel-autumn" id="season-tab-autumn" data-season-tab="autumn">
+            <span>September — November</span>
+            <strong>Autumn</strong>
+          </button>
+          <button class="season-tab" type="button" role="tab" aria-selected="false" aria-controls="season-panel-winter" id="season-tab-winter" data-season-tab="winter">
+            <span>December — February</span>
+            <strong>Winter</strong>
+          </button></div>
+          
+        <article class="season-panel is-active" id="season-panel-spring" role="tabpanel" aria-labelledby="season-tab-spring" data-season-panel="spring" >
+          <div class="season-panel__media">
+            <img src="assets/img/season-spring-2400.jpg" srcset="assets/img/season-spring-900.jpg 900w, assets/img/season-spring-1600.jpg 1600w, assets/img/season-spring-2400.jpg 2400w" sizes="(max-width: 820px) 100vw, 50vw" alt="Spring in Japan" loading="lazy" decoding="async">
+            <span class="season-panel__caption">春 · March — May</span>
+          </div>
+          <div class="season-panel__body">
+            <span class="badge-soft"><i></i>Spring field notes</span>
+            <h3>The country wakes up, and everyone knows it.</h3>
+            <p>Plum first, then cherry, then wisteria and azalea. Spring is Japan at its most generous and its most crowded. We build routes that move early, keep one flex day for the bloom, and know which gardens to visit when Kyoto is full.</p>
+            <div class="season-tags"><span>CHERRY BLOSSOM</span><span>WISTERIA</span><span>FESTIVALS</span><span>MILD WALKS</span></div>
+            <div class="season-months" aria-hidden="true"><span class="">Jan</span><span class="">Feb</span><span class="is-on">Mar</span><span class="is-on">Apr</span><span class="is-on">May</span><span class="">Jun</span><span class="">Jul</span><span class="">Aug</span><span class="">Sep</span><span class="">Oct</span><span class="">Nov</span><span class="">Dec</span></div>
+            <div class="season-panel__actions">
+              <a class="btn btn--light btn--small" href="seasonal.html">Open the season <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="link-arrow link-arrow--light" href="journal.html">Read the field notes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="season-panel" id="season-panel-summer" role="tabpanel" aria-labelledby="season-tab-summer" data-season-panel="summer" hidden>
+          <div class="season-panel__media">
+            <img src="assets/img/season-summer-2400.jpg" srcset="assets/img/season-summer-900.jpg 900w, assets/img/season-summer-1600.jpg 1600w, assets/img/season-summer-2400.jpg 2400w" sizes="(max-width: 820px) 100vw, 50vw" alt="Summer in Japan" loading="lazy" decoding="async">
+            <span class="season-panel__caption">夏 · June — August</span>
+          </div>
+          <div class="season-panel__body">
+            <span class="badge-soft"><i></i>Summer field notes</span>
+            <h3>Fireworks, mountain air and a very good excuse to slow down.</h3>
+            <p>The rainy season gives way to festival season. Cities are hot; the mountains and Hokkaido are not. This is the time for alpine trails, island ferries, outdoor onsen and the kind of evening that starts with a yukata and ends with fireworks over a river.</p>
+            <div class="season-tags"><span>FESTIVALS</span><span>ALPINE TRAILS</span><span>ISLANDS</span><span>FIREWORKS</span></div>
+            <div class="season-months" aria-hidden="true"><span class="">Jan</span><span class="">Feb</span><span class="">Mar</span><span class="">Apr</span><span class="">May</span><span class="is-on">Jun</span><span class="is-on">Jul</span><span class="is-on">Aug</span><span class="">Sep</span><span class="">Oct</span><span class="">Nov</span><span class="">Dec</span></div>
+            <div class="season-panel__actions">
+              <a class="btn btn--light btn--small" href="seasonal.html">Open the season <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="link-arrow link-arrow--light" href="journal.html">Read the field notes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="season-panel" id="season-panel-autumn" role="tabpanel" aria-labelledby="season-tab-autumn" data-season-panel="autumn" hidden>
+          <div class="season-panel__media">
+            <img src="assets/img/season-autumn-2400.jpg" srcset="assets/img/season-autumn-900.jpg 900w, assets/img/season-autumn-1600.jpg 1600w, assets/img/season-autumn-2400.jpg 2400w" sizes="(max-width: 820px) 100vw, 50vw" alt="Autumn in Japan" loading="lazy" decoding="async">
+            <span class="season-panel__caption">秋 · September — November</span>
+          </div>
+          <div class="season-panel__body">
+            <span class="badge-soft"><i></i>Autumn field notes</span>
+            <h3>The year turns gold, then red.</h3>
+            <p>Hokkaido changes first, then the Alps, then Kyoto. Autumn is the most forgiving season to travel: cool walking weather, serious food, and a colour calendar that moves south at roughly the speed of a train. We build the trip around elevation and daylight, not just the calendar.</p>
+            <div class="season-tags"><span>MAPLE</span><span>RICE HARVEST</span><span>ONSEN</span><span>MILD WEATHER</span></div>
+            <div class="season-months" aria-hidden="true"><span class="">Jan</span><span class="">Feb</span><span class="">Mar</span><span class="">Apr</span><span class="">May</span><span class="">Jun</span><span class="">Jul</span><span class="">Aug</span><span class="is-on">Sep</span><span class="is-on">Oct</span><span class="is-on">Nov</span><span class="">Dec</span></div>
+            <div class="season-panel__actions">
+              <a class="btn btn--light btn--small" href="seasonal.html">Open the season <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="link-arrow link-arrow--light" href="journal.html">Read the field notes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="season-panel" id="season-panel-winter" role="tabpanel" aria-labelledby="season-tab-winter" data-season-panel="winter" hidden>
+          <div class="season-panel__media">
+            <img src="assets/img/season-winter-2400.jpg" srcset="assets/img/season-winter-900.jpg 900w, assets/img/season-winter-1600.jpg 1600w, assets/img/season-winter-2400.jpg 2400w" sizes="(max-width: 820px) 100vw, 50vw" alt="Winter in Japan" loading="lazy" decoding="async">
+            <span class="season-panel__caption">冬 · December — February</span>
+          </div>
+          <div class="season-panel__body">
+            <span class="badge-soft"><i></i>Winter field notes</span>
+            <h3>Snow country, clear skies and the quietest temples.</h3>
+            <p>Winter strips the country back. Hokkaido is buried, the Japan Alps turn white, and Kyoto&#x27;s gardens become studies in black, green and grey. Onsen towns are at their most atmospheric, and the crowds are at their thinnest outside the ski resorts.</p>
+            <div class="season-tags"><span>SNOW</span><span>ONSEN</span><span>QUIET TEMPLES</span><span>WINTER FOOD</span></div>
+            <div class="season-months" aria-hidden="true"><span class="is-on">Jan</span><span class="is-on">Feb</span><span class="">Mar</span><span class="">Apr</span><span class="">May</span><span class="">Jun</span><span class="">Jul</span><span class="">Aug</span><span class="">Sep</span><span class="">Oct</span><span class="">Nov</span><span class="is-on">Dec</span></div>
+            <div class="season-panel__actions">
+              <a class="btn btn--light btn--small" href="seasonal.html">Open the season <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="link-arrow link-arrow--light" href="journal.html">Read the field notes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section home-experiences" id="experiences" aria-labelledby="experiences-title">
+      <div class="container container--wide">
+        
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">05 / Experiences</span><span class="mono">10 interests · 209 places</span></div>
+        <div class="section-head__body">
+          <h2>Ten ways into the country.</h2>
+          <p>Temples, shrines, castles, onsen, food, manga, gardens, hiking, shopping and flowers. Pick the thread and we will show you where it leads.</p>
+          <div class="section-head__actions"><a class="link-arrow" href="interests.html">All experiences <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+      </div>
+        <div class="interest-grid section-body mt-3">
+          
+        <a class="interest-tile" href="interest-temples.html" data-reveal>
+          <img src="assets/img/experience-temple-2400.jpg" srcset="assets/img/experience-temple-900.jpg 900w, assets/img/experience-temple-1600.jpg 1600w, assets/img/experience-temple-2400.jpg 2400w" sizes="(max-width: 640px) 50vw, 20vw" alt="Temples" loading="lazy" decoding="async">
+          <span class="interest-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <div class="interest-tile__body">
+            <span class="mono">TEMPLES</span>
+            <h3>Temples</h3>
+          </div>
+        </a>
+        <a class="interest-tile" href="interest-shrines.html" data-reveal>
+          <img src="assets/img/chugoku-miyajima-2400.jpg" srcset="assets/img/chugoku-miyajima-900.jpg 900w, assets/img/chugoku-miyajima-1600.jpg 1600w, assets/img/chugoku-miyajima-2400.jpg 2400w" sizes="(max-width: 640px) 50vw, 20vw" alt="Shrines" loading="lazy" decoding="async">
+          <span class="interest-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <div class="interest-tile__body">
+            <span class="mono">SHRINES</span>
+            <h3>Shrines</h3>
+          </div>
+        </a>
+        <a class="interest-tile" href="interest-castles.html" data-reveal>
+          <img src="assets/img/experience-castle-2400.jpg" srcset="assets/img/experience-castle-900.jpg 900w, assets/img/experience-castle-1600.jpg 1600w, assets/img/experience-castle-2400.jpg 2400w" sizes="(max-width: 640px) 50vw, 20vw" alt="Castles" loading="lazy" decoding="async">
+          <span class="interest-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <div class="interest-tile__body">
+            <span class="mono">CASTLES</span>
+            <h3>Castles</h3>
+          </div>
+        </a>
+        <a class="interest-tile" href="interest-onsen.html" data-reveal>
+          <img src="assets/img/experience-onsen-1600.jpg" srcset="assets/img/experience-onsen-900.jpg 900w, assets/img/experience-onsen-1600.jpg 1600w" sizes="(max-width: 640px) 50vw, 20vw" alt="Onsen" loading="lazy" decoding="async">
+          <span class="interest-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <div class="interest-tile__body">
+            <span class="mono">ONSEN</span>
+            <h3>Onsen</h3>
+          </div>
+        </a>
+        <a class="interest-tile" href="interest-food.html" data-reveal>
+          <img src="assets/img/fukuoka-yatai-2400.jpg" srcset="assets/img/fukuoka-yatai-900.jpg 900w, assets/img/fukuoka-yatai-1600.jpg 1600w, assets/img/fukuoka-yatai-2400.jpg 2400w" sizes="(max-width: 640px) 50vw, 20vw" alt="Food &amp; drink" loading="lazy" decoding="async">
+          <span class="interest-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <div class="interest-tile__body">
+            <span class="mono">FOOD</span>
+            <h3>Food &amp; drink</h3>
+          </div>
+        </a>
+        <a class="interest-tile" href="interest-anime.html" data-reveal>
+          <img src="assets/img/experience-anime-2400.jpg" srcset="assets/img/experience-anime-900.jpg 900w, assets/img/experience-anime-1600.jpg 1600w, assets/img/experience-anime-2400.jpg 2400w" sizes="(max-width: 640px) 50vw, 20vw" alt="Manga &amp; anime" loading="lazy" decoding="async">
+          <span class="interest-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <div class="interest-tile__body">
+            <span class="mono">ANIME</span>
+            <h3>Manga &amp; anime</h3>
+          </div>
+        </a>
+        <a class="interest-tile" href="interest-gardens.html" data-reveal>
+          <img src="assets/img/experience-garden-2400.jpg" srcset="assets/img/experience-garden-900.jpg 900w, assets/img/experience-garden-1600.jpg 1600w, assets/img/experience-garden-2400.jpg 2400w" sizes="(max-width: 640px) 50vw, 20vw" alt="Gardens" loading="lazy" decoding="async">
+          <span class="interest-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <div class="interest-tile__body">
+            <span class="mono">GARDENS</span>
+            <h3>Gardens</h3>
+          </div>
+        </a>
+        <a class="interest-tile" href="interest-hiking.html" data-reveal>
+          <img src="assets/img/experience-hiking-2400.jpg" srcset="assets/img/experience-hiking-900.jpg 900w, assets/img/experience-hiking-1600.jpg 1600w, assets/img/experience-hiking-2400.jpg 2400w" sizes="(max-width: 640px) 50vw, 20vw" alt="Hiking" loading="lazy" decoding="async">
+          <span class="interest-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <div class="interest-tile__body">
+            <span class="mono">HIKING</span>
+            <h3>Hiking</h3>
+          </div>
+        </a>
+        <a class="interest-tile" href="interest-shopping.html" data-reveal>
+          <img src="assets/img/experience-shopping-2400.jpg" srcset="assets/img/experience-shopping-900.jpg 900w, assets/img/experience-shopping-1600.jpg 1600w, assets/img/experience-shopping-2400.jpg 2400w" sizes="(max-width: 640px) 50vw, 20vw" alt="Shopping" loading="lazy" decoding="async">
+          <span class="interest-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <div class="interest-tile__body">
+            <span class="mono">SHOPPING</span>
+            <h3>Shopping</h3>
+          </div>
+        </a>
+        <a class="interest-tile" href="interest-flowers.html" data-reveal>
+          <img src="assets/img/experience-flowers-2400.jpg" srcset="assets/img/experience-flowers-900.jpg 900w, assets/img/experience-flowers-1600.jpg 1600w, assets/img/experience-flowers-2400.jpg 2400w" sizes="(max-width: 640px) 50vw, 20vw" alt="Flowers" loading="lazy" decoding="async">
+          <span class="interest-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <div class="interest-tile__body">
+            <span class="mono">FLOWERS</span>
+            <h3>Flowers</h3>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-map-section" aria-labelledby="map-title">
+      <div class="nation-map">
+        <div class="nation-map__map" data-map="home" aria-hidden="true"></div>
+        <div class="nation-map__overlay">
+          <span class="eyebrow">06 / The map</span>
+          <h2 id="map-title">Every pin has a reason.</h2>
+          <p>Two hundred and nine places, from the Okhotsk coast to the Yaeyama islands. Filter by region or interest, read the note, then hand the last mile to Google Maps.</p>
+          <div class="nation-map__stats">
+            <div><strong>209</strong><span>Places mapped</span></div>
+            <div><strong>9</strong><span>Regions</span></div>
+            <div><strong>69</strong><span>Field guides</span></div>
+          </div>
+          <div class="hero__actions">
+            <a class="btn btn--red" href="mapa.html">Open the map <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s7-6.1 7-12A7 7 0 0 0 5 9c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.2"/></svg></a>
+            <a class="btn btn--ghost-light" href="destinations.html">Browse the atlas <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <div class="nation-map__legend"><span><i></i>Onsen / food</span><span><i></i>Nature</span><span><i></i>Culture</span><span><i></i>City</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section home-journal" id="journal" aria-labelledby="journal-title">
+      <div class="container">
+        
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">07 / Journal</span><span class="mono">Twelve series · Updated monthly</span></div>
+        <div class="section-head__body">
+          <h2>Field notes from the road.</h2>
+          <p>Long reads, small observations and the occasional argument about where to eat. Written by the studio and a handful of people we trust.</p>
+          <div class="section-head__actions"><a class="link-arrow" href="journal.html">All field notes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+      </div>
+        <div class="journal-feature-grid section-body mt-3">
+          
+      <a class="journal-lead" href="series-recovery-reports.html" data-reveal>
+        <img src="assets/img/tohoku-matsushima-2400.jpg" srcset="assets/img/tohoku-matsushima-900.jpg 900w, assets/img/tohoku-matsushima-1600.jpg 1600w, assets/img/tohoku-matsushima-2400.jpg 2400w" sizes="(max-width: 840px) 100vw, 58vw" alt="The coast remembers. So do the people who rebuilt it." loading="lazy" decoding="async">
+        <div class="journal-lead__body">
+          <span class="mono">3.11 Recovery Reports · 9 min read</span>
+          <h3>The coast remembers. So do the people who rebuilt it.</h3>
+          <p>Fifteen years after 3.11, the Sanriku coast is not a disaster site. It is a working coastline of new markets, small museums and towns that have made a decision about their future.</p>
+        </div>
+      </a>
+          <div class="journal-side">
+        <article>
+          <a href="series-chotto-zeitaku.html"><img src="assets/img/kyushu-kurokawa-900.jpg" srcset="assets/img/kyushu-kurokawa-900.jpg 900w, assets/img/kyushu-kurokawa-1600.jpg 1600w, assets/img/kyushu-kurokawa-2400.jpg 2400w" sizes="94px" alt="One perfect night, not a whole luxury trip." loading="lazy" decoding="async" width="94"></a>
+          <div>
+            <span class="mono">Chotto Zeitaku Japan</span>
+            <h3><a href="series-chotto-zeitaku.html">One perfect night, not a whole luxury trip.</a></h3>
+            <p>Chotto zeitaku is the Japanese art of a small, affordable extravagance. A single ryokan night. A depachika bento. A taxi home instead of the last train.</p>
+          </div>
+        </article>
+        <article>
+          <a href="series-wild-japan.html"><img src="assets/img/tohoku-matsushima-900.jpg" srcset="assets/img/tohoku-matsushima-900.jpg 900w, assets/img/tohoku-matsushima-1600.jpg 1600w, assets/img/tohoku-matsushima-2400.jpg 2400w" sizes="94px" alt="The parts of Japan that do not care about your itinerary." loading="lazy" decoding="async" width="94"></a>
+          <div>
+            <span class="mono">Wild Japan</span>
+            <h3><a href="series-wild-japan.html">The parts of Japan that do not care about your itinerary.</a></h3>
+            <p>Bears, cedar forests, volcanic plateaus and island jungles. Japan&#x27;s wild side is closer than you think — and more fragile than it looks.</p>
+          </div>
+        </article>
+        <article>
+          <a href="series-among-the-peaks.html"><img src="assets/img/experience-hiking-900.jpg" srcset="assets/img/experience-hiking-900.jpg 900w, assets/img/experience-hiking-1600.jpg 1600w, assets/img/experience-hiking-2400.jpg 2400w" sizes="94px" alt="Hut to hut through the Northern Alps." loading="lazy" decoding="async" width="94"></a>
+          <div>
+            <span class="mono">Among the Peaks</span>
+            <h3><a href="series-among-the-peaks.html">Hut to hut through the Northern Alps.</a></h3>
+            <p>A three-day traverse from Kamikochi to the Hotaka ridge, with thin air, thick rice and a hut keeper who has seen it all.</p>
+          </div>
+        </article></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews-section" aria-labelledby="reviews-title">
+      <div class="container container--wide">
+        <div class="reviews-head">
+          <div>
+            <span class="eyebrow">08 / Travellers</span>
+            <h2 id="reviews-title" style="margin-top:14px;">Notes from the people who went.</h2>
+          </div>
+          <p class="mono" style="max-width:34ch;color:var(--muted-dark);">Sample reviews created for this portfolio project. They are illustrative, not verified customer testimonials.</p>
+        </div>
+        <div class="reviews-grid" data-reviews-grid>
+        <article class="review-card">
+          <div class="review-card__stars" aria-label="5 out of 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg></div>
+          <blockquote>“We came back with a notebook full of small places we would never have found. The Kyoto morning walk alone was worth the trip.”</blockquote>
+          <div class="review-card__by">
+            <span class="review-card__avatar">EL</span>
+            <div><strong>Elena &amp; Marco</strong><span>Milan · verified sample</span></div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="review-card__stars" aria-label="5 out of 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg></div>
+          <blockquote>“The map is the thing. I opened it on the train, picked a pin, and ended up in a neighbourhood I had never heard of.”</blockquote>
+          <div class="review-card__by">
+            <span class="review-card__avatar">PR</span>
+            <div><strong>Priya</strong><span>London · verified sample</span></div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="review-card__stars" aria-label="5 out of 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg></div>
+          <blockquote>“The weather day saved us. When the mountain closed, the alternative was better than our original plan.”</blockquote>
+          <div class="review-card__by">
+            <span class="review-card__avatar">DA</span>
+            <div><strong>Daniel</strong><span>Seattle · verified sample</span></div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="review-card__stars" aria-label="5 out of 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.3l6.1-.7L12 3Z"/></svg></div>
+          <blockquote>“First time in Japan and it never felt like a tour. It felt like a very well-read friend had written everything down.”</blockquote>
+          <div class="review-card__by">
+            <span class="review-card__avatar">SO</span>
+            <div><strong>Sofia</strong><span>Lisbon · verified sample</span></div>
+          </div>
+        </article></div>
+        <p class="review-disclaimer">Sample editorial content · not verified client reviews · admin demo can replace these</p>
+      </div>
+    </section>
+
+    <section class="section home-cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="newsletter-band">
+          <div>
+            <span class="eyebrow eyebrow--plain" style="color:var(--season-accent-soft);">Postcards, monthly</span>
+            <h2 id="cta-title" style="margin-top:14px;">One place, one meal, one practical note.</h2>
+            <p>A short letter from the studio. No urgency, no countdown timers, no affiliate links disguised as recommendations.</p>
+          </div>
+          <form class="newsletter-form" data-newsletter novalidate>
+            <label for="home-newsletter">Email address</label>
+            <div class="newsletter-form__row">
+              <input id="home-newsletter" type="email" name="email" placeholder="you@example.com" required>
+              <button class="btn btn--light" type="submit">Send me postcards <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
+            <p class="newsletter-form__status" data-newsletter-status role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer site-footer--atelier">
+    <div class="container container--wide">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <img class="site-footer__logo" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours" width="200" height="72">
+          <p>A small travel atelier for Japan: nine regions, 209 mapped places and field guides written like a friend lives there. Independent, unhurried, and allergic to tour buses.</p>
+          <div class="site-footer__newsletter">
+            <span class="mono">Postcards, monthly</span>
+            <form data-newsletter novalidate>
+              <label class="sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" type="email" name="email" placeholder="you@example.com" required>
+              <button type="submit">Join</button>
+            </form>
+            <span class="newsletter-form__status" data-newsletter-status role="status"></span>
+          </div>
+          <a class="link-arrow link-arrow--light" href="mailto:hello@kurokitours.com">hello@kurokitours.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <div class="footer-links">
+            <a href="destinations.html">All destinations</a>
+            <a href="interests.html">Experiences</a>
+            <a href="interests.html">Temples &amp; shrines</a>
+            <a href="mapa.html">Interactive map</a>
+            <a href="seasonal.html">Seasons</a>
+          </div>
+        </div>
+        <div>
+          <h2>Plan</h2>
+          <div class="footer-links">
+            <a href="plan-before-you-go.html">Before you go</a>
+            <a href="plan-itineraries.html">Itineraries</a>
+            <a href="plan-transport.html">Getting around</a>
+            <a href="plan-stay.html">Where to stay</a>
+            <a href="pacotes.html">Routes &amp; prices</a>
+          </div>
+        </div>
+        <div>
+          <h2>Journal</h2>
+          <div class="footer-links">
+            <a href="journal.html">All field notes</a>
+            <a href="series-recovery-reports.html">3.11 Recovery Reports</a>
+            <a href="series-wild-japan.html">Wild Japan</a>
+            <a href="news.html">Travel news</a>
+            <a href="forum.html">The forum</a>
+          </div>
+        </div>
+        <div>
+          <h2>Studio</h2>
+          <div class="footer-links">
+            <a href="sobre.html">About Kuroki</a>
+            <a href="contacto.html">Contact</a>
+            <a href="newsletter.html">Postcards</a>
+            <a href="advertise.html">Advertise</a>
+            <a href="careers.html">Careers</a>
+            <a href="admin.html">Admin demo</a>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> Kuroki Tours. Concept travel project, not a live booking service. Prices are indicative. Photography: Unsplash and Wikimedia Commons (see <a href="credits.html">credits</a>). Reviews are sample editorial content. Map data © OpenStreetMap contributors; map tiles need an internet connection.</p>
+        <p><a href="privacy.html">Privacy &amp; terms</a> · <a href="404.html">Not found?</a> · No cookies, no trackers, no group flag.</p>
+      </div>
+      <div class="site-footer__word" aria-hidden="true">KUROKI</div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/destinations.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/vendor/leaflet.js"></script>
+  <script src="assets/vendor/leaflet.markercluster.js"></script>
+  <script src="assets/js/map.js"></script>
+</body>
+</html>

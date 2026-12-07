@@ -1,0 +1,939 @@
+{
+  "when": "2026-12-07T19:36:29.769Z",
+  "pagesChecked": 136,
+  "guidesChecked": 69,
+  "problems": [],
+  "results": {
+    "404.html": {
+      "title": "Page not found — Kuroki Tours",
+      "h1": "This path does not exist.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 3
+    },
+    "admin.html": {
+      "title": "Studio admin — Kuroki Tours",
+      "h1": "Sign in to the back office.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "advertise.html": {
+      "title": "Advertise — a small, careful audience | Kuroki Tours",
+      "h1": "A small audience, carefully kept.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "careers.html": {
+      "title": "Careers — the kind of studio we are building | Kuroki Tours",
+      "h1": "A small studio, deliberately small.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "contacto.html": {
+      "title": "Contact — Kuroki Tours",
+      "h1": "Tell us about your Japan.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 11
+    },
+    "credits.html": {
+      "title": "Credits — photography, fonts, code and map data | Kuroki Tours",
+      "h1": "Credits, licences and borrowed shoulders.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 3
+    },
+    "dest-akan-mashu.html": {
+      "title": "Akan Mashu — Hokkaido field guide | Kuroki Tours",
+      "h1": "Akan Mashu",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-alpine-route.html": {
+      "title": "Alpine Route — Chubu field guide | Kuroki Tours",
+      "h1": "Alpine Route",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-aso.html": {
+      "title": "Aso — Kyushu field guide | Kuroki Tours",
+      "h1": "Aso",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-daisetsuzan.html": {
+      "title": "Daisetsuzan — Hokkaido field guide | Kuroki Tours",
+      "h1": "Daisetsuzan",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-dewa-sanzan.html": {
+      "title": "Dewa Sanzan — Tohoku field guide | Kuroki Tours",
+      "h1": "Dewa Sanzan",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-fukuoka.html": {
+      "title": "Fukuoka — Kyushu field guide | Kuroki Tours",
+      "h1": "Fukuoka",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-furano.html": {
+      "title": "Furano — Hokkaido field guide | Kuroki Tours",
+      "h1": "Furano",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-ginzan-onsen.html": {
+      "title": "Ginzan Onsen — Tohoku field guide | Kuroki Tours",
+      "h1": "Ginzan Onsen",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-hakodate.html": {
+      "title": "Hakodate — Hokkaido field guide | Kuroki Tours",
+      "h1": "Hakodate",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-hakone.html": {
+      "title": "Hakone — Kanto field guide | Kuroki Tours",
+      "h1": "Hakone",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-hakuba.html": {
+      "title": "Hakuba — Chubu field guide | Kuroki Tours",
+      "h1": "Hakuba",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-himeji.html": {
+      "title": "Himeji — Kansai field guide | Kuroki Tours",
+      "h1": "Himeji",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-hiraizumi.html": {
+      "title": "Hiraizumi — Tohoku field guide | Kuroki Tours",
+      "h1": "Hiraizumi",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-hirosaki.html": {
+      "title": "Hirosaki — Tohoku field guide | Kuroki Tours",
+      "h1": "Hirosaki",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-hiroshima.html": {
+      "title": "Hiroshima — Chugoku field guide | Kuroki Tours",
+      "h1": "Hiroshima",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-iwakuni.html": {
+      "title": "Iwakuni — Chugoku field guide | Kuroki Tours",
+      "h1": "Iwakuni",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-iya-valley.html": {
+      "title": "Iya Valley — Shikoku field guide | Kuroki Tours",
+      "h1": "Iya Valley",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-izumo.html": {
+      "title": "Izumo — Chugoku field guide | Kuroki Tours",
+      "h1": "Izumo",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kagoshima.html": {
+      "title": "Kagoshima — Kyushu field guide | Kuroki Tours",
+      "h1": "Kagoshima",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kamakura.html": {
+      "title": "Kamakura — Kanto field guide | Kuroki Tours",
+      "h1": "Kamakura",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kamikochi.html": {
+      "title": "Kamikochi — Chubu field guide | Kuroki Tours",
+      "h1": "Kamikochi",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kanazawa.html": {
+      "title": "Kanazawa — Chubu field guide | Kuroki Tours",
+      "h1": "Kanazawa",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kawagoe.html": {
+      "title": "Kawagoe — Kanto field guide | Kuroki Tours",
+      "h1": "Kawagoe",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kerama-islands.html": {
+      "title": "Kerama Islands — Okinawa field guide | Kuroki Tours",
+      "h1": "Kerama Islands",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kinosaki.html": {
+      "title": "Kinosaki — Kansai field guide | Kuroki Tours",
+      "h1": "Kinosaki",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kochi.html": {
+      "title": "Kochi — Shikoku field guide | Kuroki Tours",
+      "h1": "Kochi",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kotohira.html": {
+      "title": "Kotohira — Shikoku field guide | Kuroki Tours",
+      "h1": "Kotohira",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-koyasan.html": {
+      "title": "Koyasan — Kansai field guide | Kuroki Tours",
+      "h1": "Koyasan",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kumano.html": {
+      "title": "Kumano — Kansai field guide | Kuroki Tours",
+      "h1": "Kumano",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kume-island.html": {
+      "title": "Kume Island — Okinawa field guide | Kuroki Tours",
+      "h1": "Kume Island",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kurashiki.html": {
+      "title": "Kurashiki — Chugoku field guide | Kuroki Tours",
+      "h1": "Kurashiki",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kurokawa-onsen.html": {
+      "title": "Kurokawa Onsen — Kyushu field guide | Kuroki Tours",
+      "h1": "Kurokawa Onsen",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kusatsu-onsen.html": {
+      "title": "Kusatsu Onsen — Kanto field guide | Kuroki Tours",
+      "h1": "Kusatsu Onsen",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-kyoto.html": {
+      "title": "Kyoto — Kansai field guide | Kuroki Tours",
+      "h1": "Kyoto",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-matsue.html": {
+      "title": "Matsue — Chugoku field guide | Kuroki Tours",
+      "h1": "Matsue",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-matsumoto.html": {
+      "title": "Matsumoto — Chubu field guide | Kuroki Tours",
+      "h1": "Matsumoto",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-matsushima.html": {
+      "title": "Matsushima — Tohoku field guide | Kuroki Tours",
+      "h1": "Matsushima",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-matsuyama.html": {
+      "title": "Matsuyama — Shikoku field guide | Kuroki Tours",
+      "h1": "Matsuyama",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-miyajima.html": {
+      "title": "Miyajima — Chugoku field guide | Kuroki Tours",
+      "h1": "Miyajima",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-miyako-island.html": {
+      "title": "Miyako Island — Okinawa field guide | Kuroki Tours",
+      "h1": "Miyako Island",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-mount-fuji.html": {
+      "title": "Mount Fuji — Chubu field guide | Kuroki Tours",
+      "h1": "Mount Fuji",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-nagasaki.html": {
+      "title": "Nagasaki — Kyushu field guide | Kuroki Tours",
+      "h1": "Nagasaki",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-naoshima.html": {
+      "title": "Naoshima — Shikoku field guide | Kuroki Tours",
+      "h1": "Naoshima",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-nara.html": {
+      "title": "Nara — Kansai field guide | Kuroki Tours",
+      "h1": "Nara",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-naruto.html": {
+      "title": "Naruto — Shikoku field guide | Kuroki Tours",
+      "h1": "Naruto",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-nikko.html": {
+      "title": "Nikko — Kanto field guide | Kuroki Tours",
+      "h1": "Nikko",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-noboribetsu.html": {
+      "title": "Noboribetsu — Hokkaido field guide | Kuroki Tours",
+      "h1": "Noboribetsu",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-okinawa-island.html": {
+      "title": "Okinawa Island — Okinawa field guide | Kuroki Tours",
+      "h1": "Okinawa Island",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-onomichi.html": {
+      "title": "Onomichi — Chugoku field guide | Kuroki Tours",
+      "h1": "Onomichi",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-osaka.html": {
+      "title": "Osaka — Kansai field guide | Kuroki Tours",
+      "h1": "Osaka",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-otaru.html": {
+      "title": "Otaru — Hokkaido field guide | Kuroki Tours",
+      "h1": "Otaru",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-oze-national-park.html": {
+      "title": "Oze National Park — Kanto field guide | Kuroki Tours",
+      "h1": "Oze National Park",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-sapporo.html": {
+      "title": "Sapporo — Hokkaido field guide | Kuroki Tours",
+      "h1": "Sapporo",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-sendai.html": {
+      "title": "Sendai — Tohoku field guide | Kuroki Tours",
+      "h1": "Sendai",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-shirakawago-and-gokayama.html": {
+      "title": "Shirakawago and Gokayama — Chubu field guide | Kuroki Tours",
+      "h1": "Shirakawago and Gokayama",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-shiretoko.html": {
+      "title": "Shiretoko — Hokkaido field guide | Kuroki Tours",
+      "h1": "Shiretoko",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-takachiho.html": {
+      "title": "Takachiho — Kyushu field guide | Kuroki Tours",
+      "h1": "Takachiho",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-takamatsu.html": {
+      "title": "Takamatsu — Shikoku field guide | Kuroki Tours",
+      "h1": "Takamatsu",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-takayama.html": {
+      "title": "Takayama — Chubu field guide | Kuroki Tours",
+      "h1": "Takayama",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-tokyo.html": {
+      "title": "Tokyo — Kanto field guide | Kuroki Tours",
+      "h1": "Tokyo",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-tottori.html": {
+      "title": "Tottori — Chugoku field guide | Kuroki Tours",
+      "h1": "Tottori",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-uchiko.html": {
+      "title": "Uchiko — Shikoku field guide | Kuroki Tours",
+      "h1": "Uchiko",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-uji.html": {
+      "title": "Uji — Kansai field guide | Kuroki Tours",
+      "h1": "Uji",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-yaeyama-islands.html": {
+      "title": "Yaeyama Islands — Okinawa field guide | Kuroki Tours",
+      "h1": "Yaeyama Islands",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-yakushima.html": {
+      "title": "Yakushima — Kyushu field guide | Kuroki Tours",
+      "h1": "Yakushima",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-yamadera.html": {
+      "title": "Yamadera — Tohoku field guide | Kuroki Tours",
+      "h1": "Yamadera",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-yokohama.html": {
+      "title": "Yokohama — Kanto field guide | Kuroki Tours",
+      "h1": "Yokohama",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-yufuin.html": {
+      "title": "Yufuin — Kyushu field guide | Kuroki Tours",
+      "h1": "Yufuin",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "dest-zao.html": {
+      "title": "Zao — Tohoku field guide | Kuroki Tours",
+      "h1": "Zao",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "destinations.html": {
+      "title": "Destinations — 209 places across Japan | Kuroki Tours",
+      "h1": "Two hundred and nine places, properly edited.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 12
+    },
+    "forum.html": {
+      "title": "The forum — questions, routes and small discoveries | Kuroki Tours",
+      "h1": "A quiet room full of good questions.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 3
+    },
+    "index.html": {
+      "title": "Kuroki Tours — Japan, without the guesswork",
+      "h1": "Japan, without the guesswork.",
+      "overflow": 0,
+      "ready": "interactive",
+      "broken": [],
+      "images": 67
+    },
+    "interest-anime.html": {
+      "title": "Manga & anime in Japan — places, seasons and field guides | Kuroki Tours",
+      "h1": "Neon arcades, bookshops and the neighbourhoods behind them.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "interest-castles.html": {
+      "title": "Castles in Japan — places, seasons and field guides | Kuroki Tours",
+      "h1": "White keeps, black timber and the best view in town.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "interest-flowers.html": {
+      "title": "Flowers in Japan — places, seasons and field guides | Kuroki Tours",
+      "h1": "Plum, cherry, wisteria, lavender and the fields after them.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "interest-food.html": {
+      "title": "Food & drink in Japan — places, seasons and field guides | Kuroki Tours",
+      "h1": "Market breakfasts, tiny counters and the last train home.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "interest-gardens.html": {
+      "title": "Gardens in Japan — places, seasons and field guides | Kuroki Tours",
+      "h1": "Raked gravel, borrowed landscapes and a reason to sit down.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "interest-hiking.html": {
+      "title": "Hiking in Japan — places, seasons and field guides | Kuroki Tours",
+      "h1": "Ridgelines, cedar trails and the weather turning.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "interest-onsen.html": {
+      "title": "Onsen in Japan — places, seasons and field guides | Kuroki Tours",
+      "h1": "Steam, cedar and the art of doing nothing.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "interest-shopping.html": {
+      "title": "Shopping in Japan — places, seasons and field guides | Kuroki Tours",
+      "h1": "Craft towns, stationery floors and kitchen knives.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "interest-shrines.html": {
+      "title": "Shrines in Japan — places, seasons and field guides | Kuroki Tours",
+      "h1": "Torii gates, forest paths and very old promises.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "interest-temples.html": {
+      "title": "Temples in Japan — places, seasons and field guides | Kuroki Tours",
+      "h1": "Stone steps, incense and the sound of a bell.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "interests.html": {
+      "title": "Experiences — ten ways into Japan | Kuroki Tours",
+      "h1": "Ten ways to read the country.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 13
+    },
+    "journal.html": {
+      "title": "Journal — field notes from Japan | Kuroki Tours",
+      "h1": "Field notes, not content.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 4
+    },
+    "mapa.html": {
+      "title": "The map — 209 places across Japan | Kuroki Tours",
+      "h1": "Every pin has a reason.",
+      "overflow": 0,
+      "ready": "interactive",
+      "broken": [],
+      "images": 28
+    },
+    "news-autumn-2026.html": {
+      "title": "Autumn colours 2026 — Autumn colours 2026: a regional calendar. | Kuroki Tours",
+      "h1": "Autumn colours 2026: a regional calendar.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "news-cherry-2026.html": {
+      "title": "Cherry blossoms 2026 — Cherry blossoms 2026: the bloom moved north. | Kuroki Tours",
+      "h1": "Cherry blossoms 2026: the bloom moved north.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "news-closures.html": {
+      "title": "Places under works — The places under restoration, and how to plan around them. | Kuroki Tours",
+      "h1": "The places under restoration, and how to plan around them.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "news-disaster-alerts.html": {
+      "title": "Disaster alerts — A calm directory for earthquakes, typhoons and volcanoes. | Kuroki Tours",
+      "h1": "A calm directory for earthquakes, typhoons and volcanoes.",
+      "overflow": 0,
+      "ready": "interactive"
+    },
+    "news-travel-news.html": {
+      "title": "Travel news — What we are watching for 2026 and 2027. | Kuroki Tours",
+      "h1": "What we are watching for 2026 and 2027.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "news.html": {
+      "title": "Japan travel news, alerts and seasonal reports | Kuroki Tours",
+      "h1": "The slow newsroom, by design.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 3
+    },
+    "newsletter.html": {
+      "title": "Postcards — a monthly letter from Japan | Kuroki Tours",
+      "h1": "One letter, once a month.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 3
+    },
+    "pacote-essencial.html": {
+      "title": "Essencial — 3 days in Tokyo | Kuroki Tours",
+      "h1": "Tokyo, three days, no filler.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "pacote-explorador.html": {
+      "title": "Explorador — 6 days in Tokyo & Kyoto | Kuroki Tours",
+      "h1": "Two cities. One train. Six days.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "pacote-imersao.html": {
+      "title": "Imersão — 9 days across Japan | Kuroki Tours",
+      "h1": "Nine days. Three cities. One rhythm.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 9
+    },
+    "pacotes.html": {
+      "title": "Routes & prices — Kuroki Tours",
+      "h1": "Three ways in.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 8
+    },
+    "plan-before-you-go.html": {
+      "title": "Before You Go — Japan planning | Kuroki Tours",
+      "h1": "The small things that stop being small at 9,000 km.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "plan-itineraries.html": {
+      "title": "Itineraries — Japan planning | Kuroki Tours",
+      "h1": "Routes with breathing room built in.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "plan-learn-japan.html": {
+      "title": "Learn Japan — Japan planning | Kuroki Tours",
+      "h1": "The social logic behind the things that surprise you.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "plan-living.html": {
+      "title": "Living — Japan planning | Kuroki Tours",
+      "h1": "For the longer stay, the practical bits.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "plan-stay.html": {
+      "title": "Stay — Japan planning | Kuroki Tours",
+      "h1": "A room is part of the trip.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "plan-tours.html": {
+      "title": "Tours — Japan planning | Kuroki Tours",
+      "h1": "A guide for a morning. A car for a valley. A table you could not find alone.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "plan-transport.html": {
+      "title": "Transport — Japan planning | Kuroki Tours",
+      "h1": "Fast is not always efficient.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "plan.html": {
+      "title": "Plan your trip to Japan — the practical chapters | Kuroki Tours",
+      "h1": "The unglamorous pages, done properly.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 3
+    },
+    "privacy.html": {
+      "title": "Privacy & terms | Kuroki Tours",
+      "h1": "Privacy, terms and the honest small print.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "region-chubu.html": {
+      "title": "Chubu — destinations, field guides and map | Kuroki Tours",
+      "h1": "中部 Chubu",
+      "overflow": 0,
+      "ready": "interactive"
+    },
+    "region-chugoku.html": {
+      "title": "Chugoku — destinations, field guides and map | Kuroki Tours",
+      "h1": "中国 Chugoku",
+      "overflow": 0,
+      "ready": "interactive"
+    },
+    "region-hokkaido.html": {
+      "title": "Hokkaido — destinations, field guides and map | Kuroki Tours",
+      "h1": "北海道 Hokkaido",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "region-kansai.html": {
+      "title": "Kansai — destinations, field guides and map | Kuroki Tours",
+      "h1": "関西 Kansai",
+      "overflow": 0,
+      "ready": "interactive"
+    },
+    "region-kanto.html": {
+      "title": "Kanto — destinations, field guides and map | Kuroki Tours",
+      "h1": "関東 Kanto",
+      "overflow": 0,
+      "ready": "interactive"
+    },
+    "region-kyushu.html": {
+      "title": "Kyushu — destinations, field guides and map | Kuroki Tours",
+      "h1": "九州 Kyushu",
+      "overflow": 0,
+      "ready": "interactive"
+    },
+    "region-okinawa.html": {
+      "title": "Okinawa — destinations, field guides and map | Kuroki Tours",
+      "h1": "沖縄 Okinawa",
+      "overflow": 0,
+      "ready": "interactive"
+    },
+    "region-shikoku.html": {
+      "title": "Shikoku — destinations, field guides and map | Kuroki Tours",
+      "h1": "四国 Shikoku",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "region-tohoku.html": {
+      "title": "Tohoku — destinations, field guides and map | Kuroki Tours",
+      "h1": "東北 Tohoku",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "report.html": {
+      "title": "Delivery report — Kuroki Tours",
+      "h1": "One country. Nine regions. Everything delivered.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 1
+    },
+    "seasonal.html": {
+      "title": "Seasons in Japan — a year of travel, month by month | Kuroki Tours",
+      "h1": "The year, in four movements.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 7
+    },
+    "series-a-stroll-through.html": {
+      "title": "A Stroll Through… — Yanaka, before the city wakes up. | Kuroki Tours",
+      "h1": "Yanaka, before the city wakes up.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "series-among-the-peaks.html": {
+      "title": "Among the Peaks — Hut to hut through the Northern Alps. | Kuroki Tours",
+      "h1": "Hut to hut through the Northern Alps.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "series-camping-japan.html": {
+      "title": "Camping Japan — Sleeping outside, Japanese-style. | Kuroki Tours",
+      "h1": "Sleeping outside, Japanese-style.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "series-chotto-zeitaku.html": {
+      "title": "Chotto Zeitaku Japan — One perfect night, not a whole luxury trip. | Kuroki Tours",
+      "h1": "One perfect night, not a whole luxury trip.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "series-far-flung.html": {
+      "title": "Far Flung Japan — The islands that take a little extra planning. | Kuroki Tours",
+      "h1": "The islands that take a little extra planning.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "series-kansai-by-rail.html": {
+      "title": "Kansai By Rail — Kansai, connected by local trains. | Kuroki Tours",
+      "h1": "Kansai, connected by local trains.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "series-nagoya-side-trips.html": {
+      "title": "Side Trips from Nagoya — Nagoya is a good base. Use it. | Kuroki Tours",
+      "h1": "Nagoya is a good base. Use it.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "series-recovery-reports.html": {
+      "title": "3.11 Recovery Reports — The coast remembers. So do the people who rebuilt it. | Kuroki Tours",
+      "h1": "The coast remembers. So do the people who rebuilt it.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "series-seasonal-field-notes.html": {
+      "title": "Seasonal Field Notes — December: the year closes quietly. | Kuroki Tours",
+      "h1": "December: the year closes quietly.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "series-solo-female.html": {
+      "title": "Solo Female Travel — Travelling alone, and enjoying it. | Kuroki Tours",
+      "h1": "Travelling alone, and enjoying it.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "series-traveling-with-kids.html": {
+      "title": "Traveling with Kids — Small legs, short attention spans, better trips. | Kuroki Tours",
+      "h1": "Small legs, short attention spans, better trips.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "series-wild-japan.html": {
+      "title": "Wild Japan — The parts of Japan that do not care about your itinerary. | Kuroki Tours",
+      "h1": "The parts of Japan that do not care about your itinerary.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "sobre.html": {
+      "title": "The studio — Kuroki Tours",
+      "h1": "Less planning. More noticing. That’s it.",
+      "overflow": 0,
+      "ready": "complete",
+      "broken": [],
+      "images": 10
+    },
+    "sumo.html": {
+      "title": "The Sumo Game — unofficial basho picks | Kuroki Tours",
+      "h1": "Pick five. Survive the basho.",
+      "overflow": 0,
+      "ready": "complete"
+    },
+    "home": {
+      "carouselBefore": {
+        "active": 0,
+        "caption": "Kanto · 01 / 05Tokyo — After dark, the city becomes a set of small rooms.",
+        "season": "winter",
+        "label": "Winter 2026/27"
+      },
+      "carouselAfter": {
+        "active": 1,
+        "caption": "Kansai · 02 / 05Kyoto — Before eight, the old capital belongs to the people who live there."
+      }
+    },
+    "seasonal": {
+      "selected": "true",
+      "panelHidden": false
+    },
+    "map": {
+      "start": {
+        "rows": 209,
+        "count": "209 places",
+        "canvas": true
+      },
+      "filtered": {
+        "rows": 20,
+        "count": "20 places of 209"
+      },
+      "popup": 1
+    },
+    "mapDeepLink": {
+      "value": "kansai",
+      "rows": 20
+    },
+    "mobile": {
+      "overflow": 0,
+      "opened": {
+        "open": true,
+        "locked": true,
+        "expanded": "true"
+      },
+      "closed": false,
+      "mapOverflow": 0,
+      "packageOverflow": {
+        "pacotes.html": 0,
+        "pacote-essencial.html": 0,
+        "pacote-explorador.html": 0,
+        "pacote-imersao.html": 0
+      }
+    },
+    "admin": {
+      "login": {
+        "app": true,
+        "login": false,
+        "pages": "133 pages"
+      },
+      "seasonStore": {
+        "season": "autumn",
+        "year": 2027,
+        "preview": "Autumn 2027"
+      },
+      "customPage": {
+        "h1": "QA studio note",
+        "body": "HOME\n/\nQA STUDIO NOTE\nSTUDIO\nLOCAL PREVIEW\n07 DEC 2026\nQA studio note\n\nA page created by the verification pass.\n\nA quiet test\n\nThis page proves that the custom page shell reads admin state.\n\nCreated by the QA script.\n\nCUSTOM PAGE · STORED IN LOCALSTORAGE · VISIBLE ONLY IN THIS BROWSER\n\nEDIT IN ADMIN"
+      },
+      "customCount": 1,
+      "reviews": 5,
+      "onHome": {
+        "season": "autumn",
+        "notice": "QA announcement: the studio is testing the notice strip.\n\n×",
+        "customFooter": "STUDIO PAGES\nQA STUDIO NOTE",
+        "review": "“The verification pass left this note behind.”\nQA\nQA Traveller\nTEST CITY · SAMPLE EDITORIAL\n“We came back with a notebook full of small places we would never have found. The Kyoto morning walk alone was worth the trip.”\nEL\nElena & Marco\nMILAN · SAMPLE EDITORIAL\n“The map is the thing. I opened it on the train, picked a pin, and ended up in a neighbourhood I had never heard of.”\nPR\nPriya\nLONDON · SAMPLE EDITORIAL\n“The weather day saved us. When the mountain closed, the alternative was better than our original plan.”\nDA\nDaniel\nSEATTLE · SAMPLE EDITORIAL\n“First time in Japan and it never felt like a tour. It felt like a very well-read friend had written everything down.”\nSO\nSofia\nLISBON · SAMPLE EDITORIAL"
+      },
+      "maintenance": {
+        "overlay": true,
+        "locked": true
+      },
+      "cleared": {
+        "custom": null,
+        "season": null,
+        "maintenance": null
+      }
+    }
+  }
+}

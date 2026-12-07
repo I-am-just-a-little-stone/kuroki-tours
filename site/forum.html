@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The forum — questions, routes and small discoveries | Kuroki Tours</title>
+  <meta name="description" content="A quiet forum for specific Japan travel questions: routes, onsen, food, hiking, solo travel and travelling with children.">
+  <meta property="og:title" content="The forum — questions, routes and small discoveries | Kuroki Tours">
+  <meta property="og:description" content="A quiet forum for specific Japan travel questions: routes, onsen, food, hiking, solo travel and travelling with children.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/chubu-takayama-1600.jpg">
+  <meta name="theme-color" content="#0B1B2B">
+  <link rel="icon" href="assets/brand/kuroki-favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/premium.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var stored = localStorage.getItem('kuroki.season');
+        var season = stored ? JSON.parse(stored) : null;
+        var month = new Date().getMonth();
+        var auto = month >= 2 && month <= 4 ? 'spring' : month >= 5 && month <= 7 ? 'summer' : month >= 8 && month <= 10 ? 'autumn' : 'winter';
+        root.setAttribute('data-season', ['spring', 'summer', 'autumn', 'winter'].indexOf(season) !== -1 ? season : auto);
+      } catch (error) {
+        root.setAttribute('data-season', 'winter');
+      }
+    })();
+  </script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header site-header--atelier " data-header>
+    <div class="site-header__inner container container--wide">
+      <a class="brand" href="index.html" aria-label="Kuroki Tours — home">
+        <img class="brand__logo brand__logo--light" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours">
+        <img class="brand__logo brand__logo--dark" src="assets/brand/kuroki-logo-horizontal.svg" alt="" aria-hidden="true">
+      </a>
+      <nav class="main-nav main-nav--wide" aria-label="Primary">
+        <button class="nav-button" type="button" aria-expanded="false" aria-controls="mega-destinations" data-mega-toggle>
+          Destinations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <a href="interests.html">Experiences</a><a href="plan.html">Plan</a><a href="journal.html">Journal</a><a href="seasonal.html">Seasons</a><a href="mapa.html">Map</a><a href="sobre.html">Studio</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="season-chip" href="seasonal.html" data-season-chip><i></i><span data-season-label>Winter 2026/27</span></a>
+        <a class="btn btn--small btn--light" href="contacto.html">
+          Plan a trip <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mega-menu" id="mega-destinations" data-mega aria-hidden="true">
+    <div class="mega-menu__inner container container--wide">
+      <div class="mega-menu__intro">
+        <span class="eyebrow">209 places · 9 regions</span>
+        <h2>One country, edited properly.</h2>
+        <p>Regional field guides, mapped places and routes that leave room for the weather to change your mind.</p>
+        <a class="link-arrow" href="destinations.html">Open the destination atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="mega-regions">
+        <a href="region-hokkaido.html"><span>Hokkaido</span><span>20</span></a><a href="region-tohoku.html"><span>Tohoku</span><span>28</span></a><a href="region-kanto.html"><span>Kanto</span><span>26</span></a><a href="region-chubu.html"><span>Chubu</span><span>43</span></a><a href="region-kansai.html"><span>Kansai</span><span>20</span></a><a href="region-chugoku.html"><span>Chugoku</span><span>20</span></a><a href="region-shikoku.html"><span>Shikoku</span><span>13</span></a><a href="region-kyushu.html"><span>Kyushu</span><span>34</span></a><a href="region-okinawa.html"><span>Okinawa</span><span>05</span></a>
+      </div>
+      <aside class="mega-menu__aside">
+        <h3>Start with</h3>
+        <a href="mapa.html">The interactive map</a>
+        <a href="interests.html">Experiences</a>
+        <a href="plan.html">Plan your trip</a>
+        <a href="journal.html">The journal</a>
+        <a href="seasonal.html">Seasonal guide</a>
+        <a href="pacotes.html">Routes &amp; prices</a>
+        <a class="mega-menu__season" href="seasonal.html"><i></i><span data-season-label>Winter 2026/27</span></a>
+      </aside>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" data-menu>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="destinations.html">Destinations <span>01</span></a>
+      <a href="interests.html">Experiences <span>02</span></a>
+      <a href="plan.html">Plan your trip <span>03</span></a>
+      <a href="journal.html">Journal <span>04</span></a>
+      <a href="seasonal.html">Seasons <span>05</span></a>
+      <a href="mapa.html">The map <span>06</span></a>
+      <a href="sobre.html">Studio <span>07</span></a>
+      <a href="contacto.html">Contact <span>08</span></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <div class="mobile-menu__group">
+        <span class="mobile-menu__group-label">Regions</span>
+        <div class="mobile-menu__regions">
+          <a href="region-hokkaido.html">Hokkaido</a><a href="region-tohoku.html">Tohoku</a><a href="region-kanto.html">Kanto</a><a href="region-chubu.html">Chubu</a><a href="region-kansai.html">Kansai</a><a href="region-chugoku.html">Chugoku</a><a href="region-shikoku.html">Shikoku</a><a href="region-kyushu.html">Kyushu</a><a href="region-okinawa.html">Okinawa</a>
+        </div>
+      </div>
+      <span class="mono">Kuroki Tours — Japan</span>
+      <a href="mailto:hello@kurokitours.com">hello@kurokitours.com</a>
+      <span class="small">One country, nine regions, 209 places worth getting to know.</span>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <section class="hub-hero">
+      <div class="hub-hero__inner container container--wide">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Forum</span></nav>
+        <h1 style="margin-top:22px;">A quiet room <em>full of good questions.</em></h1>
+        <div class="hub-hero__lead">
+          <p>A forum for the questions that are too specific for a guidebook and too small for a tour operator. No engagement metrics, no ranking algorithm, no one selling you a pocket Wi-Fi.</p>
+          <span class="mono">Sample threads<br>No accounts in this demo<br>Moderated by the studio<br>Be useful, be kind</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="article-layout">
+          <div>
+            
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">The room</span><span class="mono">8 threads · sample content</span></div>
+        <div class="section-head__body">
+          <h2>Recent threads.</h2>
+          <p>A sample of the kind of conversation we want to host. In this portfolio demo the threads are illustrative and posting is disabled.</p>
+          
+        </div>
+      </div>
+            <div class="thread-list section-body mt-2">
+      <article class="thread" data-reveal>
+        <span class="thread__avatar">MA</span>
+        <div>
+          <h3>First trip, ten days in late October — sanity check</h3>
+          <p>We land in Tokyo on the 18th, leave from Osaka on the 28th. Two adults, one suitcase each, no fixed bucket list beyond &#x27;eat well and see some autumn colour&#x27;. Is Kanazawa worth the detour or should we put those two nights into Kyoto?</p>
+        </div>
+        <span class="thread__meta"><span>14 replies · 2 hours ago</span><br>Routes</span>
+      </article>
+      <article class="thread" data-reveal>
+        <span class="thread__avatar">JO</span>
+        <div>
+          <h3>Kurokawa Onsen in January with a tattoo</h3>
+          <p>The ryokan we like says the shared bath is fine for tattooed guests but the public one is not. Has anyone stayed somewhere with a private bath that still feels like a proper onsen town?</p>
+        </div>
+        <span class="thread__meta"><span>9 replies · yesterday</span><br>Onsen</span>
+      </article>
+      <article class="thread" data-reveal>
+        <span class="thread__avatar">AL</span>
+        <div>
+          <h3>A rainy morning in Kyoto: which kissaten?</h3>
+          <p>I have three hours before a tea ceremony in Gion. I would rather sit in one old coffee shop than see two temples in the rain. Preferably somewhere with a clock in the window and no music.</p>
+        </div>
+        <span class="thread__meta"><span>21 replies · 2 days ago</span><br>Food</span>
+      </article>
+      <article class="thread" data-reveal>
+        <span class="thread__avatar">BE</span>
+        <div>
+          <h3>Kamikochi in early June — is the valley walk enough?</h3>
+          <p>We are not hut people. Is the flat valley walk plus the Taisho pond worth an overnight, or should we save the day for the Alps route? Coming from Matsumoto.</p>
+        </div>
+        <span class="thread__meta"><span>7 replies · 3 days ago</span><br>Hiking</span>
+      </article>
+      <article class="thread" data-reveal>
+        <span class="thread__avatar">PR</span>
+        <div>
+          <h3>Tokyo or Osaka first with a four-year-old?</h3>
+          <p>Arriving from London, jet-lagged, with a child who loves trains and has never been on a bullet train. I am tempted by Osaka first because it is smaller, but Tokyo&#x27;s train museum might be the whole trip.</p>
+        </div>
+        <span class="thread__meta"><span>12 replies · 4 days ago</span><br>With kids</span>
+      </article>
+      <article class="thread" data-reveal>
+        <span class="thread__avatar">DA</span>
+        <div>
+          <h3>One night in Fukuoka: yatai or a proper restaurant?</h3>
+          <p>Solo, arriving at 6pm, leaving at noon. I want one memorable meal and a walk. Is the yatai scene worth the queue, or should I book a counter somewhere?</p>
+        </div>
+        <span class="thread__meta"><span>18 replies · 5 days ago</span><br>Food</span>
+      </article>
+      <article class="thread" data-reveal>
+        <span class="thread__avatar">SO</span>
+        <div>
+          <h3>Solo female, first time, late November — where would you stay?</h3>
+          <p>Kyoto for four nights, Tokyo for three. I am comfortable eating alone but less comfortable with shared bathrooms. Any neighbourhoods that feel social without being a hostel?</p>
+        </div>
+        <span class="thread__meta"><span>16 replies · 1 week ago</span><br>Solo</span>
+      </article>
+      <article class="thread" data-reveal>
+        <span class="thread__avatar">RE</span>
+        <div>
+          <h3>Photographing the Sanriku coast without a car</h3>
+          <p>I am travelling by train and want to spend two nights around Ishinomaki and Kesennuma. Is the local line reliable enough for a dawn shoot, or should I base myself in one place?</p>
+        </div>
+        <span class="thread__meta"><span>6 replies · 1 week ago</span><br>Photography</span>
+      </article></div>
+            <p class="demo-note"><strong>Demo forum.</strong> These threads are sample editorial content, not real user posts. A production version would need accounts, moderation, spam controls and a database.</p>
+          </div>
+          <aside class="article-aside">
+            <h2>Categories</h2>
+            <div class="side-links">
+              <a href="#forum">Before you go<span>01</span></a><a href="#forum">Routes<span>02</span></a><a href="#forum">Food<span>03</span></a><a href="#forum">Onsen &amp; ryokan<span>04</span></a><a href="#forum">Hiking<span>05</span></a><a href="#forum">With kids<span>06</span></a><a href="#forum">Solo<span>07</span></a><a href="#forum">Photography<span>08</span></a><a href="#forum">Trip reports<span>09</span></a>
+            </div>
+            <h2 style="margin-top:26px;">House rules</h2>
+            <p>Be specific. Say where you have already looked. No trip-shaming, no unsolicited DMs, no affiliate links. If a question is about safety, answer with the official source.</p>
+            <a href="contacto.html">Ask the studio privately <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer site-footer--atelier">
+    <div class="container container--wide">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <img class="site-footer__logo" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours" width="200" height="72">
+          <p>A small travel atelier for Japan: nine regions, 209 mapped places and field guides written like a friend lives there. Independent, unhurried, and allergic to tour buses.</p>
+          <div class="site-footer__newsletter">
+            <span class="mono">Postcards, monthly</span>
+            <form data-newsletter novalidate>
+              <label class="sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" type="email" name="email" placeholder="you@example.com" required>
+              <button type="submit">Join</button>
+            </form>
+            <span class="newsletter-form__status" data-newsletter-status role="status"></span>
+          </div>
+          <a class="link-arrow link-arrow--light" href="mailto:hello@kurokitours.com">hello@kurokitours.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <div class="footer-links">
+            <a href="destinations.html">All destinations</a>
+            <a href="interests.html">Experiences</a>
+            <a href="interests.html">Temples &amp; shrines</a>
+            <a href="mapa.html">Interactive map</a>
+            <a href="seasonal.html">Seasons</a>
+          </div>
+        </div>
+        <div>
+          <h2>Plan</h2>
+          <div class="footer-links">
+            <a href="plan-before-you-go.html">Before you go</a>
+            <a href="plan-itineraries.html">Itineraries</a>
+            <a href="plan-transport.html">Getting around</a>
+            <a href="plan-stay.html">Where to stay</a>
+            <a href="pacotes.html">Routes &amp; prices</a>
+          </div>
+        </div>
+        <div>
+          <h2>Journal</h2>
+          <div class="footer-links">
+            <a href="journal.html">All field notes</a>
+            <a href="series-recovery-reports.html">3.11 Recovery Reports</a>
+            <a href="series-wild-japan.html">Wild Japan</a>
+            <a href="news.html">Travel news</a>
+            <a href="forum.html">The forum</a>
+          </div>
+        </div>
+        <div>
+          <h2>Studio</h2>
+          <div class="footer-links">
+            <a href="sobre.html">About Kuroki</a>
+            <a href="contacto.html">Contact</a>
+            <a href="newsletter.html">Postcards</a>
+            <a href="advertise.html">Advertise</a>
+            <a href="careers.html">Careers</a>
+            <a href="admin.html">Admin demo</a>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> Kuroki Tours. Concept travel project, not a live booking service. Prices are indicative. Photography: Unsplash and Wikimedia Commons (see <a href="credits.html">credits</a>). Reviews are sample editorial content. Map data © OpenStreetMap contributors; map tiles need an internet connection.</p>
+        <p><a href="privacy.html">Privacy &amp; terms</a> · <a href="404.html">Not found?</a> · No cookies, no trackers, no group flag.</p>
+      </div>
+      <div class="site-footer__word" aria-hidden="true">KUROKI</div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

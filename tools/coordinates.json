@@ -1,0 +1,1674 @@
+{
+  "hokkaido:Shiretoko": {
+    "lat": 44.17577,
+    "lng": 145.2215,
+    "label": "Shiretoko National Park",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Shiretoko National Park"
+  },
+  "hokkaido:Rishiri and Rebun": {
+    "lat": 45.17838,
+    "lng": 141.2305,
+    "label": "Rishiri Island",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Rishiri Island, Hokkaido, Japan"
+  },
+  "hokkaido:Daisetsuzan": {
+    "lat": 43.52834,
+    "lng": 142.99404,
+    "label": "Daisetsuzan National Park",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Daisetsuzan National Park"
+  },
+  "hokkaido:Niseko": {
+    "lat": 42.80468,
+    "lng": 140.6873,
+    "label": "Niseko",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Niseko, Hokkaido, Japan"
+  },
+  "hokkaido:Sapporo": {
+    "lat": 43.06194,
+    "lng": 141.35429,
+    "label": "Sapporo",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Sapporo, Hokkaido, Japan"
+  },
+  "hokkaido:Furano": {
+    "lat": 43.34231,
+    "lng": 142.3835,
+    "label": "Furano",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Furano, Hokkaido, Japan"
+  },
+  "hokkaido:Noboribetsu": {
+    "lat": 42.49489,
+    "lng": 141.14367,
+    "label": "The park of Sengen -the springhead of Noboribetsu Onsen-",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Noboribetsu Onsen, Hokkaido, Japan"
+  },
+  "hokkaido:Hakodate": {
+    "lat": 41.76879,
+    "lng": 140.72901,
+    "label": "Hakodate",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Hakodate, Hokkaido, Japan"
+  },
+  "hokkaido:Otaru": {
+    "lat": 43.19068,
+    "lng": 140.9946,
+    "label": "Otaru",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Otaru, Hokkaido, Japan"
+  },
+  "hokkaido:Akan Mashu": {
+    "lat": 43.63592,
+    "lng": 144.43584,
+    "label": "Akan-Mashu National Park and Ranger Station",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Akan Mashu National Park"
+  },
+  "hokkaido:Lake Toya": {
+    "lat": 42.60197,
+    "lng": 140.89569,
+    "label": "Lake Toya",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Lake Toya, Hokkaido, Japan"
+  },
+  "hokkaido:Lake Shikotsu": {
+    "lat": 42.75385,
+    "lng": 141.32753,
+    "label": "Lake Shikotsu",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Lake Shikotsu, Hokkaido, Japan"
+  },
+  "hokkaido:Matsumae": {
+    "lat": 41.43004,
+    "lng": 140.11039,
+    "label": "Matsumae",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Matsumae, Hokkaido, Japan"
+  },
+  "hokkaido:Asahikawa": {
+    "lat": 43.77063,
+    "lng": 142.36497,
+    "label": "Asahikawa",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Asahikawa, Hokkaido, Japan"
+  },
+  "hokkaido:Rusutsu": {
+    "lat": 42.73742,
+    "lng": 140.87548,
+    "label": "Rusutsu",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Rusutsu, Hokkaido, Japan"
+  },
+  "hokkaido:Jozankei Onsen": {
+    "lat": 42.96519,
+    "lng": 141.16515,
+    "label": "JOZANKEI ONSEN",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Jozankei Onsen, Hokkaido, Japan"
+  },
+  "hokkaido:Tomamu": {
+    "lat": 43.05602,
+    "lng": 142.61132,
+    "label": "Tomamu",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Tomamu, Hokkaido, Japan"
+  },
+  "hokkaido:Kushiro": {
+    "lat": 42.98495,
+    "lng": 144.38205,
+    "label": "Kushiro",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Kushiro, Hokkaido, Japan"
+  },
+  "hokkaido:Abashiri": {
+    "lat": 44.0206,
+    "lng": 144.2732,
+    "label": "Abashiri",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Abashiri, Hokkaido, Japan"
+  },
+  "hokkaido:Kiroro": {
+    "lat": 43.06362,
+    "lng": 140.99889,
+    "label": "Kiroro Resort",
+    "region": "Hokkaido",
+    "source": "photon",
+    "query": "Kiroro Resort, Hokkaido, Japan"
+  },
+  "tohoku:Yamadera": {
+    "lat": 38.30959,
+    "lng": 140.43473,
+    "label": "Yamadera",
+    "region": "Yamagata Prefecture",
+    "source": "photon",
+    "query": "Yamadera, Yamagata, Japan"
+  },
+  "tohoku:Dewa Sanzan": {
+    "lat": 38.70171,
+    "lng": 139.98226,
+    "label": "Dewa Sanzan Shrine",
+    "region": "Yamagata Prefecture",
+    "source": "photon",
+    "query": "Dewa Sanzan, Yamagata, Japan"
+  },
+  "tohoku:Ginzan Onsen": {
+    "lat": 38.60179,
+    "lng": 140.48535,
+    "label": "Ginzan Onsen Ent.",
+    "region": "Yamagata Prefecture",
+    "source": "photon",
+    "query": "Ginzan Onsen, Yamagata, Japan"
+  },
+  "tohoku:Towada": {
+    "lat": 40.45866,
+    "lng": 140.87113,
+    "label": "Lake Towada",
+    "region": "Aomori Prefecture",
+    "source": "photon",
+    "query": "Lake Towada, Aomori, Japan"
+  },
+  "tohoku:Matsushima": {
+    "lat": 38.38016,
+    "lng": 141.06713,
+    "label": "Matsushima",
+    "region": "Miyagi Prefecture",
+    "source": "photon",
+    "query": "Matsushima, Miyagi, Japan"
+  },
+  "tohoku:Sanriku Coast": {
+    "lat": 39.12326,
+    "lng": 141.79284,
+    "label": "Sanriku IC",
+    "region": "Iwate Prefecture",
+    "source": "photon",
+    "query": "Sanriku Coast, Iwate, Japan"
+  },
+  "tohoku:Hiraizumi": {
+    "lat": 38.98655,
+    "lng": 141.11382,
+    "label": "Hiraizumi",
+    "region": "Iwate Prefecture",
+    "source": "photon",
+    "query": "Hiraizumi, Iwate, Japan"
+  },
+  "tohoku:Shimokita Hanto": {
+    "lat": 41.28298,
+    "lng": 141.1898,
+    "label": "Shimokita",
+    "region": "Aomori Prefecture",
+    "source": "photon",
+    "query": "Shimokita Peninsula, Aomori, Japan"
+  },
+  "tohoku:Zao": {
+    "lat": 38.20596,
+    "lng": 140.30362,
+    "label": "Zao",
+    "region": "Yamagata Prefecture",
+    "source": "photon",
+    "query": "Mount Zao, Yamagata, Japan"
+  },
+  "tohoku:Hachimantai": {
+    "lat": 39.95647,
+    "lng": 141.07095,
+    "label": "Hachimantai",
+    "region": "Iwate Prefecture",
+    "source": "photon",
+    "query": "Hachimantai, Iwate, Japan"
+  },
+  "tohoku:Kakunodate": {
+    "lat": 39.59174,
+    "lng": 140.57118,
+    "label": "Kakunodate",
+    "region": "Akita Prefecture",
+    "source": "photon",
+    "query": "Kakunodate, Akita, Japan"
+  },
+  "tohoku:Hirosaki": {
+    "lat": 40.60305,
+    "lng": 140.46404,
+    "label": "Hirosaki",
+    "region": "Aomori Prefecture",
+    "source": "photon",
+    "query": "Hirosaki, Aomori, Japan"
+  },
+  "tohoku:Aizu": {
+    "lat": 37.49475,
+    "lng": 139.92974,
+    "label": "Aizuwakamatsu",
+    "region": "Fukushima Prefecture",
+    "source": "photon",
+    "query": "Aizuwakamatsu, Fukushima, Japan"
+  },
+  "tohoku:Appi Kogen": {
+    "lat": 39.98724,
+    "lng": 140.95827,
+    "label": "Appi Kogen Ski Resort",
+    "region": "Iwate Prefecture",
+    "source": "photon",
+    "query": "Appi Kogen, Iwate, Japan"
+  },
+  "tohoku:Bandai": {
+    "lat": 37.60523,
+    "lng": 140.04297,
+    "label": "Hoshino Resorts Nekoma Mountain",
+    "region": "Fukushima Prefecture",
+    "source": "photon",
+    "query": "Mount Bandai, Fukushima, Japan"
+  },
+  "tohoku:Tono": {
+    "lat": 39.33243,
+    "lng": 141.53115,
+    "label": "Tono",
+    "region": "Iwate Prefecture",
+    "source": "photon",
+    "query": "Tono, Iwate, Japan"
+  },
+  "tohoku:Shirakami Sanchi": {
+    "lat": 40.45519,
+    "lng": 140.14737,
+    "label": "Shirakami-Sanchi",
+    "region": "Aomori Prefecture",
+    "source": "photon",
+    "query": "Shirakami Sanchi, Japan"
+  },
+  "tohoku:Naruko Gorge": {
+    "lat": 38.73359,
+    "lng": 140.72454,
+    "label": "Naruko",
+    "region": "Miyagi Prefecture",
+    "source": "photon",
+    "query": "Naruko Gorge, Miyagi, Japan"
+  },
+  "tohoku:Kamakura Festival (Yokote)": {
+    "lat": 39.31378,
+    "lng": 140.56674,
+    "label": "Yokote",
+    "region": "Akita Prefecture",
+    "source": "photon",
+    "query": "Yokote, Akita, Japan"
+  },
+  "tohoku:Sakata": {
+    "lat": 38.91472,
+    "lng": 139.83641,
+    "label": "Sakata",
+    "region": "Yamagata Prefecture",
+    "source": "photon",
+    "query": "Sakata, Yamagata, Japan"
+  },
+  "tohoku:Kaminoyama Onsen": {
+    "lat": 38.1521,
+    "lng": 140.27853,
+    "label": "Kaminoyama-Onsen",
+    "region": "Yamagata Prefecture",
+    "source": "photon",
+    "query": "Kaminoyama Onsen, Yamagata, Japan"
+  },
+  "tohoku:Sendai": {
+    "lat": 38.26776,
+    "lng": 140.86915,
+    "label": "Sendai",
+    "region": "Miyagi Prefecture",
+    "source": "photon",
+    "query": "Sendai, Miyagi, Japan"
+  },
+  "tohoku:Aomori": {
+    "lat": 40.82228,
+    "lng": 140.7472,
+    "label": "Aomori",
+    "region": "Aomori Prefecture",
+    "source": "photon",
+    "query": "Aomori, Aomori, Japan"
+  },
+  "tohoku:Kitakami": {
+    "lat": 39.28668,
+    "lng": 141.11351,
+    "label": "Kitakami",
+    "region": "Iwate Prefecture",
+    "source": "photon",
+    "query": "Kitakami, Iwate, Japan"
+  },
+  "tohoku:Fukushima": {
+    "lat": 37.76078,
+    "lng": 140.47458,
+    "label": "Fukushima",
+    "region": "Fukushima Prefecture",
+    "source": "photon",
+    "query": "Fukushima, Fukushima, Japan"
+  },
+  "tohoku:Akita": {
+    "lat": 39.71976,
+    "lng": 140.10347,
+    "label": "Akita",
+    "region": "Akita Prefecture",
+    "source": "photon",
+    "query": "Akita, Akita, Japan"
+  },
+  "tohoku:Morioka": {
+    "lat": 39.70213,
+    "lng": 141.15454,
+    "label": "Morioka",
+    "region": "Iwate Prefecture",
+    "source": "photon",
+    "query": "Morioka, Iwate, Japan"
+  },
+  "tohoku:Iwaki": {
+    "lat": 37.05042,
+    "lng": 140.88763,
+    "label": "Iwaki",
+    "region": "Fukushima Prefecture",
+    "source": "photon",
+    "query": "Iwaki, Fukushima, Japan"
+  },
+  "kanto:Tokyo": {
+    "lat": 35.67686,
+    "lng": 139.76389,
+    "label": "Tokyo",
+    "region": "",
+    "source": "photon",
+    "query": "Tokyo, Japan"
+  },
+  "kanto:Nikko": {
+    "lat": 36.71976,
+    "lng": 139.69814,
+    "label": "Nikko",
+    "region": "Tochigi Prefecture",
+    "source": "photon",
+    "query": "Nikko, Tochigi, Japan"
+  },
+  "kanto:Ogasawara Islands": {
+    "lat": 27.07089,
+    "lng": 142.20957,
+    "label": "Chichijima",
+    "region": "",
+    "source": "photon",
+    "query": "Chichijima, Tokyo, Japan"
+  },
+  "kanto:Kamakura": {
+    "lat": 35.31928,
+    "lng": 139.54696,
+    "label": "Kamakura",
+    "region": "Kanagawa Prefecture",
+    "source": "photon",
+    "query": "Kamakura, Kanagawa, Japan"
+  },
+  "kanto:Hakone": {
+    "lat": 35.23237,
+    "lng": 139.10688,
+    "label": "Hakone",
+    "region": "Kanagawa Prefecture",
+    "source": "photon",
+    "query": "Hakone, Kanagawa, Japan"
+  },
+  "kanto:Kusatsu Onsen": {
+    "lat": 36.63096,
+    "lng": 138.57806,
+    "label": "Kusatsu Onsen Ski Resort",
+    "region": "Gunma Prefecture",
+    "source": "photon",
+    "query": "Kusatsu Onsen, Gunma, Japan"
+  },
+  "kanto:Yokohama": {
+    "lat": 35.45034,
+    "lng": 139.63438,
+    "label": "Yokohama",
+    "region": "Kanagawa Prefecture",
+    "source": "photon",
+    "query": "Yokohama, Kanagawa, Japan"
+  },
+  "kanto:Oze National Park": {
+    "lat": 34.81602,
+    "lng": 132.84072,
+    "label": "Ozeki Koen (Ozeki Park)",
+    "region": "Hiroshima Prefecture",
+    "source": "photon",
+    "query": "Oze National Park, Japan"
+  },
+  "kanto:Manza Onsen": {
+    "lat": 36.64006,
+    "lng": 138.49995,
+    "label": "Manza Onsen",
+    "region": "Gunma Prefecture",
+    "source": "photon",
+    "query": "Manza Onsen, Gunma, Japan"
+  },
+  "kanto:Izu Oshima": {
+    "lat": 34.74401,
+    "lng": 139.36,
+    "label": "Izu Oshima Museum - Gionos",
+    "region": "",
+    "source": "photon",
+    "query": "Izu Oshima, Tokyo, Japan"
+  },
+  "kanto:Shima Onsen": {
+    "lat": 36.6968,
+    "lng": 138.77419,
+    "label": "Shima Onsen Deer Peeking Hot Spring Tsuruya",
+    "region": "Gunma Prefecture",
+    "source": "photon",
+    "query": "Shima Onsen, Gunma, Japan"
+  },
+  "kanto:Chichibu": {
+    "lat": 35.99145,
+    "lng": 139.08576,
+    "label": "Chichibu",
+    "region": "Saitama Prefecture",
+    "source": "photon",
+    "query": "Chichibu, Saitama, Japan"
+  },
+  "kanto:Minakami": {
+    "lat": 36.67856,
+    "lng": 138.99915,
+    "label": "Minakami",
+    "region": "Gunma Prefecture",
+    "source": "photon",
+    "query": "Minakami, Gunma, Japan"
+  },
+  "kanto:Kawagoe": {
+    "lat": 35.92511,
+    "lng": 139.48569,
+    "label": "Kawagoe",
+    "region": "Saitama Prefecture",
+    "source": "photon",
+    "query": "Kawagoe, Saitama, Japan"
+  },
+  "kanto:Boso Peninsula": {
+    "lat": 34.9004,
+    "lng": 139.88809,
+    "label": "The Southernmost Point of Boso Peninsula",
+    "region": "Chiba Prefecture",
+    "source": "photon",
+    "query": "Boso Peninsula, Chiba, Japan"
+  },
+  "kanto:Ikaho Onsen": {
+    "lat": 36.49989,
+    "lng": 138.92591,
+    "label": "Ikaho Onsen",
+    "region": "Gunma Prefecture",
+    "source": "photon",
+    "query": "Ikaho Onsen, Gunma, Japan"
+  },
+  "kanto:Mito": {
+    "lat": 36.36592,
+    "lng": 140.47317,
+    "label": "Mito",
+    "region": "Ibaraki Prefecture",
+    "source": "photon",
+    "query": "Mito, Ibaraki, Japan"
+  },
+  "kanto:Nasu-Shiobara": {
+    "lat": 36.96218,
+    "lng": 140.04672,
+    "label": "Nasushiobara",
+    "region": "Tochigi Prefecture",
+    "source": "photon",
+    "query": "Nasushiobara, Tochigi, Japan"
+  },
+  "kanto:Kinugawa Onsen": {
+    "lat": 36.82261,
+    "lng": 139.71659,
+    "label": "Kinugawa-Onsen",
+    "region": "Tochigi Prefecture",
+    "source": "photon",
+    "query": "Kinugawa Onsen, Tochigi, Japan"
+  },
+  "kanto:Tomioka": {
+    "lat": 36.25983,
+    "lng": 138.88998,
+    "label": "Tomioka",
+    "region": "Gunma Prefecture",
+    "source": "photon",
+    "query": "Tomioka, Gunma, Japan"
+  },
+  "kanto:Saitama": {
+    "lat": 35.86161,
+    "lng": 139.64557,
+    "label": "Saitama",
+    "region": "Saitama Prefecture",
+    "source": "photon",
+    "query": "Saitama, Saitama, Japan"
+  },
+  "kanto:Narita": {
+    "lat": 35.77677,
+    "lng": 140.31834,
+    "label": "Narita",
+    "region": "Chiba Prefecture",
+    "source": "photon",
+    "query": "Narita, Chiba, Japan"
+  },
+  "kanto:Utsunomiya": {
+    "lat": 36.55497,
+    "lng": 139.88288,
+    "label": "Utsunomiya",
+    "region": "Tochigi Prefecture",
+    "source": "photon",
+    "query": "Utsunomiya, Tochigi, Japan"
+  },
+  "kanto:Kawasaki": {
+    "lat": 35.53066,
+    "lng": 139.70377,
+    "label": "Kawasaki",
+    "region": "Kanagawa Prefecture",
+    "source": "photon",
+    "query": "Kawasaki, Kanagawa, Japan"
+  },
+  "kanto:Fukuroda Falls": {
+    "lat": 36.75441,
+    "lng": 140.37959,
+    "label": "Fukuroda",
+    "region": "Ibaraki Prefecture",
+    "source": "photon",
+    "query": "Fukuroda Falls, Ibaraki, Japan"
+  },
+  "kanto:Ushiku Daibutsu": {
+    "lat": 35.98265,
+    "lng": 140.22025,
+    "label": "Ushiku Daibutsu",
+    "region": "Ibaraki Prefecture",
+    "source": "photon",
+    "query": "Ushiku Daibutsu, Ibaraki, Japan"
+  },
+  "chubu:Mount Fuji": {
+    "lat": 35.36284,
+    "lng": 138.73077,
+    "label": "Mount Fuji",
+    "region": "Shizuoka Prefecture",
+    "source": "photon",
+    "query": "Mount Fuji, Japan"
+  },
+  "chubu:Alpine Route": {
+    "lat": 36.57719,
+    "lng": 137.49424,
+    "label": "Tateyama Kurobe Alpine Route",
+    "region": "Toyama Prefecture",
+    "source": "photon",
+    "query": "Tateyama Kurobe Alpine Route, Japan"
+  },
+  "chubu:Shirakawago and Gokayama": {
+    "lat": 36.264,
+    "lng": 136.87076,
+    "label": "Hakusan Shirakawa-gō White Road",
+    "region": "Gifu Prefecture",
+    "source": "photon",
+    "query": "Shirakawa-go, Gifu, Japan"
+  },
+  "chubu:Kamikochi": {
+    "lat": 36.24624,
+    "lng": 137.63554,
+    "label": "Kamikochi",
+    "region": "Nagano Prefecture",
+    "source": "photon",
+    "query": "Kamikochi, Nagano, Japan"
+  },
+  "chubu:Kiso Valley": {
+    "lat": 35.66933,
+    "lng": 137.62306,
+    "label": "Atera Valley",
+    "region": "Nagano Prefecture",
+    "source": "photon",
+    "query": "Kiso Valley, Nagano, Japan"
+  },
+  "chubu:Takayama": {
+    "lat": 36.13962,
+    "lng": 137.25103,
+    "label": "Takayama",
+    "region": "Gifu Prefecture",
+    "source": "photon",
+    "query": "Takayama, Gifu, Japan"
+  },
+  "chubu:Yamanouchi": {
+    "lat": 36.74459,
+    "lng": 138.41266,
+    "label": "Yamanouchi",
+    "region": "Nagano Prefecture",
+    "source": "photon",
+    "query": "Yamanouchi, Nagano, Japan"
+  },
+  "chubu:Kanazawa": {
+    "lat": 36.56163,
+    "lng": 136.65688,
+    "label": "Kanazawa",
+    "region": "Ishikawa Prefecture",
+    "source": "photon",
+    "query": "Kanazawa, Ishikawa, Japan"
+  },
+  "chubu:Kurobe Gorge": {
+    "lat": 36.87128,
+    "lng": 137.44789,
+    "label": "Kurobe",
+    "region": "Toyama Prefecture",
+    "source": "photon",
+    "query": "Kurobe Gorge, Toyama, Japan"
+  },
+  "chubu:Fuji Five Lakes": {
+    "lat": 35.50107,
+    "lng": 138.7653,
+    "label": "Fujikawaguchiko",
+    "region": "Yamanashi Prefecture",
+    "source": "photon",
+    "query": "Fujikawaguchiko, Yamanashi, Japan"
+  },
+  "chubu:Okuhida": {
+    "lat": 36.28406,
+    "lng": 137.57476,
+    "label": "Nakazaki Sansou Okuhida-no-yu",
+    "region": "Gifu Prefecture",
+    "source": "photon",
+    "query": "Okuhida Onsen, Gifu, Japan"
+  },
+  "chubu:Sado Island": {
+    "lat": 38.06732,
+    "lng": 138.35144,
+    "label": "Sado Island",
+    "region": "Niigata Prefecture",
+    "source": "photon",
+    "query": "Sado Island, Niigata, Japan"
+  },
+  "chubu:Izu Peninsula": {
+    "lat": 34.91739,
+    "lng": 138.96289,
+    "label": "Izu Peninsula",
+    "region": "Shizuoka Prefecture",
+    "source": "photon",
+    "query": "Izu Peninsula, Shizuoka, Japan"
+  },
+  "chubu:Matsumoto": {
+    "lat": 36.2382,
+    "lng": 137.96871,
+    "label": "Matsumoto",
+    "region": "Nagano Prefecture",
+    "source": "photon",
+    "query": "Matsumoto, Nagano, Japan"
+  },
+  "chubu:Gujo-Hachiman": {
+    "lat": 35.75308,
+    "lng": 136.96145,
+    "label": "Gujō Hachiman Castle",
+    "region": "Gifu Prefecture",
+    "source": "photon",
+    "query": "Gujo Hachiman, Gifu, Japan"
+  },
+  "chubu:Hakuba": {
+    "lat": 36.6981,
+    "lng": 137.86207,
+    "label": "Hakuba",
+    "region": "Nagano Prefecture",
+    "source": "photon",
+    "query": "Hakuba, Nagano, Japan"
+  },
+  "chubu:Yuzawa": {
+    "lat": 36.93388,
+    "lng": 138.81708,
+    "label": "Yuzawa",
+    "region": "Niigata Prefecture",
+    "source": "photon",
+    "query": "Yuzawa, Niigata, Japan"
+  },
+  "chubu:Furukawa": {
+    "lat": 36.23685,
+    "lng": 137.18961,
+    "label": "Hida-Furukawa",
+    "region": "Gifu Prefecture",
+    "source": "photon",
+    "query": "Hida-Furukawa, Gifu, Japan"
+  },
+  "chubu:Nagano": {
+    "lat": 36.64859,
+    "lng": 138.19477,
+    "label": "Nagano",
+    "region": "Nagano Prefecture",
+    "source": "photon",
+    "query": "Nagano, Nagano, Japan"
+  },
+  "chubu:Echigo Tsumari": {
+    "lat": 37.89657,
+    "lng": 139.09528,
+    "label": "Echigo-Ishiyama",
+    "region": "Niigata Prefecture",
+    "source": "photon",
+    "query": "Echigo-Tsumari, Niigata, Japan"
+  },
+  "chubu:Nagoya": {
+    "lat": 35.1851,
+    "lng": 136.89984,
+    "label": "Nagoya",
+    "region": "Aichi Prefecture",
+    "source": "photon",
+    "query": "Nagoya, Aichi, Japan"
+  },
+  "chubu:Takato Castle Park": {
+    "lat": 35.83273,
+    "lng": 138.06282,
+    "label": "Takato Castle Ruins Park",
+    "region": "Nagano Prefecture",
+    "source": "photon",
+    "query": "Takato Castle Ruins Park, Nagano, Japan"
+  },
+  "chubu:Nozawa Onsen": {
+    "lat": 36.91722,
+    "lng": 138.46402,
+    "label": "Nozawa Onsen",
+    "region": "Nagano Prefecture",
+    "source": "photon",
+    "query": "Nozawa Onsen, Nagano, Japan"
+  },
+  "chubu:Noto Peninsula": {
+    "lat": 37.12959,
+    "lng": 136.98412,
+    "label": "Noto",
+    "region": "Ishikawa Prefecture",
+    "source": "photon",
+    "query": "Noto Peninsula, Ishikawa, Japan"
+  },
+  "chubu:Norikura": {
+    "lat": 36.1212,
+    "lng": 137.60678,
+    "label": "Mount Norikura Climb Trail",
+    "region": "Nagano Prefecture",
+    "source": "photon",
+    "query": "Mount Norikura, Japan"
+  },
+  "chubu:Obuse": {
+    "lat": 36.69773,
+    "lng": 138.31239,
+    "label": "Obuse",
+    "region": "Nagano Prefecture",
+    "source": "photon",
+    "query": "Obuse, Nagano, Japan"
+  },
+  "chubu:Gero Onsen": {
+    "lat": 35.80899,
+    "lng": 137.24421,
+    "label": "Gero Onsen Tourist Guide Map",
+    "region": "Gifu Prefecture",
+    "source": "photon",
+    "query": "Gero Onsen, Gifu, Japan"
+  },
+  "chubu:Inuyama": {
+    "lat": 35.36097,
+    "lng": 136.98455,
+    "label": "Inuyama",
+    "region": "Aichi Prefecture",
+    "source": "photon",
+    "query": "Inuyama, Aichi, Japan"
+  },
+  "chubu:Karuizawa": {
+    "lat": 36.34829,
+    "lng": 138.597,
+    "label": "Karuizawa",
+    "region": "Nagano Prefecture",
+    "source": "photon",
+    "query": "Karuizawa, Nagano, Japan"
+  },
+  "chubu:Bessho Onsen": {
+    "lat": 36.35301,
+    "lng": 138.16174,
+    "label": "Bessho-onsen",
+    "region": "Nagano Prefecture",
+    "source": "photon",
+    "query": "Bessho Onsen, Nagano, Japan"
+  },
+  "chubu:Kaga Onsen": {
+    "lat": 36.30276,
+    "lng": 136.31512,
+    "label": "Kaga",
+    "region": "Ishikawa Prefecture",
+    "source": "photon",
+    "query": "Kaga, Ishikawa, Japan"
+  },
+  "chubu:Shizuoka": {
+    "lat": 34.9752,
+    "lng": 138.38317,
+    "label": "Shizuoka",
+    "region": "Shizuoka Prefecture",
+    "source": "photon",
+    "query": "Shizuoka, Shizuoka, Japan"
+  },
+  "chubu:Fukui": {
+    "lat": 36.06175,
+    "lng": 136.22605,
+    "label": "Fukui",
+    "region": "Fukui Prefecture",
+    "source": "photon",
+    "query": "Fukui, Fukui, Japan"
+  },
+  "chubu:Fujinomiya": {
+    "lat": 35.22214,
+    "lng": 138.62147,
+    "label": "Fujinomiya",
+    "region": "Shizuoka Prefecture",
+    "source": "photon",
+    "query": "Fujinomiya, Shizuoka, Japan"
+  },
+  "chubu:Takaoka": {
+    "lat": 36.73621,
+    "lng": 137.01873,
+    "label": "Takaoka",
+    "region": "Toyama Prefecture",
+    "source": "photon",
+    "query": "Takaoka, Toyama, Japan"
+  },
+  "chubu:Togura Kamiyamada": {
+    "lat": 36.56706,
+    "lng": 138.18255,
+    "label": "Chikuma River",
+    "region": "Nagano Prefecture",
+    "source": "photon",
+    "query": "Chikuma, Nagano, Japan"
+  },
+  "chubu:Toyama": {
+    "lat": 36.69576,
+    "lng": 137.21362,
+    "label": "Toyama",
+    "region": "Toyama Prefecture",
+    "source": "photon",
+    "query": "Toyama, Toyama, Japan"
+  },
+  "chubu:Kofu": {
+    "lat": 35.66525,
+    "lng": 138.57104,
+    "label": "Kofu",
+    "region": "Yamanashi Prefecture",
+    "source": "photon",
+    "query": "Kofu, Yamanashi, Japan"
+  },
+  "chubu:Lake Hamanako": {
+    "lat": 34.73914,
+    "lng": 137.56609,
+    "label": "Lake Hamana",
+    "region": "Shizuoka Prefecture",
+    "source": "photon",
+    "query": "Lake Hamana, Shizuoka, Japan"
+  },
+  "chubu:Kakegawa": {
+    "lat": 34.76884,
+    "lng": 137.99864,
+    "label": "Kakegawa",
+    "region": "Shizuoka Prefecture",
+    "source": "photon",
+    "query": "Kakegawa, Shizuoka, Japan"
+  },
+  "chubu:Myoko": {
+    "lat": 37.02525,
+    "lng": 138.25364,
+    "label": "Myoko",
+    "region": "Niigata Prefecture",
+    "source": "photon",
+    "query": "Myoko, Niigata, Japan"
+  },
+  "chubu:Tsuruga": {
+    "lat": 35.64451,
+    "lng": 136.07346,
+    "label": "Tsuruga",
+    "region": "Fukui Prefecture",
+    "source": "photon",
+    "query": "Tsuruga, Fukui, Japan"
+  },
+  "chubu:Sekigahara": {
+    "lat": 35.3624,
+    "lng": 136.46803,
+    "label": "Sekigahara",
+    "region": "Gifu Prefecture",
+    "source": "photon",
+    "query": "Sekigahara, Gifu, Japan"
+  },
+  "kansai:Kyoto": {
+    "lat": 35.01158,
+    "lng": 135.76814,
+    "label": "Kyoto",
+    "region": "Kyoto Prefecture",
+    "source": "photon",
+    "query": "Kyoto, Japan"
+  },
+  "kansai:Koyasan": {
+    "lat": 34.21211,
+    "lng": 135.582,
+    "label": "Koyasan",
+    "region": "Wakayama Prefecture",
+    "source": "photon",
+    "query": "Koyasan, Wakayama, Japan"
+  },
+  "kansai:Nara": {
+    "lat": 34.68454,
+    "lng": 135.80484,
+    "label": "Nara",
+    "region": "Nara Prefecture",
+    "source": "photon",
+    "query": "Nara, Nara, Japan"
+  },
+  "kansai:Kinosaki": {
+    "lat": 35.62371,
+    "lng": 134.81356,
+    "label": "Kinosaki-Onsen",
+    "region": "Hyogo Prefecture",
+    "source": "photon",
+    "query": "Kinosaki Onsen, Hyogo, Japan"
+  },
+  "kansai:Osaka": {
+    "lat": 34.7,
+    "lng": 135.5,
+    "label": "Osaka",
+    "region": "kansai",
+    "source": "fallback",
+    "query": "Osaka, Japan"
+  },
+  "kansai:Himeji": {
+    "lat": 34.81535,
+    "lng": 134.68548,
+    "label": "Himeji",
+    "region": "Hyogo Prefecture",
+    "source": "photon",
+    "query": "Himeji, Hyogo, Japan"
+  },
+  "kansai:Ise Shima": {
+    "lat": 34.30856,
+    "lng": 136.81867,
+    "label": "Ise-shima tourist information map",
+    "region": "Mie Prefecture",
+    "source": "photon",
+    "query": "Ise-Shima National Park, Mie, Japan"
+  },
+  "kansai:Takeda Castle Ruins": {
+    "lat": 35.2989,
+    "lng": 134.8359,
+    "label": "Takeda Castle Ruins, a sacred place for lovers",
+    "region": "Hyogo Prefecture",
+    "source": "photon",
+    "query": "Takeda Castle Ruins, Hyogo, Japan"
+  },
+  "kansai:Kumano": {
+    "lat": 33.73188,
+    "lng": 135.38345,
+    "label": "Kumano Kodo Ohechi Route",
+    "region": "Wakayama Prefecture",
+    "source": "photon",
+    "query": "Kumano Kodo, Wakayama, Japan"
+  },
+  "kansai:Yoshino": {
+    "lat": 34.39598,
+    "lng": 135.85751,
+    "label": "Yoshino",
+    "region": "Nara Prefecture",
+    "source": "photon",
+    "query": "Yoshino, Nara, Japan"
+  },
+  "kansai:Uji": {
+    "lat": 34.89837,
+    "lng": 135.80918,
+    "label": "Kyoto Uji Line",
+    "region": "Kyoto Prefecture",
+    "source": "photon",
+    "query": "Uji, Kyoto, Japan"
+  },
+  "kansai:Amanohashidate": {
+    "lat": 35.568,
+    "lng": 135.19064,
+    "label": "Amanohashidate",
+    "region": "Kyoto Prefecture",
+    "source": "photon",
+    "query": "Amanohashidate, Kyoto, Japan"
+  },
+  "kansai:Kobe": {
+    "lat": 34.69324,
+    "lng": 135.19438,
+    "label": "Kobe",
+    "region": "Hyogo Prefecture",
+    "source": "photon",
+    "query": "Kobe, Hyogo, Japan"
+  },
+  "kansai:Omi Hachiman": {
+    "lat": 35.0147,
+    "lng": 135.92596,
+    "label": "Otsu-Moriyama-Omihachiman line;Hamakaido",
+    "region": "Shiga Prefecture",
+    "source": "photon",
+    "query": "Omihachiman, Shiga, Japan"
+  },
+  "kansai:Iga Ueno": {
+    "lat": 34.74978,
+    "lng": 136.14234,
+    "label": "Iga",
+    "region": "Mie Prefecture",
+    "source": "photon",
+    "query": "Iga, Mie, Japan"
+  },
+  "kansai:Miyama": {
+    "lat": 35.02689,
+    "lng": 135.64615,
+    "label": "Kyoto Hiyoshi Miyama Line",
+    "region": "Kyoto Prefecture",
+    "source": "photon",
+    "query": "Miyama, Kyoto, Japan"
+  },
+  "kansai:Asuka and Sakurai": {
+    "lat": 34.47114,
+    "lng": 135.82154,
+    "label": "Asuka",
+    "region": "Nara Prefecture",
+    "source": "photon",
+    "query": "Asuka, Nara, Japan"
+  },
+  "kansai:Hikone": {
+    "lat": 35.27441,
+    "lng": 136.25965,
+    "label": "Hikone",
+    "region": "Shiga Prefecture",
+    "source": "photon",
+    "query": "Hikone, Shiga, Japan"
+  },
+  "kansai:Koka": {
+    "lat": 34.96624,
+    "lng": 136.16687,
+    "label": "Koka",
+    "region": "Shiga Prefecture",
+    "source": "photon",
+    "query": "Koka, Shiga, Japan"
+  },
+  "kansai:Wakayama": {
+    "lat": 34.23429,
+    "lng": 135.17835,
+    "label": "Wakayama",
+    "region": "Wakayama Prefecture",
+    "source": "photon",
+    "query": "Wakayama, Wakayama, Japan"
+  },
+  "chugoku:Miyajima": {
+    "lat": 34.7,
+    "lng": 132.5,
+    "label": "Miyajima",
+    "region": "chugoku",
+    "source": "fallback",
+    "query": "Itsukushima, Hiroshima, Japan"
+  },
+  "chugoku:Hiroshima": {
+    "lat": 34.39172,
+    "lng": 132.45176,
+    "label": "Hiroshima",
+    "region": "Hiroshima Prefecture",
+    "source": "photon",
+    "query": "Hiroshima, Japan"
+  },
+  "chugoku:Inujima Island": {
+    "lat": 34.56358,
+    "lng": 134.10313,
+    "label": "Inujima",
+    "region": "Okayama Prefecture",
+    "source": "photon",
+    "query": "Inujima, Okayama, Japan"
+  },
+  "chugoku:Bitchu-Takahashi": {
+    "lat": 34.7909,
+    "lng": 133.61691,
+    "label": "Takahashi",
+    "region": "Okayama Prefecture",
+    "source": "photon",
+    "query": "Takahashi, Okayama, Japan"
+  },
+  "chugoku:Akiyoshidai": {
+    "lat": 34.17858,
+    "lng": 131.30867,
+    "label": "Yamaguchi Akiyoshidai Park Bicycle Path",
+    "region": "Yamaguchi Prefecture",
+    "source": "photon",
+    "query": "Akiyoshidai, Yamaguchi, Japan"
+  },
+  "chugoku:Izumo": {
+    "lat": 35.3998,
+    "lng": 132.68515,
+    "label": "Izumo Grand Shrine",
+    "region": "Shimane Prefecture",
+    "source": "photon",
+    "query": "Izumo-taisha, Shimane, Japan"
+  },
+  "chugoku:Matsue": {
+    "lat": 35.46811,
+    "lng": 133.04877,
+    "label": "Matsue",
+    "region": "Shimane Prefecture",
+    "source": "photon",
+    "query": "Matsue, Shimane, Japan"
+  },
+  "chugoku:Onomichi": {
+    "lat": 34.40885,
+    "lng": 133.20515,
+    "label": "Onomichi",
+    "region": "Hiroshima Prefecture",
+    "source": "photon",
+    "query": "Onomichi, Hiroshima, Japan"
+  },
+  "chugoku:Kurashiki": {
+    "lat": 34.58508,
+    "lng": 133.772,
+    "label": "Kurashiki",
+    "region": "Okayama Prefecture",
+    "source": "photon",
+    "query": "Kurashiki, Okayama, Japan"
+  },
+  "chugoku:Hagi": {
+    "lat": 34.47151,
+    "lng": 131.69803,
+    "label": "Hagi Tsuwano Line",
+    "region": "Yamaguchi Prefecture",
+    "source": "photon",
+    "query": "Hagi, Yamaguchi, Japan"
+  },
+  "chugoku:Iwakuni": {
+    "lat": 34.1665,
+    "lng": 132.21912,
+    "label": "Iwakuni",
+    "region": "Yamaguchi Prefecture",
+    "source": "photon",
+    "query": "Iwakuni, Yamaguchi, Japan"
+  },
+  "chugoku:Motonosumi Shrine": {
+    "lat": 34.42008,
+    "lng": 131.06317,
+    "label": "Motonosumi Shrine",
+    "region": "Yamaguchi Prefecture",
+    "source": "photon",
+    "query": "Motonosumi Inari Shrine, Yamaguchi, Japan"
+  },
+  "chugoku:Tsuwano": {
+    "lat": 34.46922,
+    "lng": 131.77529,
+    "label": "Tsuwano",
+    "region": "Shimane Prefecture",
+    "source": "photon",
+    "query": "Tsuwano, Shimane, Japan"
+  },
+  "chugoku:Iwami Ginzan": {
+    "lat": 35.10578,
+    "lng": 132.45149,
+    "label": "Iwami Ginzan World Heritage Center",
+    "region": "Shimane Prefecture",
+    "source": "photon",
+    "query": "Iwami Ginzan, Shimane, Japan"
+  },
+  "chugoku:Okayama": {
+    "lat": 34.65539,
+    "lng": 133.91946,
+    "label": "Okayama",
+    "region": "Okayama Prefecture",
+    "source": "photon",
+    "query": "Okayama, Okayama, Japan"
+  },
+  "chugoku:Mount Daisen": {
+    "lat": 34.7,
+    "lng": 132.5,
+    "label": "Mount Daisen",
+    "region": "chugoku",
+    "source": "fallback",
+    "query": "Mount Daisen, Tottori, Japan"
+  },
+  "chugoku:Tottori": {
+    "lat": 35.49439,
+    "lng": 134.22193,
+    "label": "Tottori",
+    "region": "Tottori Prefecture",
+    "source": "photon",
+    "query": "Tottori, Tottori, Japan"
+  },
+  "chugoku:Shimonoseki": {
+    "lat": 33.95771,
+    "lng": 130.94155,
+    "label": "Shimonoseki",
+    "region": "Yamaguchi Prefecture",
+    "source": "photon",
+    "query": "Shimonoseki, Yamaguchi, Japan"
+  },
+  "chugoku:Yamaguchi": {
+    "lat": 34.17813,
+    "lng": 131.47371,
+    "label": "Yamaguchi",
+    "region": "Yamaguchi Prefecture",
+    "source": "photon",
+    "query": "Yamaguchi, Yamaguchi, Japan"
+  },
+  "chugoku:Fukuyama": {
+    "lat": 34.4857,
+    "lng": 133.36231,
+    "label": "Fukuyama",
+    "region": "Hiroshima Prefecture",
+    "source": "photon",
+    "query": "Fukuyama, Hiroshima, Japan"
+  },
+  "shikoku:Naoshima": {
+    "lat": 34.45981,
+    "lng": 133.99568,
+    "label": "Naoshima",
+    "region": "Kagawa Prefecture",
+    "source": "photon",
+    "query": "Naoshima, Kagawa, Japan"
+  },
+  "shikoku:Iya Valley": {
+    "lat": 33.90715,
+    "lng": 133.81418,
+    "label": "Iya Valley",
+    "region": "Tokushima Prefecture",
+    "source": "photon",
+    "query": "Iya Valley, Tokushima, Japan"
+  },
+  "shikoku:Kotohira": {
+    "lat": 34.19159,
+    "lng": 133.82325,
+    "label": "Kotohira",
+    "region": "Kagawa Prefecture",
+    "source": "photon",
+    "query": "Kotohira, Kagawa, Japan"
+  },
+  "shikoku:Matsuyama": {
+    "lat": 33.83952,
+    "lng": 132.76535,
+    "label": "Matsuyama",
+    "region": "Ehime Prefecture",
+    "source": "photon",
+    "query": "Matsuyama, Ehime, Japan"
+  },
+  "shikoku:Kochi": {
+    "lat": 33.55885,
+    "lng": 133.53109,
+    "label": "Kochi",
+    "region": "Kochi Prefecture",
+    "source": "photon",
+    "query": "Kochi, Kochi, Japan"
+  },
+  "shikoku:Uchiko": {
+    "lat": 33.5496,
+    "lng": 132.65001,
+    "label": "Uchiko",
+    "region": "Ehime Prefecture",
+    "source": "photon",
+    "query": "Uchiko, Ehime, Japan"
+  },
+  "shikoku:Takamatsu": {
+    "lat": 34.34256,
+    "lng": 134.04653,
+    "label": "Takamatsu",
+    "region": "Kagawa Prefecture",
+    "source": "photon",
+    "query": "Takamatsu, Kagawa, Japan"
+  },
+  "shikoku:Ozu": {
+    "lat": 33.50649,
+    "lng": 132.54468,
+    "label": "Ozu",
+    "region": "Ehime Prefecture",
+    "source": "photon",
+    "query": "Ozu, Ehime, Japan"
+  },
+  "shikoku:Shodoshima": {
+    "lat": 34.48977,
+    "lng": 134.26037,
+    "label": "Shodoshima",
+    "region": "Kagawa Prefecture",
+    "source": "photon",
+    "query": "Shodoshima, Kagawa, Japan"
+  },
+  "shikoku:Naruto": {
+    "lat": 34.17258,
+    "lng": 134.60841,
+    "label": "Naruto",
+    "region": "Tokushima Prefecture",
+    "source": "photon",
+    "query": "Naruto, Tokushima, Japan"
+  },
+  "shikoku:Uwajima": {
+    "lat": 33.22323,
+    "lng": 132.56065,
+    "label": "Uwajima",
+    "region": "Ehime Prefecture",
+    "source": "photon",
+    "query": "Uwajima, Ehime, Japan"
+  },
+  "shikoku:Tokushima": {
+    "lat": 34.06983,
+    "lng": 134.55504,
+    "label": "Tokushima",
+    "region": "Tokushima Prefecture",
+    "source": "photon",
+    "query": "Tokushima, Tokushima, Japan"
+  },
+  "shikoku:Marugame": {
+    "lat": 34.28881,
+    "lng": 133.79824,
+    "label": "Marugame",
+    "region": "Kagawa Prefecture",
+    "source": "photon",
+    "query": "Marugame, Kagawa, Japan"
+  },
+  "kyushu:Yakushima": {
+    "lat": 30.34793,
+    "lng": 130.52448,
+    "label": "Yakushima",
+    "region": "Kagoshima Prefecture",
+    "source": "photon",
+    "query": "Yakushima, Kagoshima, Japan"
+  },
+  "kyushu:Kurokawa Onsen": {
+    "lat": 33.07771,
+    "lng": 131.14194,
+    "label": "Kurokawa Onsen",
+    "region": "Kumamoto Prefecture",
+    "source": "photon",
+    "query": "Kurokawa Onsen, Kumamoto, Japan"
+  },
+  "kyushu:Nagasaki": {
+    "lat": 32.75016,
+    "lng": 129.8781,
+    "label": "Nagasaki",
+    "region": "Nagasaki Prefecture",
+    "source": "photon",
+    "query": "Nagasaki, Nagasaki, Japan"
+  },
+  "kyushu:Amami Oshima": {
+    "lat": 28.31987,
+    "lng": 129.39684,
+    "label": "Amamioshima",
+    "region": "Kagoshima Prefecture",
+    "source": "photon",
+    "query": "Amami Oshima, Kagoshima, Japan"
+  },
+  "kyushu:Yutoku Inari Shrine": {
+    "lat": 33.0744,
+    "lng": 130.10806,
+    "label": "Yūtoku Inari Shrine",
+    "region": "Saga Prefecture",
+    "source": "photon",
+    "query": "Yutoku Inari Shrine, Saga, Japan"
+  },
+  "kyushu:Takachiho": {
+    "lat": 32.71173,
+    "lng": 131.30765,
+    "label": "Takachiho",
+    "region": "Miyazaki Prefecture",
+    "source": "photon",
+    "query": "Takachiho, Miyazaki, Japan"
+  },
+  "kyushu:Yufuin": {
+    "lat": 33.26245,
+    "lng": 131.355,
+    "label": "Yufuin",
+    "region": "Oita Prefecture",
+    "source": "photon",
+    "query": "Yufuin, Oita, Japan"
+  },
+  "kyushu:Kirishima": {
+    "lat": 31.74101,
+    "lng": 130.76324,
+    "label": "Kirishima",
+    "region": "Kagoshima Prefecture",
+    "source": "photon",
+    "query": "Kirishima, Kagoshima, Japan"
+  },
+  "kyushu:Aso": {
+    "lat": 32.8827,
+    "lng": 131.09474,
+    "label": "Mount Aso",
+    "region": "Kumamoto Prefecture",
+    "source": "photon",
+    "query": "Mount Aso, Kumamoto, Japan"
+  },
+  "kyushu:Kunisaki Peninsula": {
+    "lat": 33.5633,
+    "lng": 131.73225,
+    "label": "Kunisaki",
+    "region": "Oita Prefecture",
+    "source": "photon",
+    "query": "Kunisaki Peninsula, Oita, Japan"
+  },
+  "kyushu:Kagoshima": {
+    "lat": 31.59679,
+    "lng": 130.55719,
+    "label": "Kagoshima",
+    "region": "Kagoshima Prefecture",
+    "source": "photon",
+    "query": "Kagoshima, Kagoshima, Japan"
+  },
+  "kyushu:Beppu": {
+    "lat": 33.28458,
+    "lng": 131.49131,
+    "label": "Beppu",
+    "region": "Oita Prefecture",
+    "source": "photon",
+    "query": "Beppu, Oita, Japan"
+  },
+  "kyushu:Fukuoka": {
+    "lat": 33.5899,
+    "lng": 130.40175,
+    "label": "Fukuoka",
+    "region": "Fukuoka Prefecture",
+    "source": "photon",
+    "query": "Fukuoka, Fukuoka, Japan"
+  },
+  "kyushu:Satsuma Peninsula": {
+    "lat": 31.49963,
+    "lng": 130.4172,
+    "label": "Satsuma Peninsula",
+    "region": "Kagoshima Prefecture",
+    "source": "photon",
+    "query": "Satsuma Peninsula, Kagoshima, Japan"
+  },
+  "kyushu:Kumamoto": {
+    "lat": 32.80339,
+    "lng": 130.70827,
+    "label": "Kumamoto",
+    "region": "Kumamoto Prefecture",
+    "source": "photon",
+    "query": "Kumamoto, Kumamoto, Japan"
+  },
+  "kyushu:Dazaifu": {
+    "lat": 33.51292,
+    "lng": 130.52422,
+    "label": "Dazaifu",
+    "region": "Fukuoka Prefecture",
+    "source": "photon",
+    "query": "Dazaifu, Fukuoka, Japan"
+  },
+  "kyushu:Udo Shrine": {
+    "lat": 31.64394,
+    "lng": 131.45619,
+    "label": "Udo-jingu Shrine",
+    "region": "Miyazaki Prefecture",
+    "source": "photon",
+    "query": "Udo Shrine, Miyazaki, Japan"
+  },
+  "kyushu:Huis Ten Bosch": {
+    "lat": 33.0862,
+    "lng": 129.78831,
+    "label": "Huis Ten Bosch",
+    "region": "Nagasaki Prefecture",
+    "source": "photon",
+    "query": "Huis Ten Bosch, Nagasaki, Japan"
+  },
+  "kyushu:Yoshinogari Park": {
+    "lat": 33.32709,
+    "lng": 130.38426,
+    "label": "Yoshinogari Historical Park",
+    "region": "Saga Prefecture",
+    "source": "photon",
+    "query": "Yoshinogari Historical Park, Saga, Japan"
+  },
+  "kyushu:Amakusa": {
+    "lat": 32.45851,
+    "lng": 130.19305,
+    "label": "Amakusa",
+    "region": "Kumamoto Prefecture",
+    "source": "photon",
+    "query": "Amakusa, Kumamoto, Japan"
+  },
+  "kyushu:Shimabara Peninsula": {
+    "lat": 32.7362,
+    "lng": 130.29023,
+    "label": "Shimabara Peninsula",
+    "region": "Nagasaki Prefecture",
+    "source": "photon",
+    "query": "Shimabara Peninsula, Nagasaki, Japan"
+  },
+  "kyushu:Usuki": {
+    "lat": 33.1261,
+    "lng": 131.80485,
+    "label": "Usuki",
+    "region": "Oita Prefecture",
+    "source": "photon",
+    "query": "Usuki, Oita, Japan"
+  },
+  "kyushu:Arita and Imari": {
+    "lat": 33.1923,
+    "lng": 129.86696,
+    "label": "Arita",
+    "region": "Saga Prefecture",
+    "source": "photon",
+    "query": "Arita, Saga, Japan"
+  },
+  "kyushu:Ureshino Onsen": {
+    "lat": 33.10667,
+    "lng": 129.99894,
+    "label": "Ureshino-Onsen",
+    "region": "Saga Prefecture",
+    "source": "photon",
+    "query": "Ureshino Onsen, Saga, Japan"
+  },
+  "kyushu:Kuju Mountains": {
+    "lat": 33.0822,
+    "lng": 131.24089,
+    "label": "Mt. Kuju",
+    "region": "Oita Prefecture",
+    "source": "photon",
+    "query": "Kuju Mountains, Oita, Japan"
+  },
+  "kyushu:Hirado": {
+    "lat": 33.36807,
+    "lng": 129.55392,
+    "label": "Hirado",
+    "region": "Nagasaki Prefecture",
+    "source": "photon",
+    "query": "Hirado, Nagasaki, Japan"
+  },
+  "kyushu:Miyazaki": {
+    "lat": 31.90763,
+    "lng": 131.4204,
+    "label": "Miyazaki",
+    "region": "Miyazaki Prefecture",
+    "source": "photon",
+    "query": "Miyazaki, Miyazaki, Japan"
+  },
+  "kyushu:Karatsu": {
+    "lat": 33.45034,
+    "lng": 129.96793,
+    "label": "Karatsu",
+    "region": "Saga Prefecture",
+    "source": "photon",
+    "query": "Karatsu, Saga, Japan"
+  },
+  "kyushu:Munakata Taisha": {
+    "lat": 34.24188,
+    "lng": 130.10456,
+    "label": "Munakata Taisha Okitsumiya",
+    "region": "Fukuoka Prefecture",
+    "source": "photon",
+    "query": "Munakata Taisha, Fukuoka, Japan"
+  },
+  "kyushu:Kitakyushu": {
+    "lat": 33.883,
+    "lng": 130.8749,
+    "label": "Kitakyushu",
+    "region": "Fukuoka Prefecture",
+    "source": "photon",
+    "query": "Kitakyushu, Fukuoka, Japan"
+  },
+  "kyushu:Takeo Onsen": {
+    "lat": 33.19648,
+    "lng": 130.02307,
+    "label": "Takeo Onsen",
+    "region": "Saga Prefecture",
+    "source": "photon",
+    "query": "Takeo Onsen, Saga, Japan"
+  },
+  "kyushu:Minamata": {
+    "lat": 32.21234,
+    "lng": 130.40876,
+    "label": "Minamata",
+    "region": "Kumamoto Prefecture",
+    "source": "photon",
+    "query": "Minamata, Kumamoto, Japan"
+  },
+  "kyushu:Goto Islands": {
+    "lat": 32.04598,
+    "lng": 128.40161,
+    "label": "Danjo Islands",
+    "region": "Nagasaki Prefecture",
+    "source": "photon",
+    "query": "Goto Islands, Nagasaki, Japan"
+  },
+  "kyushu:Tokunoshima": {
+    "lat": 27.7775,
+    "lng": 128.95807,
+    "label": "Tokunoshima",
+    "region": "Kagoshima Prefecture",
+    "source": "photon",
+    "query": "Tokunoshima, Kagoshima, Japan"
+  },
+  "okinawa:Yaeyama Islands": {
+    "lat": 24.34637,
+    "lng": 123.83914,
+    "label": "Sakishima Islands",
+    "region": "Okinawa Prefecture",
+    "source": "photon",
+    "query": "Yaeyama Islands, Okinawa, Japan"
+  },
+  "okinawa:Kerama Islands": {
+    "lat": 26.23017,
+    "lng": 127.37041,
+    "label": "Kerama Islands",
+    "region": "Okinawa Prefecture",
+    "source": "photon",
+    "query": "Kerama Islands, Okinawa, Japan"
+  },
+  "okinawa:Okinawa Island": {
+    "lat": 26.47499,
+    "lng": 127.91153,
+    "label": "Okinawa Island",
+    "region": "Okinawa Prefecture",
+    "source": "photon",
+    "query": "Okinawa Island, Okinawa, Japan"
+  },
+  "okinawa:Miyako Island": {
+    "lat": 24.65753,
+    "lng": 124.6996,
+    "label": "Tarama Island",
+    "region": "Okinawa Prefecture",
+    "source": "photon",
+    "query": "Miyako Island, Okinawa, Japan"
+  },
+  "okinawa:Kume Island": {
+    "lat": 26.34114,
+    "lng": 126.78905,
+    "label": "Kume Island",
+    "region": "Okinawa Prefecture",
+    "source": "photon",
+    "query": "Kume Island, Okinawa, Japan"
+  }
+}
