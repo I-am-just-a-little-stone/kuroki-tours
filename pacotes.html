@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Routes &amp; prices — Kuroki Tours</title>
+  <meta name="description" content="Three self-guided routes through Japan: Essencial (3 days, Tokyo), Explorador (6 days, Tokyo + Kyoto) and Imersão (9 days, three cities). Compare what is included.">
+  <meta property="og:title" content="Routes &amp; prices — Kuroki Tours">
+  <meta property="og:description" content="Three ways into Japan. Compare the Essencial, Explorador and Imersão digital routes.">
+  <meta property="og:image" content="assets/img/fuji-pagoda-1600.jpg">
+  <meta name="theme-color" content="#0B1B2B">
+  <link rel="icon" href="assets/brand/kuroki-favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/premium.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var stored = localStorage.getItem('kuroki.season');
+        var season = stored ? JSON.parse(stored) : null;
+        var month = new Date().getMonth();
+        var auto = month >= 2 && month <= 4 ? 'spring' : month >= 5 && month <= 7 ? 'summer' : month >= 8 && month <= 10 ? 'autumn' : 'winter';
+        root.setAttribute('data-season', ['spring', 'summer', 'autumn', 'winter'].indexOf(season) !== -1 ? season : auto);
+      } catch (error) {
+        root.setAttribute('data-season', 'winter');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  
+  <header class="site-header site-header--atelier " data-header>
+    <div class="site-header__inner container container--wide">
+      <a class="brand" href="index.html" aria-label="Kuroki Tours — home">
+        <img class="brand__logo brand__logo--light" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours">
+        <img class="brand__logo brand__logo--dark" src="assets/brand/kuroki-logo-horizontal.svg" alt="" aria-hidden="true">
+      </a>
+      <nav class="main-nav main-nav--wide" aria-label="Primary">
+        <button class="nav-button" type="button" aria-expanded="false" aria-controls="mega-destinations" data-mega-toggle>
+          Destinations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <a href="interests.html">Experiences</a><a href="plan.html">Plan</a><a href="journal.html">Journal</a><a href="seasonal.html">Seasons</a><a href="mapa.html">Map</a><a href="sobre.html">Studio</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="season-chip" href="seasonal.html" data-season-chip><i></i><span data-season-label>Winter 2026/27</span></a>
+        <a class="btn btn--small btn--light" href="contacto.html">
+          Plan a trip <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mega-menu" id="mega-destinations" data-mega aria-hidden="true">
+    <div class="mega-menu__inner container container--wide">
+      <div class="mega-menu__intro">
+        <span class="eyebrow">209 places · 9 regions</span>
+        <h2>One country, edited properly.</h2>
+        <p>Regional field guides, mapped places and routes that leave room for the weather to change your mind.</p>
+        <a class="link-arrow" href="destinations.html">Open the destination atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="mega-regions">
+        <a href="region-hokkaido.html"><span>Hokkaido</span><span>20</span></a><a href="region-tohoku.html"><span>Tohoku</span><span>28</span></a><a href="region-kanto.html"><span>Kanto</span><span>26</span></a><a href="region-chubu.html"><span>Chubu</span><span>43</span></a><a href="region-kansai.html"><span>Kansai</span><span>20</span></a><a href="region-chugoku.html"><span>Chugoku</span><span>20</span></a><a href="region-shikoku.html"><span>Shikoku</span><span>13</span></a><a href="region-kyushu.html"><span>Kyushu</span><span>34</span></a><a href="region-okinawa.html"><span>Okinawa</span><span>05</span></a>
+      </div>
+      <aside class="mega-menu__aside">
+        <h3>Start with</h3>
+        <a href="mapa.html">The interactive map</a>
+        <a href="interests.html">Experiences</a>
+        <a href="plan.html">Plan your trip</a>
+        <a href="journal.html">The journal</a>
+        <a href="seasonal.html">Seasonal guide</a>
+        <a href="pacotes.html">Routes &amp; prices</a>
+        <a class="mega-menu__season" href="seasonal.html"><i></i><span data-season-label>Winter 2026/27</span></a>
+      </aside>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" data-menu>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="destinations.html">Destinations <span>01</span></a>
+      <a href="interests.html">Experiences <span>02</span></a>
+      <a href="plan.html">Plan your trip <span>03</span></a>
+      <a href="journal.html">Journal <span>04</span></a>
+      <a href="seasonal.html">Seasons <span>05</span></a>
+      <a href="mapa.html">The map <span>06</span></a>
+      <a href="sobre.html">Studio <span>07</span></a>
+      <a href="contacto.html">Contact <span>08</span></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <div class="mobile-menu__group">
+        <span class="mobile-menu__group-label">Regions</span>
+        <div class="mobile-menu__regions">
+          <a href="region-hokkaido.html">Hokkaido</a><a href="region-tohoku.html">Tohoku</a><a href="region-kanto.html">Kanto</a><a href="region-chubu.html">Chubu</a><a href="region-kansai.html">Kansai</a><a href="region-chugoku.html">Chugoku</a><a href="region-shikoku.html">Shikoku</a><a href="region-kyushu.html">Kyushu</a><a href="region-okinawa.html">Okinawa</a>
+        </div>
+      </div>
+      <span class="mono">Kuroki Tours — Japan</span>
+      <a href="mailto:hello@kurokitours.com">hello@kurokitours.com</a>
+      <span class="small">One country, nine regions, 209 places worth getting to know.</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero hero--page" aria-labelledby="package-hero-title">
+      <div class="hero__media">
+        <picture>
+          <source media="(max-width: 640px)" srcset="assets/img/fuji-pagoda-900.jpg">
+          <img src="assets/img/fuji-pagoda-2400.jpg"
+               srcset="assets/img/fuji-pagoda-900.jpg 900w, assets/img/fuji-pagoda-1600.jpg 1600w, assets/img/fuji-pagoda-2400.jpg 2400w"
+               sizes="100vw" fetchpriority="high"
+               alt="Chureito Pagoda with Mount Fuji rising behind it">
+        </picture>
+      </div>
+      <div class="hero__scrim"></div>
+      <div class="hero__inner container container--wide">
+        <div class="hero__content">
+          <nav class="crumbs" aria-label="Breadcrumb" style="margin-bottom:22px;">
+            <a href="index.html">Home</a><span>/</span><span>Routes</span>
+          </nav>
+          <p class="eyebrow hero__kicker">Three digital routes · 2026/27 edition</p>
+          <h1 class="hero__title" id="package-hero-title" style="max-width:10ch;">
+            <span class="line"><span>Three</span></span>
+            <span class="line"><span><em>ways in.</em></span></span>
+          </h1>
+          <div class="hero__sub">
+            <p>Same country. Three trip lengths. Choose by time and pace, not by how many stops you can collect.</p>
+            <div class="hero__actions">
+              <a class="btn btn--red" href="#routes">
+                See the three routes
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="hero__meta">
+            <ul>
+              <li class="mono"><span class="hero__meta-dot"></span>Instant digital access</li>
+              <li class="mono">One payment · no subscription</li>
+              <li class="mono">Prices in EUR / USD</li>
+            </ul>
+            <span class="scroll-cue">Choose your pace <span aria-hidden="true"></span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="intro-title">
+      <div class="container">
+        <div class="packages-intro">
+          <div class="packages-intro__media">
+            <div class="figure" data-reveal>
+              <img src="assets/img/tokyo-night-900.jpg" srcset="assets/img/tokyo-night-900.jpg 900w, assets/img/tokyo-night-1600.jpg 1600w" sizes="(max-width: 860px) 45vw, 26vw" loading="lazy" alt="Tokyo at night seen from above, streets glowing">
+            </div>
+            <div class="figure" data-reveal>
+              <img src="assets/img/kansai-uji-900.jpg" srcset="assets/img/kansai-uji-900.jpg 900w, assets/img/kansai-uji-1600.jpg 1600w" sizes="(max-width: 860px) 40vw, 22vw" loading="lazy" alt="The Phoenix Hall of Byodo-in reflected in its pond at Uji">
+            </div>
+          </div>
+          <div>
+            <p class="eyebrow" data-reveal>What you’re buying</p>
+            <h2 id="intro-title" data-reveal style="margin-top:20px;max-width:16ch;">A route, not a package holiday.</h2>
+            <p class="lead" data-reveal style="margin-top:20px;">You keep the freedom: your flights, your hotel, your mornings. We do the thinking — where to go, in what order, and what to notice when you get there.</p>
+            <p class="lead" data-reveal style="margin-top:14px;">Each guide opens in your browser and stays with you for twelve months. No group and no fixed lobby call.</p>
+            <div class="stats" style="margin-top:34px;" data-reveal>
+              <div class="stat"><span class="stat__num">209</span><span class="stat__label">Places mapped</span></div>
+              <div class="stat"><span class="stat__num">9</span><span class="stat__label">Regions covered</span></div>
+              <div class="stat"><span class="stat__num">0</span><span class="stat__label">Group tours</span></div>
+              <div class="stat"><span class="stat__num">12</span><span class="stat__label">Months of access</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--flush-top" id="routes" aria-labelledby="tiers-title">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-head__label">
+            <span class="eyebrow">Routes</span>
+            <span class="mono">Essencial · Explorador · Imersão</span>
+          </div>
+          <div class="sec-head__body">
+            <h2 class="sec-head__title" id="tiers-title">Three routes, three time budgets.</h2>
+            <p class="sec-head__copy">All three include the digital guide, the interactive map and transport hand-offs. The difference is days, cities and how much rail planning you need.</p>
+          </div>
+        </div>
+
+        <div class="tier-grid section-body">
+          <article class="tier" data-reveal>
+            <div class="tier__top">
+              <div>
+                <p class="tier__index">01 / Tokyo only</p>
+                <h3 class="tier__name" style="margin-top:8px;">Essencial</h3>
+              </div>
+              <span class="pill">3 days</span>
+            </div>
+            <p class="tier__tagline">Three days in Tokyo. Four neighbourhoods, eight stops, one clear route.</p>
+            <p class="tier__price">€25 <span>/ $29<br>one-time</span></p>
+            <p class="tier__perday">€8.33 per travel day · 8 stops</p>
+            <ul class="tier__features">
+              <li>3-day route through 4 neighbourhoods</li>
+              <li>8 handpicked stops with notes</li>
+              <li>Interactive map + nearest stations</li>
+              <li>Food, coffee and after-dark edits</li>
+              <li>Transport hand-off for every stop</li>
+            </ul>
+            <div class="tier__spacer"></div>
+            <a class="btn btn--ghost" href="pacote-essencial.html">
+              View Essencial
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="tier tier--featured" data-reveal>
+            <div class="tier__top">
+              <div>
+                <p class="tier__index">02 / Tokyo + Kyoto</p>
+                <h3 class="tier__name" style="margin-top:8px;">Explorador</h3>
+              </div>
+              <span class="pill pill--red">Two cities</span>
+            </div>
+            <p class="tier__tagline">Six days across Tokyo and Kyoto, with the shinkansen timed and the pace built in.</p>
+            <p class="tier__price">€65 <span>/ $75<br>one-time</span></p>
+            <p class="tier__perday">€10.83 per travel day · 16 stops</p>
+            <ul class="tier__features">
+              <li>6-day route across Tokyo and Kyoto</li>
+              <li>16 stops, paced by neighbourhood</li>
+              <li>Shinkansen timing + seat notes</li>
+              <li>One flexible afternoon built in</li>
+              <li>Every map and transport hand-off</li>
+              <li>12 months of access, offline-ready</li>
+            </ul>
+            <div class="tier__spacer"></div>
+            <a class="btn btn--light" href="pacote-explorador.html">
+              View Explorador
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="tier" data-reveal>
+            <div class="tier__top">
+              <div>
+                <p class="tier__index">03 / Three cities</p>
+                <h3 class="tier__name" style="margin-top:8px;">Imersão</h3>
+              </div>
+              <span class="pill">9 days</span>
+            </div>
+            <p class="tier__tagline">Nine days across Tokyo, Kyoto and Osaka, with slower mornings and room to change plan.</p>
+            <p class="tier__price">€135 <span>/ $150<br>one-time</span></p>
+            <p class="tier__perday">€15.00 per travel day · 24 stops</p>
+            <ul class="tier__features">
+              <li>9-day route across all three cities</li>
+              <li>24 stops + 4 flexible detours</li>
+              <li>Rail planning between each base</li>
+              <li>Osaka after-dark chapter</li>
+              <li>Seasonal variants for spring &amp; autumn</li>
+              <li>Every map and transport hand-off</li>
+            </ul>
+            <div class="tier__spacer"></div>
+            <a class="btn btn--ghost" href="pacote-imersao.html">
+              View Imersão
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+        </div>
+        <p class="price-note" style="margin-top:16px;">Concept edition. EUR prices include VAT where applicable; USD is approximate. No live checkout.</p>
+      </div>
+    </section>
+
+    <section class="section section--paper-2" id="compare" aria-labelledby="compare-title">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-head__label">
+            <span class="eyebrow">Side by side</span>
+            <span class="mono">No small print</span>
+          </div>
+          <div class="sec-head__body">
+            <h2 class="sec-head__title" id="compare-title">What is included.</h2>
+            <p class="sec-head__copy">The guide is the product. Flights, hotels and rail tickets are not. Every route is designed to work with the bookings you already have.</p>
+          </div>
+        </div>
+
+        <div class="compare-wrap section-body" data-reveal>
+          <table class="compare">
+            <caption class="sr-only">Comparison of Kuroki Tours routes</caption>
+            <thead>
+              <tr>
+                <th scope="col">Feature</th>
+                <th scope="col">Essencial</th>
+                <th scope="col">Explorador</th>
+                <th scope="col">Imersão</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Price</th><td>€25 / $29</td><td><strong>€65 / $75</strong></td><td>€135 / $150</td></tr>
+              <tr><th scope="row">Cities</th><td>Tokyo</td><td>Tokyo, Kyoto</td><td>Tokyo, Kyoto, Osaka</td></tr>
+              <tr><th scope="row">Days covered</th><td>3</td><td>6</td><td>9</td></tr>
+              <tr><th scope="row">Mapped stops</th><td>8</td><td>16</td><td>24</td></tr>
+              <tr><th scope="row">Day-by-day route</th><td><span class="check-mark">✓</span></td><td><span class="check-mark">✓</span></td><td><span class="check-mark">✓</span></td></tr>
+              <tr><th scope="row">Interactive spot map</th><td><span class="check-mark">✓</span></td><td><span class="check-mark">✓</span></td><td><span class="check-mark">✓</span></td></tr>
+              <tr><th scope="row">Transport hand-offs</th><td><span class="check-mark">✓</span></td><td><span class="check-mark">✓</span></td><td><span class="check-mark">✓</span></td></tr>
+              <tr><th scope="row">Rail guidance between cities</th><td><span class="dash">—</span></td><td><span class="check-mark">✓</span></td><td><span class="check-mark">✓</span></td></tr>
+              <tr><th scope="row">Seasonal variants</th><td><span class="dash">—</span></td><td><span class="dash">—</span></td><td><span class="check-mark">✓</span></td></tr>
+              <tr><th scope="row">Offline access</th><td><span class="check-mark">✓</span></td><td><span class="check-mark">✓</span></td><td><span class="check-mark">✓</span></td></tr>
+              <tr><th scope="row">Access period</th><td>12 months</td><td>12 months</td><td>12 months</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="value" aria-labelledby="value-title">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-head__label">
+            <span class="eyebrow">Real costs</span>
+            <span class="mono">Japan · 2026/27</span>
+          </div>
+          <div class="sec-head__body">
+            <h2 class="sec-head__title" id="value-title">The guide is the small number.</h2>
+            <p class="sec-head__copy">Before you compare routes, compare them with the trip. These are published prices for the things you will actually pay for, checked in December 2026.</p>
+          </div>
+        </div>
+
+        <div class="cost-grid section-body">
+          <div class="cost-table-wrap" data-reveal>
+            <table class="cost-table">
+              <caption class="sr-only">Published Japan travel costs in December 2026</caption>
+              <thead>
+                <tr>
+                  <th scope="col">What you pay for</th>
+                  <th scope="col">Published price</th>
+                  <th scope="col">≈ EUR</th>
+                  <th scope="col">Why it matters</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Tokyo–Kyoto Nozomi<small>one way, reserved seat</small></th>
+                  <td data-label="Published price">¥14,170</td>
+                  <td data-label="? EUR">≈ €81</td>
+                  <td data-label="Why it matters">Essencial and Explorador each cost less than this one ride. The guide includes train timing and which side to sit.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Japan Rail Pass<small>7-day ordinary, adult</small></th>
+                  <td data-label="Published price">¥50,000</td>
+                  <td data-label="? EUR">≈ €287</td>
+                  <td data-label="Why it matters">Pays off on long multi-city routes. These city routes usually do better with point-to-point tickets.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Business hotel<small>national average, per night</small></th>
+                  <td data-label="Published price">¥16,007</td>
+                  <td data-label="? EUR">≈ €92</td>
+                  <td data-label="Why it matters">Tokyo ¥21,133, Kyoto ¥21,561, Osaka ¥14,465. Hotels are not included.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tokyo Subway Ticket<small>24 hours, adult</small></th>
+                  <td data-label="Published price">¥1,000</td>
+                  <td data-label="? EUR">≈ €6</td>
+                  <td data-label="Why it matters">One Essencial day costs €8.33, about 1.4 of these passes.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Kyoto Subway &amp; Bus 1-Day Pass</th>
+                  <td data-label="Published price">¥1,100</td>
+                  <td data-label="? EUR">≈ €6</td>
+                  <td data-label="Why it matters">Useful on temple days. The guide says when walking is faster.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Osaka Amazing Pass<small>1 day, adult</small></th>
+                  <td data-label="Published price">¥3,500</td>
+                  <td data-label="? EUR">≈ €20</td>
+                  <td data-label="Why it matters">Transport plus included sights. The guide flags which inclusions are worth the detour.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Hakone Freepass<small>2 days from Shinjuku</small></th>
+                  <td data-label="Published price">¥7,100</td>
+                  <td data-label="? EUR">≈ €41</td>
+                  <td data-label="Why it matters">A sample day trip, priced separately from every route.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tokyo Skytree<small>350 m + 450 m combo</small></th>
+                  <td data-label="Published price">from ¥3,000</td>
+                  <td data-label="? EUR">≈ €17</td>
+                  <td data-label="Why it matters">One Imersão day costs €15, roughly one combo ticket.</td>
+                </tr>
+                <tr>
+                  <th scope="row">International Tourist Tax<small>from 1 July 2026</small></th>
+                  <td data-label="Published price">¥3,000</td>
+                  <td data-label="? EUR">≈ €17</td>
+                  <td data-label="Why it matters">A one-off departure cost, collected with your ticket. Not part of the guide price.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <aside class="value-card" data-reveal aria-labelledby="value-card-title">
+            <p class="eyebrow eyebrow--plain">Per travel day</p>
+            <h3 id="value-card-title">Divide the price by the trip.</h3>
+            <ul class="value-list">
+              <li>
+                <span>Essencial</span><strong>€8.33</strong>
+                <small>3 days · 8 stops · €3.13 per stop · ≈ ¥1,449/day</small>
+              </li>
+              <li>
+                <span>Explorador</span><strong>€10.83</strong>
+                <small>6 days · 16 stops · €4.06 per stop · ≈ ¥1,884/day</small>
+              </li>
+              <li>
+                <span>Imersão</span><strong>€15.00</strong>
+                <small>9 days · 24 stops · €5.63 per stop · ≈ ¥2,609/day</small>
+              </li>
+            </ul>
+            <p class="value-card__note">Longer routes carry more planning per day: intercity rail, seasonal alternatives and contingency notes. Essencial is deliberately a sampler; Imersão is the most supported route.</p>
+            <a class="link-arrow link-arrow--light" href="#addons">See add-ons and custom routes
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </aside>
+        </div>
+
+        <div class="cost-note" data-reveal>
+          <p><strong>How to read this.</strong> Prices are per adult unless noted, include tax where the operator does, and are not a quote for your dates. The guide price is separate from every item above.</p>
+          <span class="mono">Checked 4–7 Dec 2026 · €1 = ¥173.95 (ECB)</span>
+        </div>
+
+        <details class="acc cost-sources">
+          <summary class="acc__summary">
+            <span class="acc__num">SRC</span>
+            <span class="acc__title">Sources and conversion</span>
+            <span class="acc__icon" aria-hidden="true"></span>
+          </summary>
+          <div class="acc__body">
+            <p>EUR conversions use the European Central Bank reference rate of €1 = ¥173.95 on 4 December 2026 and are rounded. Fares, passes and taxes change; treat these as planning figures, not quotes.</p>
+            <ul class="sources-list">
+              <li><a href="https://japanrailpass.net/en/purchase/price/" rel="noopener" target="_blank">Japan Rail Pass — official types and prices</a> (7-day ordinary ¥50,000).</li>
+              <li><a href="https://japantravel.navitime.com/en/area/jp/guide/NTJhowto0211-en" rel="noopener" target="_blank">NAVITIME Japan Travel — Tokyo–Kyoto fare guide</a> (Nozomi reserved seat ¥14,170).</li>
+              <li>Japan Tourism Agency, Accommodation Travel Statistics Survey, October 2026 (business-hotel averages).</li>
+              <li><a href="https://www.tokyometro.jp/en/ticket/travel/index.html" rel="noopener" target="_blank">Tokyo Metro — Tokyo Subway Ticket</a> (24/48/72 hours, ¥1,000/¥1,500/¥2,000).</li>
+              <li><a href="https://www2.city.kyoto.lg.jp/kotsu/webguide/en/ticket/regular_1day_card_comm.html" rel="noopener" target="_blank">Kyoto City Transport — Subway &amp; Bus 1-Day Pass</a> (¥1,100).</li>
+              <li><a href="https://osaka-amazing-pass.com/info.html" rel="noopener" target="_blank">Osaka Amazing Pass — official information</a> (1-day ¥3,500; 2-day ¥5,000).</li>
+              <li><a href="https://odakyu-global.com/ja/passes/hakone-freepass" rel="noopener" target="_blank">Odakyu — Hakone Freepass</a> (2 days from Shinjuku, ¥7,100).</li>
+              <li><a href="https://www.tokyo-skytree.jp/en/ticket/" rel="noopener" target="_blank">Tokyo Skytree — tickets</a> (Tembo Deck + Galleria combo from ¥3,000).</li>
+              <li><a href="https://www.mlit.go.jp/kankocho/content/001996466.pdf" rel="noopener" target="_blank">Japan Tourism Agency — International Tourist Tax</a> (¥3,000 from 1 July 2026).</li>
+              <li><a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-jpy.en.html" rel="noopener" target="_blank">European Central Bank — euro reference rate for the yen</a>.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section section--paper-2" id="addons" aria-labelledby="addons-title">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-head__label">
+            <span class="eyebrow">Add-ons</span>
+            <span class="mono">Priced separately</span>
+          </div>
+          <div class="sec-head__body">
+            <h2 class="sec-head__title" id="addons-title">Add only what you need.</h2>
+            <p class="sec-head__copy">The three routes are complete. These are optional extras for a longer trip, a specific city, or a second opinion on a plan you already have.</p>
+          </div>
+        </div>
+
+        <div class="addon-grid section-body">
+          <article class="addon" data-reveal>
+            <p class="addon__price">€19 <small>/ $22</small></p>
+            <h3>Tokyo city chapter</h3>
+            <p>A single-day layer for the east or west side: markets, design shops and a dinner shortlist.</p>
+            <span class="addon__meta">1 day · 6 stops</span>
+          </article>
+          <article class="addon" data-reveal>
+            <p class="addon__price">€17 <small>/ $20</small></p>
+            <h3>Kyoto city chapter</h3>
+            <p>A walkable temple-and-market day, with early starts marked and bus hops kept short.</p>
+            <span class="addon__meta">1 day · 5 stops</span>
+          </article>
+          <article class="addon" data-reveal>
+            <p class="addon__price">€15 <small>/ $17</small></p>
+            <h3>Osaka city chapter</h3>
+            <p>Dotonbori, Shinsekai and a late kitchen stop, arranged so you can walk most of it.</p>
+            <span class="addon__meta">1 day · 5 stops</span>
+          </article>
+          <article class="addon" data-reveal>
+            <p class="addon__price">€15 <small>/ $17</small></p>
+            <h3>Onsen night</h3>
+            <p>A ryokan shortlist, bath etiquette and the rail connection that actually fits.</p>
+            <span class="addon__meta">1 night · 3 bases</span>
+          </article>
+          <article class="addon" data-reveal>
+            <p class="addon__price">€12 <small>/ $14</small></p>
+            <h3>Rail briefing</h3>
+            <p>Pass or point-to-point, seat side, transfers and luggage. A one-page answer for your route.</p>
+            <span class="addon__meta">PDF + notes</span>
+          </article>
+          <article class="addon" data-reveal>
+            <p class="addon__price">€45 <small>/ $52</small></p>
+            <h3>Personal route review</h3>
+            <p>Send your dates and a draft plan. We reply with a marked-up route and the changes that matter.</p>
+            <span class="addon__meta">5 working days</span>
+          </article>
+          <article class="addon" data-reveal>
+            <p class="addon__price">€49 <small>/ $56</small></p>
+            <h3>Complete atlas</h3>
+            <p>Every mapped place, all nine regions and the offline atlas export for twelve months.</p>
+            <span class="addon__meta">209 places · 12 months</span>
+          </article>
+          <article class="addon" data-reveal>
+            <p class="addon__price">€25–€135 <small>/ $29–$150</small></p>
+            <h3>Gift card</h3>
+            <p>Any route as a transferable gift card. It starts on first open, not on the purchase date.</p>
+            <span class="addon__meta">3 denominations · transfer once</span>
+          </article>
+        </div>
+
+        <div class="quote-panel section-body" id="custom" data-reveal>
+          <div>
+            <p class="eyebrow">Custom route</p>
+            <h3>From €180.</h3>
+            <p>Tell us dates, cities, pace and what you want to avoid. We reply with a fixed quote before any work starts. No call required unless you want one.</p>
+          </div>
+          <div class="quote-panel__actions">
+            <a class="btn btn--red" href="contacto.html?topic=custom">Request a quote
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="link-arrow" href="plan.html">How planning works
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ink" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-head__label">
+            <span class="eyebrow">How it works</span>
+            <span class="mono">Three steps</span>
+          </div>
+          <div class="sec-head__body">
+            <h2 class="sec-head__title" id="how-title">From checkout to first stop.</h2>
+            <p class="sec-head__copy">No onboarding call and no app to install. Your guide is a private web page that works on a phone, including a subway platform with one bar of signal.</p>
+          </div>
+        </div>
+
+        <div class="steps section-body">
+          <div class="step" data-reveal>
+            <span class="step__num">01</span>
+            <h3>Choose a route</h3>
+            <p>Match the trip you have, not the one a brochure wants to sell you. Three days, six, or nine. One city or three.</p>
+          </div>
+          <div class="step" data-reveal>
+            <span class="step__num">02</span>
+            <h3>Open your guide</h3>
+            <p>Your route arrives as a private link. Open it on the plane, add it to your home screen, and keep it for twelve months.</p>
+          </div>
+          <div class="step" data-reveal>
+            <span class="step__num">03</span>
+            <h3>Follow the day</h3>
+            <p>Each morning shows one clear path. Each stop has a reason. When plans change, the map reorders around you.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-2 section-body" style="align-items:center;margin-top:clamp(40px,5vw,68px);">
+          <div class="figure figure--wide" data-reveal>
+            <img src="assets/img/chubu-takayama-1600.jpg" srcset="assets/img/chubu-takayama-900.jpg 900w, assets/img/chubu-takayama-1600.jpg 1600w" sizes="(max-width: 900px) 100vw, 50vw" loading="lazy" alt="Timber houses and sake breweries in Takayama old town">
+          </div>
+          <div data-reveal style="display:grid;gap:20px;max-width:440px;">
+            <p class="mono" style="color:var(--red-bright);">What we sell</p>
+            <p class="lead lead--light" style="margin:0;">We sell preparation, not access. The best places are known for a reason. The guide helps you arrive at the right time, understand what you are looking at, and leave without feeling rushed.</p>
+            <a class="link-arrow link-arrow--light" href="sobre.html">Read our approach
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-head__label">
+            <span class="eyebrow">Questions</span>
+            <span class="mono">Before you choose</span>
+          </div>
+          <div class="sec-head__body">
+            <h2 class="sec-head__title" id="faq-title">The things worth asking.</h2>
+            <p class="sec-head__copy">If yours isn’t here, send it. A real answer is usually faster than another browser tab.</p>
+          </div>
+        </div>
+
+        <div class="section-body" style="max-width:900px;">
+          <details class="acc" open>
+            <summary class="acc__summary">
+              <span class="acc__num">01</span>
+              <span class="acc__title">Do I need to book flights or hotels through you?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__body"><p>No. Kuroki is a guide, not a travel agency. You book your flights, accommodation and any rail passes directly. The routes are built to work around typical arrival days and city pairs, and we flag the decisions that matter.</p></div>
+          </details>
+          <details class="acc">
+            <summary class="acc__summary">
+              <span class="acc__num">02</span>
+              <span class="acc__title">How do I receive the guide?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__body"><p>In the finished product, a private link arrives by email as soon as you choose a route. This concept edition shows the complete experience as a static site; the “get this route” actions open a conversation instead of a checkout.</p></div>
+          </details>
+          <details class="acc">
+            <summary class="acc__summary">
+              <span class="acc__num">03</span>
+              <span class="acc__title">Does it work offline?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__body"><p>The guide pages are designed to cache, including route text and spot notes. The live map needs a connection for map tiles, but every stop has a written address and station note so you can always find it. Download the relevant city map before you fly for extra reassurance.</p></div>
+          </details>
+          <details class="acc">
+            <summary class="acc__summary">
+              <span class="acc__num">04</span>
+              <span class="acc__title">Is this suitable for a first trip to Japan?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__body"><p>Especially for a first trip. Explorador is the route most first-timers should start with: Tokyo gives you the jolt, Kyoto gives you the breath, and the shinkansen between them is its own experience. Essencial is a good fit if you only have a long weekend.</p></div>
+          </details>
+          <details class="acc">
+            <summary class="acc__summary">
+              <span class="acc__num">05</span>
+              <span class="acc__title">Can I share the guide with my travel partner?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__body"><p>Yes. A route is for your travelling party, not per person. Family or friends on the same trip can use the same link. Please don’t publish or resell it — the guides are small, independent work.</p></div>
+          </details>
+          <details class="acc">
+            <summary class="acc__summary">
+              <span class="acc__num">06</span>
+              <span class="acc__title">What if my plans change?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__body"><p>Your access lasts twelve months from first open, so a moved date is rarely a problem. The route labels each day as a loop, which means you can shuffle days without breaking the geography. If you need a completely different trip, message us before buying.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--flush-top" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-panel" data-reveal>
+          <img src="assets/img/hibiscus-2400.jpg" srcset="assets/img/hibiscus-900.jpg 900w, assets/img/hibiscus-1600.jpg 1600w, assets/img/hibiscus-2400.jpg 2400w" sizes="100vw" loading="lazy" alt="Mount Fuji framed by pink cherry blossoms">
+          <div class="cta-panel__body">
+            <p class="eyebrow eyebrow--plain" style="margin-bottom:16px;">Still deciding?</p>
+            <h2 id="cta-title">Start with the six days.</h2>
+            <p>Explorador is the route we would recommend to a friend on their first trip: Tokyo, Kyoto, and enough time to stop checking the clock.</p>
+            <div class="cta-panel__actions">
+              <a class="btn btn--red" href="pacote-explorador.html">
+                See Explorador
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--ghost-light" href="contacto.html">Ask a question
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer class="site-footer site-footer--atelier">
+    <div class="container container--wide">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <img class="site-footer__logo" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours" width="200" height="72">
+          <p>A small travel atelier for Japan: nine regions, 209 mapped places and field guides written like a friend lives there. Independent, unhurried, and allergic to tour buses.</p>
+          <div class="site-footer__newsletter">
+            <span class="mono">Postcards, monthly</span>
+            <form data-newsletter novalidate>
+              <label class="sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" type="email" name="email" placeholder="you@example.com" required>
+              <button type="submit">Join</button>
+            </form>
+            <span class="newsletter-form__status" data-newsletter-status role="status"></span>
+          </div>
+          <a class="link-arrow link-arrow--light" href="mailto:hello@kurokitours.com">hello@kurokitours.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <div class="footer-links">
+            <a href="destinations.html">All destinations</a>
+            <a href="interests.html">Experiences</a>
+            <a href="interests.html">Temples &amp; shrines</a>
+            <a href="mapa.html">Interactive map</a>
+            <a href="seasonal.html">Seasons</a>
+          </div>
+        </div>
+        <div>
+          <h2>Plan</h2>
+          <div class="footer-links">
+            <a href="plan-before-you-go.html">Before you go</a>
+            <a href="plan-itineraries.html">Itineraries</a>
+            <a href="plan-transport.html">Getting around</a>
+            <a href="plan-stay.html">Where to stay</a>
+            <a href="pacotes.html">Routes &amp; prices</a>
+          </div>
+        </div>
+        <div>
+          <h2>Journal</h2>
+          <div class="footer-links">
+            <a href="journal.html">All field notes</a>
+            <a href="series-recovery-reports.html">3.11 Recovery Reports</a>
+            <a href="series-wild-japan.html">Wild Japan</a>
+            <a href="news.html">Travel news</a>
+            <a href="forum.html">The forum</a>
+          </div>
+        </div>
+        <div>
+          <h2>Studio</h2>
+          <div class="footer-links">
+            <a href="sobre.html">About Kuroki</a>
+            <a href="contacto.html">Contact</a>
+            <a href="newsletter.html">Postcards</a>
+            <a href="advertise.html">Advertise</a>
+            <a href="careers.html">Careers</a>
+            <a href="admin.html">Admin demo</a>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> Kuroki Tours. Concept travel project, not a live booking service. Prices are indicative. Photography: Unsplash and Wikimedia Commons (see <a href="credits.html">credits</a>). Reviews are sample editorial content. Map data © OpenStreetMap contributors; map tiles need an internet connection.</p>
+        <p><a href="privacy.html">Privacy &amp; terms</a> · <a href="404.html">Not found?</a> · No cookies, no trackers, no group flag.</p>
+      </div>
+      <div class="site-footer__word" aria-hidden="true">KUROKI</div>
+    </div>
+  </footer>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

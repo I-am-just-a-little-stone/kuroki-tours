@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shikoku — destinations, field guides and map | Kuroki Tours</title>
+  <meta name="description" content="13 places in Shikoku, Japan: 8 full field guides, a searchable atlas and an interactive map. Pilgrim roads, vine bridges, island art and a coastline made for train windows. Shikoku is not a shortcut to a">
+  <meta property="og:title" content="Shikoku — destinations, field guides and map | Kuroki Tours">
+  <meta property="og:description" content="13 places in Shikoku, Japan: 8 full field guides, a searchable atlas and an interactive map. Pilgrim roads, vine bridges, island art and a coastline made for train windows. Shikoku is not a shortcut to a">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/shikoku-iya-1600.jpg">
+  <meta name="theme-color" content="#0B1B2B">
+  <link rel="icon" href="assets/brand/kuroki-favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/shikoku-iya-1600.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/premium.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/vendor/leaflet.css">
+  <link rel="stylesheet" href="assets/vendor/MarkerCluster.css">
+  <link rel="stylesheet" href="assets/vendor/MarkerCluster.Default.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var stored = localStorage.getItem('kuroki.season');
+        var season = stored ? JSON.parse(stored) : null;
+        var month = new Date().getMonth();
+        var auto = month >= 2 && month <= 4 ? 'spring' : month >= 5 && month <= 7 ? 'summer' : month >= 8 && month <= 10 ? 'autumn' : 'winter';
+        root.setAttribute('data-season', ['spring', 'summer', 'autumn', 'winter'].indexOf(season) !== -1 ? season : auto);
+      } catch (error) {
+        root.setAttribute('data-season', 'winter');
+      }
+    })();
+  </script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header site-header--atelier " data-header>
+    <div class="site-header__inner container container--wide">
+      <a class="brand" href="index.html" aria-label="Kuroki Tours — home">
+        <img class="brand__logo brand__logo--light" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours">
+        <img class="brand__logo brand__logo--dark" src="assets/brand/kuroki-logo-horizontal.svg" alt="" aria-hidden="true">
+      </a>
+      <nav class="main-nav main-nav--wide" aria-label="Primary">
+        <button class="nav-button" type="button" aria-expanded="false" aria-controls="mega-destinations" data-mega-toggle>
+          Destinations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <a href="interests.html">Experiences</a><a href="plan.html">Plan</a><a href="journal.html">Journal</a><a href="seasonal.html">Seasons</a><a href="mapa.html">Map</a><a href="sobre.html">Studio</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="season-chip" href="seasonal.html" data-season-chip><i></i><span data-season-label>Winter 2026/27</span></a>
+        <a class="btn btn--small btn--light" href="contacto.html">
+          Plan a trip <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mega-menu" id="mega-destinations" data-mega aria-hidden="true">
+    <div class="mega-menu__inner container container--wide">
+      <div class="mega-menu__intro">
+        <span class="eyebrow">209 places · 9 regions</span>
+        <h2>One country, edited properly.</h2>
+        <p>Regional field guides, mapped places and routes that leave room for the weather to change your mind.</p>
+        <a class="link-arrow" href="destinations.html">Open the destination atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="mega-regions">
+        <a href="region-hokkaido.html"><span>Hokkaido</span><span>20</span></a><a href="region-tohoku.html"><span>Tohoku</span><span>28</span></a><a href="region-kanto.html"><span>Kanto</span><span>26</span></a><a href="region-chubu.html"><span>Chubu</span><span>43</span></a><a href="region-kansai.html"><span>Kansai</span><span>20</span></a><a href="region-chugoku.html"><span>Chugoku</span><span>20</span></a><a href="region-shikoku.html"><span>Shikoku</span><span>13</span></a><a href="region-kyushu.html"><span>Kyushu</span><span>34</span></a><a href="region-okinawa.html"><span>Okinawa</span><span>05</span></a>
+      </div>
+      <aside class="mega-menu__aside">
+        <h3>Start with</h3>
+        <a href="mapa.html">The interactive map</a>
+        <a href="interests.html">Experiences</a>
+        <a href="plan.html">Plan your trip</a>
+        <a href="journal.html">The journal</a>
+        <a href="seasonal.html">Seasonal guide</a>
+        <a href="pacotes.html">Routes &amp; prices</a>
+        <a class="mega-menu__season" href="seasonal.html"><i></i><span data-season-label>Winter 2026/27</span></a>
+      </aside>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" data-menu>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="destinations.html">Destinations <span>01</span></a>
+      <a href="interests.html">Experiences <span>02</span></a>
+      <a href="plan.html">Plan your trip <span>03</span></a>
+      <a href="journal.html">Journal <span>04</span></a>
+      <a href="seasonal.html">Seasons <span>05</span></a>
+      <a href="mapa.html">The map <span>06</span></a>
+      <a href="sobre.html">Studio <span>07</span></a>
+      <a href="contacto.html">Contact <span>08</span></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <div class="mobile-menu__group">
+        <span class="mobile-menu__group-label">Regions</span>
+        <div class="mobile-menu__regions">
+          <a href="region-hokkaido.html">Hokkaido</a><a href="region-tohoku.html">Tohoku</a><a href="region-kanto.html">Kanto</a><a href="region-chubu.html">Chubu</a><a href="region-kansai.html">Kansai</a><a href="region-chugoku.html">Chugoku</a><a href="region-shikoku.html">Shikoku</a><a href="region-kyushu.html">Kyushu</a><a href="region-okinawa.html">Okinawa</a>
+        </div>
+      </div>
+      <span class="mono">Kuroki Tours — Japan</span>
+      <a href="mailto:hello@kurokitours.com">hello@kurokitours.com</a>
+      <span class="small">One country, nine regions, 209 places worth getting to know.</span>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <section class="region-hero">
+      <div class="region-hero__media"><img src="assets/img/shikoku-iya-2400.jpg" srcset="assets/img/shikoku-iya-900.jpg 900w, assets/img/shikoku-iya-1600.jpg 1600w, assets/img/shikoku-iya-2400.jpg 2400w" sizes="100vw" alt="Shikoku, Japan" loading="eager" decoding="async" fetchpriority="high"></div>
+      <div class="region-hero__inner container container--wide">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="destinations.html">Japan</a><span aria-hidden="true">/</span><span>Shikoku</span></nav>
+        <div class="region-hero__main" style="margin-top:22px;">
+          <div>
+            <h1><span class="jp">四国</span>Shikoku</h1>
+          </div>
+          <div class="region-hero__side">
+            <p>Pilgrim roads, vine bridges, island art and a coastline made for train windows. Shikoku is not a shortcut to anywhere else, which is exactly the point.</p>
+            <div class="region-hero__meta">
+              <span>13 places</span><span>8 field guides</span><span>April to November</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="region-nav" aria-label="Regions">
+      <div class="region-nav__inner container container--wide"><a href="region-hokkaido.html">Hokkaido</a><a href="region-tohoku.html">Tohoku</a><a href="region-kanto.html">Kanto</a><a href="region-chubu.html">Chubu</a><a href="region-kansai.html">Kansai</a><a href="region-chugoku.html">Chugoku</a><a href="region-shikoku.html" aria-current="page">Shikoku</a><a href="region-kyushu.html">Kyushu</a><a href="region-okinawa.html">Okinawa</a></div>
+    </nav>
+
+    <section class="section">
+      <div class="container">
+        <div class="region-intro">
+          <aside class="region-intro__aside" data-reveal>
+            <span class="eyebrow">The chapter</span>
+            <h2>Off the main line, on purpose.</h2>
+            <p>Pilgrim roads, vine bridges, island art and a coastline made for train windows. Shikoku is not a shortcut to anywhere else, which is exactly the point.</p>
+            <div class="region-intro__facts">
+              <div><span class="mono">Prefectures</span><strong>4</strong></div>
+              <div><span class="mono">Best months</span><strong>April to November</strong></div>
+              <div><span class="mono">Gateways</span><strong style="font-size:1rem;line-height:1.2;">Takamatsu (TAK) · Matsuyama (MYJ)</strong></div>
+              <div><span class="mono">Signature</span><strong style="font-size:1rem;line-height:1.2;">Pilgrim roads, art islands</strong></div>
+            </div>
+          </aside>
+          <div class="region-intro__visual" data-reveal>
+            <img src="assets/img/shikoku-iya-2400.jpg" srcset="assets/img/shikoku-iya-900.jpg 900w, assets/img/shikoku-iya-1600.jpg 1600w, assets/img/shikoku-iya-2400.jpg 2400w" sizes="(max-width: 900px) 100vw, 55vw" alt="Shikoku, Japan" loading="lazy" decoding="async">
+            <img src="assets/img/shikoku-iya-2400.jpg" srcset="assets/img/shikoku-iya-900.jpg 900w, assets/img/shikoku-iya-1600.jpg 1600w, assets/img/shikoku-iya-2400.jpg 2400w" sizes="(max-width: 620px) 40vw, 25vw" alt="Iya Valley" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container">
+        
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">Field guides</span><span class="mono">13 places · 8 guides</span></div>
+        <div class="section-head__body">
+          <h2>8 ways into Shikoku.</h2>
+          <p>The full editorial guides for this region, each with a day plan, practical notes and a map pin. The atlas below holds all 13 places.</p>
+          <div class="section-head__actions"><a class="link-arrow" href="#atlas">Jump to the atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+      </div>
+        <div class="dest-grid section-body mt-3">
+        <a class="dest-card" href="dest-naoshima.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/shikoku-naoshima-900.jpg" srcset="assets/img/shikoku-naoshima-900.jpg 900w" sizes="(max-width: 760px) 50vw, 25vw" alt="Naoshima, Shikoku" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Naoshima</h3>
+            <p class="dest-card__note">An island turned into an art conversation: concrete galleries, site-specific installations and one very well-placed yellow pumpkin. The best way to see it is slowly, over two days.</p>
+            <div class="dest-card__foot">
+              <span>Culture, Nature</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-iya-valley.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/shikoku-iya-2400.jpg" srcset="assets/img/shikoku-iya-900.jpg 900w, assets/img/shikoku-iya-1600.jpg 1600w, assets/img/shikoku-iya-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Iya Valley, Shikoku" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Iya Valley</h3>
+            <p class="dest-card__note">Steep valleys, vine bridges and roads that seem to fold into the mountain. Iya is the Japan of folk tales and fog, best reached by car.</p>
+            <div class="dest-card__foot">
+              <span>Nature, Hiking</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-kotohira.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/shikoku-kotohira-2400.jpg" srcset="assets/img/shikoku-kotohira-900.jpg 900w, assets/img/shikoku-kotohira-1600.jpg 1600w, assets/img/shikoku-kotohira-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Kotohira, Shikoku" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Kotohira</h3>
+            <p class="dest-card__note">A shrine at the top of 785 steps and a town built around the climb. Kotohira is pilgrimage, udon and a very good onsen, in that order.</p>
+            <div class="dest-card__foot">
+              <span>Shrines, Onsen</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-matsuyama.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/shikoku-matsuyama-2400.jpg" srcset="assets/img/shikoku-matsuyama-900.jpg 900w, assets/img/shikoku-matsuyama-1600.jpg 1600w, assets/img/shikoku-matsuyama-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Matsuyama, Shikoku" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Matsuyama</h3>
+            <p class="dest-card__note">A castle on a hill, a novelist&#x27;s house, a hot-spring bath-house from the Meiji era and a tram network that makes everything easy. Matsuyama is Shikoku at its most urbane.</p>
+            <div class="dest-card__foot">
+              <span>Castles, Onsen</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-kochi.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/shikoku-kochi-2400.jpg" srcset="assets/img/shikoku-kochi-900.jpg 900w, assets/img/shikoku-kochi-1600.jpg 1600w, assets/img/shikoku-kochi-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Kochi, Shikoku" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Kochi</h3>
+            <p class="dest-card__note">A castle, a market that takes its bonito seriously and a coastline that opens into the Pacific. Kochi is the least polished and most rewarding of Shikoku&#x27;s cities.</p>
+            <div class="dest-card__foot">
+              <span>City, Food &amp; drink</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-uchiko.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/shikoku-uchiko-2400.jpg" srcset="assets/img/shikoku-uchiko-900.jpg 900w, assets/img/shikoku-uchiko-1600.jpg 1600w, assets/img/shikoku-uchiko-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Uchiko, Shikoku" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Uchiko</h3>
+            <p class="dest-card__note">A merchant town of white wax warehouses, dark timber and streets that have resisted the urge to modernise. Uchiko is a perfect two-hour detour between Matsuyama and the coast.</p>
+            <div class="dest-card__foot">
+              <span>Culture, City</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-takamatsu.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/experience-garden-2400.jpg" srcset="assets/img/experience-garden-900.jpg 900w, assets/img/experience-garden-1600.jpg 1600w, assets/img/experience-garden-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Takamatsu, Shikoku" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Takamatsu</h3>
+            <p class="dest-card__note">The gateway to Naoshima is also a city of gardens and excellent udon. Give it a day longer than the ferry timetable suggests.</p>
+            <div class="dest-card__foot">
+              <span>Gardens, City</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a>
+        <a class="dest-card" href="dest-naruto.html" data-reveal>
+          <div class="dest-card__media">
+            <img src="assets/img/shikoku-naruto-2400.jpg" srcset="assets/img/shikoku-naruto-900.jpg 900w, assets/img/shikoku-naruto-1600.jpg 1600w, assets/img/shikoku-naruto-2400.jpg 2400w" sizes="(max-width: 760px) 50vw, 25vw" alt="Naruto, Shikoku" loading="lazy" decoding="async">
+            <span class="dest-card__badge">Field guide</span>
+          </div>
+          <div class="dest-card__body">
+            
+            <h3 class="dest-card__title">Naruto</h3>
+            <p class="dest-card__note">The famous whirlpools at Naruto are a tide-and-timing show. Get the strait, then stay for the island food and the quiet side streets.</p>
+            <div class="dest-card__foot">
+              <span>Nature, Food &amp; drink</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </div>
+          </div>
+        </a></div>
+      </div>
+    </section>
+
+    <section class="section" id="atlas">
+      <div class="container">
+        
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">The atlas</span><span class="mono">Search · filter · map</span></div>
+        <div class="section-head__body">
+          <h2>All 13 places in Shikoku.</h2>
+          <p>Search, filter by mood and open any place on the map. Places with a field guide have their own page; the rest are atlas entries with a pin and a region note.</p>
+          <div class="section-head__actions"><a class="link-arrow" href="destinations.html">The national atlas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+      </div>
+        <div class="section-body mt-3">
+      <div class="atlas" data-atlas data-atlas-key="shikoku" data-atlas-region="shikoku">
+        <div class="atlas-toolbar">
+          <label class="atlas-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" placeholder="Search 13 places…" aria-label="Search destinations" data-atlas-search>
+          </label>
+          
+          <div class="atlas-chips" role="group" aria-label="Filter by category"><button class="atlas-chip is-active" type="button" data-atlas-cat="all" aria-pressed="true">All</button><button class="atlas-chip" type="button" data-atlas-cat="nature" aria-pressed="false">Nature</button><button class="atlas-chip" type="button" data-atlas-cat="culture" aria-pressed="false">Culture</button><button class="atlas-chip" type="button" data-atlas-cat="food" aria-pressed="false">Food</button></div>
+          <span class="atlas-count" data-atlas-count data-total="13">13 places</span>
+        </div>
+        <div class="atlas-list" data-atlas-list>
+          
+          <a class="atlas-row" href="dest-naoshima.html" data-name="naoshima" data-region="shikoku" data-cat="culture" data-tags="culture nature">
+            <span class="atlas-row__idx">001</span>
+            <span class="atlas-row__main">
+              <strong>Naoshima</strong>
+              <span>Culture · Nature</span>
+            </span>
+            <span class="atlas-row__region">Shikoku</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-iya-valley.html" data-name="iya valley" data-region="shikoku" data-cat="nature" data-tags="nature hiking">
+            <span class="atlas-row__idx">002</span>
+            <span class="atlas-row__main">
+              <strong>Iya Valley</strong>
+              <span>Nature · Hiking</span>
+            </span>
+            <span class="atlas-row__region">Shikoku</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-kotohira.html" data-name="kotohira" data-region="shikoku" data-cat="culture" data-tags="shrine onsen">
+            <span class="atlas-row__idx">003</span>
+            <span class="atlas-row__main">
+              <strong>Kotohira</strong>
+              <span>Shrines · Onsen</span>
+            </span>
+            <span class="atlas-row__region">Shikoku</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-matsuyama.html" data-name="matsuyama" data-region="shikoku" data-cat="culture" data-tags="castle onsen city">
+            <span class="atlas-row__idx">004</span>
+            <span class="atlas-row__main">
+              <strong>Matsuyama</strong>
+              <span>Castles · Onsen · City</span>
+            </span>
+            <span class="atlas-row__region">Shikoku</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-kochi.html" data-name="kochi" data-region="shikoku" data-cat="food" data-tags="city food castle">
+            <span class="atlas-row__idx">005</span>
+            <span class="atlas-row__main">
+              <strong>Kochi</strong>
+              <span>City · Food &amp; drink · Castles</span>
+            </span>
+            <span class="atlas-row__region">Shikoku</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-uchiko.html" data-name="uchiko" data-region="shikoku" data-cat="culture" data-tags="culture city">
+            <span class="atlas-row__idx">006</span>
+            <span class="atlas-row__main">
+              <strong>Uchiko</strong>
+              <span>Culture · City</span>
+            </span>
+            <span class="atlas-row__region">Shikoku</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-takamatsu.html" data-name="takamatsu" data-region="shikoku" data-cat="culture" data-tags="garden city food">
+            <span class="atlas-row__idx">007</span>
+            <span class="atlas-row__main">
+              <strong>Takamatsu</strong>
+              <span>Gardens · City · Food &amp; drink</span>
+            </span>
+            <span class="atlas-row__region">Shikoku</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="dest-naruto.html" data-name="naruto" data-region="shikoku" data-cat="food" data-tags="nature food">
+            <span class="atlas-row__idx">008</span>
+            <span class="atlas-row__main">
+              <strong>Naruto</strong>
+              <span>Nature · Food &amp; drink</span>
+            </span>
+            <span class="atlas-row__region">Shikoku</span>
+            <span class="atlas-row__type">Field guide</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=marugame" data-name="marugame" data-region="shikoku" data-cat="culture" data-tags="castle city">
+            <span class="atlas-row__idx">009</span>
+            <span class="atlas-row__main">
+              <strong>Marugame</strong>
+              <span>Castles · City</span>
+            </span>
+            <span class="atlas-row__region">Shikoku</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=ozu" data-name="ozu" data-region="shikoku" data-cat="culture" data-tags="culture castle">
+            <span class="atlas-row__idx">010</span>
+            <span class="atlas-row__main">
+              <strong>Ozu</strong>
+              <span>Culture · Castles</span>
+            </span>
+            <span class="atlas-row__region">Shikoku</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=shodoshima" data-name="shodoshima" data-region="shikoku" data-cat="food" data-tags="nature food">
+            <span class="atlas-row__idx">011</span>
+            <span class="atlas-row__main">
+              <strong>Shodoshima</strong>
+              <span>Nature · Food &amp; drink</span>
+            </span>
+            <span class="atlas-row__region">Shikoku</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=tokushima" data-name="tokushima" data-region="shikoku" data-cat="food" data-tags="city food">
+            <span class="atlas-row__idx">012</span>
+            <span class="atlas-row__main">
+              <strong>Tokushima</strong>
+              <span>City · Food &amp; drink</span>
+            </span>
+            <span class="atlas-row__region">Shikoku</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <a class="atlas-row" href="mapa.html?spot=uwajima" data-name="uwajima" data-region="shikoku" data-cat="culture" data-tags="castle nature">
+            <span class="atlas-row__idx">013</span>
+            <span class="atlas-row__main">
+              <strong>Uwajima</strong>
+              <span>Castles · Nature</span>
+            </span>
+            <span class="atlas-row__region">Shikoku</span>
+            <span class="atlas-row__type">Atlas entry</span>
+            <span class="atlas-row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <p class="atlas-empty" data-atlas-empty hidden>No places match that search. Try a broader term, or reset the filters.</p>
+        </div>
+        <p class="atlas-note">Distance and positions are approximate. Field guides are full editorial pages; atlas entries open the interactive map.</p>
+      </div></div>
+      </div>
+    </section>
+
+    <section class="map-band" aria-label="Map of Shikoku">
+      <div class="map-band__map" data-map="region" data-region="shikoku"></div>
+      <div class="map-band__caption">
+        <span class="mono">The region, mapped</span>
+        <h2>Shikoku in 13 pins.</h2>
+        <p>Clustered for clarity. Open a pin for the note and a transport hand-off. Some positions are approximate.</p>
+        <a class="link-arrow mt-1" href="mapa.html?region=shikoku">Open the full map <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+    </section>
+
+    <section class="section section--paper-2">
+      <div class="container container--wide">
+        
+      <div class="section-head">
+        <div class="section-head__side"><span class="eyebrow">Nearby</span><span class="mono">9 regions · one country</span></div>
+        <div class="section-head__body">
+          <h2>Keep moving.</h2>
+          <p>The regions that pair most naturally with this one, by train, ferry or a short flight.</p>
+          
+        </div>
+      </div>
+        <div class="region-mosaic section-body mt-3">
+      <a class="region-card" href="region-hokkaido.html" data-reveal>
+        <img src="assets/img/hokkaido-shiretoko-2400.jpg" srcset="assets/img/hokkaido-shiretoko-900.jpg 900w, assets/img/hokkaido-shiretoko-1600.jpg 1600w, assets/img/hokkaido-shiretoko-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Hokkaido" loading="lazy" decoding="async">
+        <div class="region-card__top"><span class="mono">20 PLACES</span><span class="region-card__jp">北海道</span></div>
+        <div class="region-card__body"><span class="mono">The north, in full.</span><h3 class="region-card__name">Hokkaido</h3><div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div></div>
+      </a>
+      <a class="region-card" href="region-kanto.html" data-reveal>
+        <img src="assets/img/kanto-hakone-2400.jpg" srcset="assets/img/kanto-hakone-900.jpg 900w, assets/img/kanto-hakone-1600.jpg 1600w, assets/img/kanto-hakone-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Kanto" loading="lazy" decoding="async">
+        <div class="region-card__top"><span class="mono">26 PLACES</span><span class="region-card__jp">関東</span></div>
+        <div class="region-card__body"><span class="mono">City energy, country edges.</span><h3 class="region-card__name">Kanto</h3><div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div></div>
+      </a>
+      <a class="region-card" href="region-kansai.html" data-reveal>
+        <img src="assets/img/kansai-kyoto-2400.jpg" srcset="assets/img/kansai-kyoto-900.jpg 900w, assets/img/kansai-kyoto-1600.jpg 1600w, assets/img/kansai-kyoto-2400.jpg 2400w" sizes="(max-width: 560px) 100vw, 33vw" alt="Kansai" loading="lazy" decoding="async">
+        <div class="region-card__top"><span class="mono">20 PLACES</span><span class="region-card__jp">関西</span></div>
+        <div class="region-card__body"><span class="mono">Old capital country.</span><h3 class="region-card__name">Kansai</h3><div class="region-card__foot"><span>8 field guides</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div></div>
+      </a></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer site-footer--atelier">
+    <div class="container container--wide">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <img class="site-footer__logo" src="assets/brand/kuroki-logo-horizontal-reversed.svg" alt="Kuroki Tours" width="200" height="72">
+          <p>A small travel atelier for Japan: nine regions, 209 mapped places and field guides written like a friend lives there. Independent, unhurried, and allergic to tour buses.</p>
+          <div class="site-footer__newsletter">
+            <span class="mono">Postcards, monthly</span>
+            <form data-newsletter novalidate>
+              <label class="sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" type="email" name="email" placeholder="you@example.com" required>
+              <button type="submit">Join</button>
+            </form>
+            <span class="newsletter-form__status" data-newsletter-status role="status"></span>
+          </div>
+          <a class="link-arrow link-arrow--light" href="mailto:hello@kurokitours.com">hello@kurokitours.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <div class="footer-links">
+            <a href="destinations.html">All destinations</a>
+            <a href="interests.html">Experiences</a>
+            <a href="interests.html">Temples &amp; shrines</a>
+            <a href="mapa.html">Interactive map</a>
+            <a href="seasonal.html">Seasons</a>
+          </div>
+        </div>
+        <div>
+          <h2>Plan</h2>
+          <div class="footer-links">
+            <a href="plan-before-you-go.html">Before you go</a>
+            <a href="plan-itineraries.html">Itineraries</a>
+            <a href="plan-transport.html">Getting around</a>
+            <a href="plan-stay.html">Where to stay</a>
+            <a href="pacotes.html">Routes &amp; prices</a>
+          </div>
+        </div>
+        <div>
+          <h2>Journal</h2>
+          <div class="footer-links">
+            <a href="journal.html">All field notes</a>
+            <a href="series-recovery-reports.html">3.11 Recovery Reports</a>
+            <a href="series-wild-japan.html">Wild Japan</a>
+            <a href="news.html">Travel news</a>
+            <a href="forum.html">The forum</a>
+          </div>
+        </div>
+        <div>
+          <h2>Studio</h2>
+          <div class="footer-links">
+            <a href="sobre.html">About Kuroki</a>
+            <a href="contacto.html">Contact</a>
+            <a href="newsletter.html">Postcards</a>
+            <a href="advertise.html">Advertise</a>
+            <a href="careers.html">Careers</a>
+            <a href="admin.html">Admin demo</a>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> Kuroki Tours. Concept travel project, not a live booking service. Prices are indicative. Photography: Unsplash and Wikimedia Commons (see <a href="credits.html">credits</a>). Reviews are sample editorial content. Map data © OpenStreetMap contributors; map tiles need an internet connection.</p>
+        <p><a href="privacy.html">Privacy &amp; terms</a> · <a href="404.html">Not found?</a> · No cookies, no trackers, no group flag.</p>
+      </div>
+      <div class="site-footer__word" aria-hidden="true">KUROKI</div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/destinations.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/vendor/leaflet.js"></script>
+  <script src="assets/vendor/leaflet.markercluster.js"></script>
+  <script src="assets/js/map.js"></script>
+</body>
+</html>
