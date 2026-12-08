@@ -1,0 +1,23 @@
+import { chromium } from "playwright";
+
+const browser = await chromium.launch();
+for (const y of [1100, 1500]) {
+  const page = await browser.newPage({
+    viewport: { width: 1440, height: 1000 },
+    deviceScaleFactor: 1,
+    reducedMotion: "reduce",
+    locale: "en-GB"
+  });
+  await page.goto("https://i-am-just-a-little-stone.github.io/kuroki-tours/pacotes.html", {
+    waitUntil: "domcontentloaded",
+    timeout: 60000
+  });
+  await page.evaluate(() => document.fonts.ready);
+  await page.waitForTimeout(1000);
+  await page.evaluate((scroll) => window.scrollTo(0, scroll), y);
+  await page.waitForTimeout(800);
+  await page.screenshot({ path: `mockups/raw/packages-desktop-scroll-${y}.png` });
+  console.log(`captured packages-desktop-scroll-${y}.png`);
+  await page.close();
+}
+await browser.close();

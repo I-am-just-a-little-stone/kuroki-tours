@@ -1,0 +1,91 @@
+{
+  "tool": "SetGet device-mockup API (https://setget.net/tools/device-mockup)",
+  "size": "1000x1500",
+  "render": "2000x3000 supersampled, LANCZOS downsample",
+  "pieces": [
+    {
+      "slug": "01-home",
+      "index": 1,
+      "page": "HOME",
+      "device": "cover",
+      "source": "home-desktop"
+    },
+    {
+      "slug": "02-home-mobile",
+      "index": 2,
+      "page": "HOME",
+      "device": "phone",
+      "source": "home-mobile"
+    },
+    {
+      "slug": "03-destinations",
+      "index": 3,
+      "page": "ATLAS",
+      "device": "browser",
+      "source": "destinations-desktop"
+    },
+    {
+      "slug": "04-kyoto-guide",
+      "index": 4,
+      "page": "KYOTO",
+      "device": "phone",
+      "source": "guide-kyoto-mobile"
+    },
+    {
+      "slug": "05-map",
+      "index": 5,
+      "page": "MAP",
+      "device": "browser",
+      "source": "map-desktop-light"
+    },
+    {
+      "slug": "06-packages",
+      "index": 6,
+      "page": "ROUTES",
+      "device": "browser",
+      "source": "packages-desktop-cards"
+    },
+    {
+      "slug": "07-imersao",
+      "index": 7,
+      "page": "IMERSÃO",
+      "device": "phone",
+      "source": "package-imersao-mobile"
+    },
+    {
+      "slug": "08-seasonal",
+      "index": 8,
+      "page": "SEASONS",
+      "device": "tablet",
+      "source": "seasonal-tablet"
+    },
+    {
+      "slug": "09-admin",
+      "index": 9,
+      "page": "STUDIO",
+      "device": "browser",
+      "source": "admin-desktop-light"
+    },
+    {
+      "slug": "10-journal",
+      "index": 10,
+      "page": "JOURNAL",
+      "device": "phone",
+      "source": "journal-mobile"
+    },
+    {
+      "slug": "11-contact",
+      "index": 11,
+      "page": "CONTACT",
+      "device": "browser",
+      "source": "contacto-desktop-light"
+    },
+    {
+      "slug": "12-guide-desktop",
+      "index": 12,
+      "page": "KYOTO",
+      "device": "browser",
+      "source": "guide-kyoto-desktop"
+    }
+  ]
+}
