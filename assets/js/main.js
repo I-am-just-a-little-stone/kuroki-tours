@@ -287,10 +287,13 @@
     var params = new URLSearchParams(window.location.search);
     var routeParam = params.get("route");
     var routeMap = {
-      essencial: "Essencial",
-      explorador: "Explorador",
-      imersao: "Imersão",
-      "imersão": "Imersão"
+      essencial: "Essential",
+      essential: "Essential",
+      explorador: "Explorer",
+      explorer: "Explorer",
+      imersao: "Immersion",
+      "imersão": "Immersion",
+      immersion: "Immersion"
     };
     if (routeParam && routeSelect) {
       var label = routeMap[routeParam.toLowerCase()];
