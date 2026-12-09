@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuroki Tours — Behance upload preview</title>
+<style>
+  @font-face {
+    font-family: "Fraunces";
+    src: url("assets/fonts/Fraunces-Variable.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Fraunces";
+    src: url("assets/fonts/Fraunces-Italic-Variable.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: italic;
+  }
+  @font-face {
+    font-family: "Jakarta";
+    src: url("assets/fonts/PlusJakartaSans-Variable.ttf") format("truetype");
+    font-weight: 200 800;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Plex";
+    src: url("assets/fonts/IBMPlexMono-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+  }
+
+  :root {
+    --ink: #0b1b2b;
+    --paper: #f4f0e6;
+    --red: #d6202a;
+    --line: rgba(244, 240, 230, 0.16);
+    --muted: rgba(244, 240, 230, 0.56);
+  }
+
+  * { box-sizing: border-box; }
+  html { background: #141414; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(90% 50% at 50% 0%, #1d2a35 0%, #141414 68%);
+    color: var(--paper);
+    font-family: "Jakarta", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  img { max-width: 100%; display: block; }
+
+  .wrap { width: min(1280px, calc(100% - 64px)); margin: 0 auto; }
+
+  header { padding: 54px 0 34px; border-bottom: 1px solid var(--line); }
+  .topline {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    align-items: center;
+    font-family: "Plex", monospace;
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .topline img { height: 30px; width: auto; }
+  h1 {
+    font-family: "Fraunces", Georgia, serif;
+    font-variation-settings: "opsz" 144, "SOFT" 0, "WONK" 1;
+    font-weight: 520;
+    letter-spacing: -0.035em;
+    font-size: clamp(46px, 7vw, 94px);
+    line-height: 0.94;
+    margin: 44px 0 0;
+    max-width: 900px;
+  }
+  h1 em { font-style: italic; font-weight: 480; }
+  .intro {
+    display: flex;
+    justify-content: space-between;
+    gap: 48px;
+    margin-top: 28px;
+    align-items: flex-end;
+  }
+  .intro p {
+    max-width: 620px;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+  .facts {
+    display: flex;
+    gap: 26px;
+    font-family: "Plex", monospace;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .facts b { display: block; color: var(--paper); font-weight: 500; margin-top: 4px; font-size: 13px; }
+
+  main { padding: 44px 0 10px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+  }
+  .card {
+    border-top: 1px solid var(--line);
+    padding-top: 12px;
+    text-decoration: none;
+  }
+  .card .shot {
+    overflow: hidden;
+    background: #0b1b2b;
+  }
+  .card img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .card:hover img { transform: scale(1.012); }
+  .meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 12px;
+    font-family: "Plex", monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .meta .title { color: rgba(244, 240, 230, 0.86); }
+  .meta .dim { text-align: right; white-space: nowrap; }
+  .caption {
+    margin: 7px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(244, 240, 230, 0.52);
+    max-width: 340px;
+  }
+
+  .note {
+    margin: 42px 0 0;
+    padding: 22px 0 0;
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    font-family: "Plex", monospace;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .note a { color: var(--paper); text-decoration: none; border-bottom: 1px solid rgba(244, 240, 230, 0.3); }
+  .note a:hover { border-color: var(--red); }
+
+  footer {
+    padding: 34px 0 46px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    font-family: "Plex", monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: rgba(244, 240, 230, 0.36);
+  }
+
+  @media (max-width: 1000px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 680px) {
+    .wrap { width: calc(100% - 36px); }
+    .intro { display: block; }
+    .facts { margin-top: 22px; flex-wrap: wrap; }
+    .grid { grid-template-columns: 1fr; gap: 30px; }
+    .note, footer { display: block; }
+    .note span, footer span { display: block; margin-bottom: 10px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="topline">
+      <img src="assets/logo-paper.png" alt="Kuroki Tours">
+      <span>Behance upload preview · 2026/27</span>
+    </div>
+    <h1>Kuroki Tours —<br><em>the case study.</em></h1>
+    <div class="intro">
+      <p>Nine boards at 1400 px wide, in publishing order. Every board is self-contained: the copy is already in the image. The full description, tags and alt text are in <a href="COPY-DECK.md" style="color:inherit">COPY-DECK.md</a>.</p>
+      <div class="facts">
+        <div><b>09</b> boards</div>
+        <div><b>1400 px</b> wide</div>
+        <div><b>JPG</b> q95</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid">
+      <a class="card" href="exports/01-cover.jpg">
+        <div class="shot"><img src="exports/01-cover.jpg" alt="Cover board" loading="lazy"></div>
+        <div class="meta"><span class="title">01 / Cover</span><span class="dim">1400 × 1780</span></div>
+        <p class="caption">Japan, without the guesswork.</p>
+      </a>
+      <a class="card" href="exports/02-brief.jpg">
+        <div class="shot"><img src="exports/02-brief.jpg" alt="Brief board" loading="lazy"></div>
+        <div class="meta"><span class="title">02 / The brief</span><span class="dim">1400 × 1600</span></div>
+        <p class="caption">A country, not a checklist. 09 regions, 209 places, 69 guides.</p>
+      </a>
+      <a class="card" href="exports/03-identity.jpg">
+        <div class="shot"><img src="exports/03-identity.jpg" alt="Identity board" loading="lazy"></div>
+        <div class="meta"><span class="title">03 / Identity</span><span class="dim">1400 × 2000</span></div>
+        <p class="caption">Ink, paper, vermilion. Fraunces, Jakarta, Plex Mono.</p>
+      </a>
+      <a class="card" href="exports/04-desktop.jpg">
+        <div class="shot"><img src="exports/04-desktop.jpg" alt="Desktop board" loading="lazy"></div>
+        <div class="meta"><span class="title">04 / Home page</span><span class="dim">1400 × 2020</span></div>
+        <p class="caption">A front door that behaves like a field guide.</p>
+      </a>
+      <a class="card" href="exports/05-atlas.jpg">
+        <div class="shot"><img src="exports/05-atlas.jpg" alt="Atlas board" loading="lazy"></div>
+        <div class="meta"><span class="title">05 / The atlas</span><span class="dim">1400 × 2250</span></div>
+        <p class="caption">209 places, properly edited; one map, no login.</p>
+      </a>
+      <a class="card" href="exports/06-routes.jpg">
+        <div class="shot"><img src="exports/06-routes.jpg" alt="Routes and seasons board" loading="lazy"></div>
+        <div class="meta"><span class="title">06 / Routes &amp; seasons</span><span class="dim">1400 × 2040</span></div>
+        <p class="caption">Three ways in, four seasons. Prices on the page.</p>
+      </a>
+      <a class="card" href="exports/07-mobile.jpg">
+        <div class="shot"><img src="exports/07-mobile.jpg" alt="Mobile board" loading="lazy"></div>
+        <div class="meta"><span class="title">07 / Mobile</span><span class="dim">1400 × 2220</span></div>
+        <p class="caption">The same atlas, one hand. 390 px, no app.</p>
+      </a>
+      <a class="card" href="exports/08-system.jpg">
+        <div class="shot"><img src="exports/08-system.jpg" alt="System board" loading="lazy"></div>
+        <div class="meta"><span class="title">08 / The system</span><span class="dim">1400 × 2100</span></div>
+        <p class="caption">The studio admin, journal and contact, with the same care.</p>
+      </a>
+      <a class="card" href="exports/09-closing.jpg">
+        <div class="shot"><img src="exports/09-closing.jpg" alt="Closing board" loading="lazy"></div>
+        <div class="meta"><span class="title">09 / Closing</span><span class="dim">1400 × 1600</span></div>
+        <p class="caption">A live concept. Credits and the live site.</p>
+      </a>
+    </div>
+
+    <div class="note">
+      <span>Upload in numerical order · the boards are the captions</span>
+      <span><a href="COPY-DECK.md">Copy deck</a> &nbsp;·&nbsp; <a href="Kuroki_Tours_Behance.pdf">PDF</a> &nbsp;·&nbsp; <a href="contact-sheet.jpg">Contact sheet</a></span>
+    </div>
+  </main>
+
+  <footer>
+    <span>Kuroki Tours · digital field guides · 2026/27</span>
+    <span>Self-initiated concept · not a booking service</span>
+  </footer>
+</div>
+</body>
+</html>

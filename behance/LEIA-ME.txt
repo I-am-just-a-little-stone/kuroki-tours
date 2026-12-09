@@ -1,0 +1,57 @@
+KUROKI TOURS — KIT BEHANCE
+==========================
+
+O que é isto
+------------
+Nove pranchas de 1400 px de largura, prontas para subir no Behance, mais o PDF de revisão,
+a folha de contato e o texto de publicação. As pranchas já contêm todo o copy; não é preciso
+adicionar legendas.
+
+Ordem de upload
+---------------
+01-cover.jpg        1400 x 1780    Capa
+02-brief.jpg        1400 x 1600    O briefing
+03-identity.jpg     1400 x 2000    Identidade
+04-desktop.jpg      1400 x 2020    Home page
+05-atlas.jpg        1400 x 2250    Atlas
+06-routes.jpg       1400 x 2040    Rotas e estações
+07-mobile.jpg       1400 x 2220    Mobile
+08-system.jpg       1400 x 2100    Admin, journal e contato
+09-closing.jpg      1400 x 1600    Fechamento
+
+Como publicar
+-------------
+1. Abra o Behance e escolha "Share Work" > "Project".
+2. Título: Kuroki Tours — Digital Field Guides for Japan
+3. Categoria: Web Design.
+4. Suba os nove JPGs na ordem acima. O 01 vira a capa do projeto; ajuste o crop para
+   manter o título "Japan, without the guesswork." dentro do quadro.
+5. Copie a descrição da seção 2 do arquivo COPY-DECK.md.
+6. Tags (use as 10 primeiras se o Behance limitar):
+   Japan, Travel, Web Design, UI/UX, Editorial Design, Typography, Art Direction,
+   HTML/CSS, Field Guide, Concept, Tourism, Front-End, Responsive Design, Map, Japan Travel.
+7. Ferramentas sugeridas: Figma, HTML, CSS, JavaScript. Ajuste para o seu fluxo real.
+8. Antes de publicar, troque [Your name] pelo seu nome na linha de créditos.
+9. Confira o aviso de projeto conceitual e os créditos de fotografia.
+
+Texto e créditos
+----------------
+A descrição completa (em inglês), os textos alternativos, as legendas opcionais e um resumo
+em português estão em COPY-DECK.md.
+
+Observações
+-----------
+- A Kuroki Tours é um projeto conceitual; não é uma agência real nem um serviço de reservas.
+- Fotografia: Unsplash e Wikimedia Commons. Créditos completos em
+  https://i-am-just-a-little-stone.github.io/kuroki-tours/credits.html
+- Tipo: Fraunces, Plus Jakarta Sans e IBM Plex Mono.
+- Site: https://i-am-just-a-little-stone.github.io/kuroki-tours/
+- O PDF tem 9 páginas e serve para revisão; o upload no Behance é feito com os JPGs.
+
+Arquivos
+--------
+01-cover.jpg ... 09-closing.jpg   pranchas para upload
+contact-sheet.jpg                 visão geral das nove pranchas
+Kuroki_Tours_Behance.pdf          PDF de revisão (9 páginas)
+COPY-DECK.md                      título, descrição, tags, alt text e legendas
+LEIA-ME.txt                       este arquivo

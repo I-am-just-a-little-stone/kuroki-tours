@@ -1,0 +1,1181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuroki Tours — Digital Field Guides / Behance case study</title>
+<style>
+  @font-face {
+    font-family: "Fraunces";
+    src: url("assets/fonts/Fraunces-Variable.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Fraunces";
+    src: url("assets/fonts/Fraunces-Italic-Variable.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: italic;
+  }
+  @font-face {
+    font-family: "Jakarta";
+    src: url("assets/fonts/PlusJakartaSans-Variable.ttf") format("truetype");
+    font-weight: 200 800;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Plex";
+    src: url("assets/fonts/IBMPlexMono-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+  }
+
+  :root {
+    --ink: #0b1b2b;
+    --ink-2: #142b40;
+    --ink-deep: #07131f;
+    --paper: #f4f0e6;
+    --paper-2: #ece6d8;
+    --paper-3: #e5ddcc;
+    --red: #d6202a;
+    --season: #b9472a;
+    --muted: #687273;
+    --muted-dark: rgba(244, 240, 230, 0.58);
+    --line: rgba(11, 27, 43, 0.16);
+    --line-light: rgba(244, 240, 230, 0.18);
+    --margin: 80px;
+  }
+
+  * { box-sizing: border-box; }
+  html { background: #171717; }
+  body {
+    margin: 0;
+    background: #171717;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 0;
+  }
+  img { max-width: 100%; }
+  figure { margin: 0; }
+  h1, h2, h3, p { margin: 0; }
+
+  .board {
+    position: relative;
+    width: 1400px;
+    overflow: hidden;
+    isolation: isolate;
+    font-family: "Jakarta", sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+  }
+  .board::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("assets/grain.png");
+    background-repeat: repeat;
+    opacity: 0.42;
+    mix-blend-mode: soft-light;
+    pointer-events: none;
+    z-index: 30;
+  }
+  .board.bg-ink {
+    background:
+      radial-gradient(110% 80% at 84% 0%, #17334b 0%, #0c1d2e 48%, #07131f 100%);
+    color: var(--paper);
+  }
+  .board.bg-paper {
+    background: linear-gradient(180deg, #f7f3ea 0%, #f1ecdf 100%);
+  }
+  .board.bg-paper2 {
+    background: linear-gradient(180deg, #f0eadc 0%, #e8e0cf 100%);
+  }
+
+  .arc {
+    position: absolute;
+    width: 900px;
+    height: 900px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    top: -420px;
+    right: -230px;
+    pointer-events: none;
+  }
+  .bg-ink .arc { border-color: rgba(244, 240, 230, 0.09); }
+
+  .top {
+    position: absolute;
+    top: 40px;
+    left: var(--margin);
+    right: var(--margin);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 10;
+  }
+  .top img { height: 30px; width: auto; display: block; }
+  .top .mono { opacity: 0.62; }
+
+  .foot {
+    position: absolute;
+    left: var(--margin);
+    right: var(--margin);
+    bottom: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    color: rgba(11, 27, 43, 0.48);
+    z-index: 10;
+  }
+  .bg-ink .foot {
+    border-top-color: var(--line-light);
+    color: var(--muted-dark);
+  }
+
+  .mono {
+    font-family: "Plex", monospace;
+    font-size: 11px;
+    line-height: 1.5;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .mono--sm { font-size: 9.5px; letter-spacing: 0.15em; }
+  .mono--lg { font-size: 13px; letter-spacing: 0.18em; }
+
+  .serif {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 520;
+    font-variation-settings: "opsz" 144, "SOFT" 0, "WONK" 1;
+    letter-spacing: -0.035em;
+  }
+  .serif em {
+    font-style: italic;
+    font-weight: 480;
+    letter-spacing: -0.025em;
+  }
+
+  .chapter {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: rgba(11, 27, 43, 0.62);
+  }
+  .chapter::before {
+    content: "";
+    display: block;
+    width: 30px;
+    height: 2px;
+    background: var(--red);
+  }
+  .bg-ink .chapter { color: rgba(244, 240, 230, 0.62); }
+
+  .dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--red);
+    margin-right: 10px;
+    vertical-align: 2px;
+  }
+
+  .lead {
+    font-size: 21px;
+    line-height: 1.55;
+    color: rgba(11, 27, 43, 0.68);
+    font-weight: 400;
+  }
+  .bg-ink .lead { color: rgba(244, 240, 230, 0.68); }
+
+  .body {
+    font-size: 16px;
+    line-height: 1.6;
+    color: rgba(11, 27, 43, 0.66);
+    font-weight: 400;
+  }
+  .bg-ink .body { color: rgba(244, 240, 230, 0.68); }
+
+  .rule { width: 100%; height: 1px; background: var(--line); }
+  .bg-ink .rule { background: var(--line-light); }
+
+  .frame { display: block; width: 100%; height: auto; }
+  .frame--dark {
+    filter:
+      drop-shadow(0 0 1px rgba(244, 240, 230, 0.28))
+      drop-shadow(0 42px 70px rgba(0, 0, 0, 0.48));
+  }
+  .frame--light {
+    filter:
+      drop-shadow(0 0 1px rgba(11, 27, 43, 0.18))
+      drop-shadow(0 34px 60px rgba(11, 27, 43, 0.22));
+  }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-family: "Plex", monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(11, 27, 43, 0.48);
+  }
+  .tag::before {
+    content: "";
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--red);
+  }
+  .bg-ink .tag { color: var(--muted-dark); }
+
+  .caption {
+    font-family: "Plex", monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: rgba(11, 27, 43, 0.48);
+  }
+  .bg-ink .caption { color: var(--muted-dark); }
+
+  /* 01 — cover */
+  .cover { height: 1780px; }
+  .cover-photo { position: absolute; inset: 0; overflow: hidden; }
+  .cover-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 42%;
+    filter: saturate(0.82) contrast(1.05) brightness(0.9);
+  }
+  .cover-shade {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, rgba(7, 19, 31, 0.96) 0%, rgba(7, 19, 31, 0.76) 40%, rgba(7, 19, 31, 0.18) 72%, rgba(7, 19, 31, 0.58) 100%),
+      linear-gradient(180deg, rgba(7, 19, 31, 0.18) 0%, rgba(7, 19, 31, 0.04) 46%, rgba(7, 19, 31, 0.94) 100%);
+  }
+  .cover-copy {
+    position: absolute;
+    left: var(--margin);
+    top: 224px;
+    width: 900px;
+    z-index: 5;
+  }
+  .cover h1 {
+    margin-top: 34px;
+    font-size: 154px;
+    line-height: 0.86;
+  }
+  .cover h1 em { letter-spacing: -0.03em; }
+  .cover-sub {
+    margin-top: 38px;
+    width: 540px;
+    color: rgba(244, 240, 230, 0.74);
+  }
+  .cover-stats {
+    display: flex;
+    gap: 26px;
+    margin-top: 32px;
+    color: rgba(244, 240, 230, 0.58);
+  }
+  .cover-devices { position: absolute; inset: 0; z-index: 4; }
+  .cover-browser {
+    position: absolute;
+    left: 470px;
+    top: 900px;
+    width: 850px;
+  }
+  .cover-phone {
+    position: absolute;
+    left: 1110px;
+    top: 1120px;
+    width: 224px;
+  }
+  .cover-meta {
+    position: absolute;
+    left: var(--margin);
+    top: 1604px;
+    width: 640px;
+    z-index: 8;
+    display: flex;
+    gap: 30px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(244, 240, 230, 0.22);
+  }
+  .cover-meta div { flex: 1; }
+  .cover-meta .k {
+    color: rgba(244, 240, 230, 0.42);
+    margin-bottom: 7px;
+  }
+  .cover-meta .v {
+    color: rgba(244, 240, 230, 0.76);
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  /* 02 — brief */
+  .brief { height: 1600px; }
+  .brief-copy { position: absolute; left: var(--margin); top: 178px; width: 1200px; }
+  .brief h2 { font-size: 94px; line-height: 0.94; }
+  .brief .lead { width: 780px; margin-top: 30px; }
+  .brief-cols {
+    position: absolute;
+    left: var(--margin);
+    right: var(--margin);
+    top: 560px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 72px;
+  }
+  .brief-col .mono { color: rgba(11, 27, 43, 0.46); margin-bottom: 15px; }
+  .brief-col .body { max-width: 540px; }
+  .numbers {
+    position: absolute;
+    left: var(--margin);
+    right: var(--margin);
+    top: 790px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+  }
+  .number .n {
+    font-family: "Fraunces", Georgia, serif;
+    font-variation-settings: "opsz" 144, "SOFT" 0, "WONK" 1;
+    font-size: 72px;
+    font-weight: 500;
+    letter-spacing: -0.04em;
+    line-height: 0.9;
+  }
+  .number .l { margin-top: 10px; font-size: 9.5px; letter-spacing: 0.15em; color: rgba(11, 27, 43, 0.5); text-transform: uppercase; font-family: "Plex", monospace; }
+  .photo-strip {
+    position: absolute;
+    left: var(--margin);
+    right: var(--margin);
+    top: 1010px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .photo-strip figure { position: relative; }
+  .photo-strip img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    display: block;
+    filter: saturate(0.9);
+  }
+  .photo-strip figcaption { display: flex; justify-content: space-between; gap: 14px; margin-top: 10px; }
+  .photo-strip .caption:last-child { color: rgba(11, 27, 43, 0.34); }
+
+  /* 03 — identity */
+  .identity { height: 2000px; }
+  .identity-head { position: absolute; left: var(--margin); top: 178px; width: 1120px; }
+  .identity h2 { font-size: 96px; line-height: 0.94; }
+  .identity .lead { width: 620px; margin-top: 30px; }
+  .identity-panels {
+    position: absolute;
+    left: var(--margin);
+    right: var(--margin);
+    top: 500px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .panel-mark {
+    height: 620px;
+    background: var(--ink);
+    color: var(--paper);
+    position: relative;
+    overflow: hidden;
+    padding: 30px;
+  }
+  .panel-mark::before {
+    content: "";
+    position: absolute;
+    width: 540px;
+    height: 540px;
+    border: 1px solid rgba(244, 240, 230, 0.1);
+    border-radius: 50%;
+    right: -160px;
+    bottom: -210px;
+  }
+  .panel-mark .panel-label { color: rgba(244, 240, 230, 0.5); }
+  .panel-mark .mark {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 260px;
+    transform: translate(-50%, -52%);
+  }
+  .panel-mark .wordmark {
+    position: absolute;
+    left: 30px;
+    bottom: 28px;
+    width: 250px;
+    opacity: 0.9;
+  }
+  .panel-type {
+    height: 620px;
+    background: var(--paper-2);
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+  }
+  .panel-type .panel-label { color: rgba(11, 27, 43, 0.46); }
+  .panel-type .aa {
+    font-family: "Fraunces", Georgia, serif;
+    font-variation-settings: "opsz" 144, "SOFT" 0, "WONK" 1;
+    font-size: 220px;
+    line-height: 0.8;
+    margin-top: 34px;
+    letter-spacing: -0.07em;
+  }
+  .panel-type .type-name {
+    margin-top: 20px;
+    font-size: 32px;
+    font-family: "Jakarta", sans-serif;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+  .panel-type .alphabet {
+    margin-top: 10px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: rgba(11, 27, 43, 0.62);
+  }
+  .panel-type .panel-sample {
+    margin-top: 24px;
+    max-width: 440px;
+    font-family: "Fraunces", Georgia, serif;
+    font-variation-settings: "opsz" 144, "SOFT" 0, "WONK" 1;
+    font-size: 26px;
+    line-height: 1.22;
+    letter-spacing: -0.025em;
+    color: rgba(11, 27, 43, 0.82);
+  }
+  .panel-type .panel-sample em { font-style: italic; }
+  .panel-type .spec {
+    position: absolute;
+    left: 30px;
+    right: 30px;
+    bottom: 26px;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--line);
+    padding-top: 11px;
+    color: rgba(11, 27, 43, 0.5);
+  }
+  .palette {
+    position: absolute;
+    left: var(--margin);
+    right: var(--margin);
+    top: 1165px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+  }
+  .swatch { height: 150px; position: relative; border: 1px solid rgba(11, 27, 43, 0.08); }
+  .swatch .hex { position: absolute; left: 12px; bottom: 10px; color: rgba(244, 240, 230, 0.7); }
+  .swatch.light .hex { color: rgba(11, 27, 43, 0.55); }
+  .swatch .name { position: absolute; left: 12px; top: 10px; color: rgba(244, 240, 230, 0.6); }
+  .swatch.light .name { color: rgba(11, 27, 43, 0.5); }
+  .grid-panel {
+    position: absolute;
+    left: var(--margin);
+    right: var(--margin);
+    top: 1360px;
+    height: 300px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    background-image: repeating-linear-gradient(90deg, transparent 0, transparent calc((100% / 12) - 1px), rgba(11, 27, 43, 0.12) calc((100% / 12) - 1px), rgba(11, 27, 43, 0.12) calc(100% / 12));
+    position: absolute;
+  }
+  .grid-panel .grid-copy {
+    position: absolute;
+    left: 0;
+    top: 16px;
+    color: rgba(11, 27, 43, 0.52);
+  }
+  .grid-demo {
+    position: absolute;
+    left: 24px;
+    right: 24px;
+    top: 58px;
+    bottom: 20px;
+  }
+  .grid-headline {
+    width: 620px;
+    font-size: 46px;
+    line-height: 0.98;
+  }
+  .grid-body {
+    width: 430px;
+    margin-top: 14px;
+    font-size: 13px;
+    line-height: 1.55;
+    color: rgba(11, 27, 43, 0.58);
+  }
+  .grid-photo {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 300px;
+    height: 200px;
+    overflow: hidden;
+  }
+  .grid-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: saturate(0.88) contrast(1.02);
+  }
+  .grid-panel .grid-red {
+    position: absolute;
+    left: calc(100% / 12 * 7);
+    top: 0;
+    width: calc(100% / 12);
+    height: 100%;
+    background: rgba(214, 32, 42, 0.08);
+    border-left: 1px solid rgba(214, 32, 42, 0.35);
+    border-right: 1px solid rgba(214, 32, 42, 0.35);
+  }
+  .identity-note {
+    position: absolute;
+    left: var(--margin);
+    top: 1710px;
+    width: 760px;
+    font-family: "Fraunces", Georgia, serif;
+    font-variation-settings: "opsz" 144, "SOFT" 0, "WONK" 1;
+    font-style: italic;
+    font-weight: 480;
+    font-size: 42px;
+    line-height: 1.16;
+    letter-spacing: -0.025em;
+  }
+
+  /* 04 — desktop */
+  .desktop { height: 2020px; }
+  .desktop-head { position: absolute; left: var(--margin); top: 178px; width: 1080px; }
+  .desktop h2 { font-size: 98px; line-height: 0.93; }
+  .desktop .lead { width: 700px; margin-top: 30px; }
+  .desktop-frame {
+    position: absolute;
+    left: 100px;
+    top: 500px;
+    width: 1200px;
+  }
+  .callouts {
+    position: absolute;
+    left: var(--margin);
+    right: var(--margin);
+    top: 1450px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 56px;
+  }
+  .callout { border-top: 1px solid var(--line-light); padding-top: 16px; }
+  .callout .mono { color: rgba(244, 240, 230, 0.42); margin-bottom: 10px; }
+  .callout .body { max-width: 330px; }
+  .desktop-quote {
+    position: absolute;
+    left: var(--margin);
+    right: var(--margin);
+    top: 1710px;
+    border-top: 1px solid var(--line-light);
+    padding-top: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+  }
+  .desktop-quote .q {
+    font-family: "Fraunces", Georgia, serif;
+    font-variation-settings: "opsz" 144, "SOFT" 0, "WONK" 1;
+    font-size: 66px;
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+    width: 800px;
+  }
+  .desktop-quote .q em { font-style: italic; font-weight: 480; }
+  .desktop-quote .aside { width: 290px; color: var(--muted-dark); margin-top: 8px; }
+
+  /* 05 — atlas */
+  .atlas { height: 2250px; }
+  .atlas-head { position: absolute; left: var(--margin); top: 178px; width: 1080px; }
+  .atlas h2 { font-size: 98px; line-height: 0.93; }
+  .atlas .lead { width: 700px; margin-top: 30px; }
+  .atlas-frame { position: absolute; left: var(--margin); top: 470px; width: 1240px; }
+  .atlas-lower { position: absolute; left: var(--margin); right: var(--margin); top: 1510px; display: flex; gap: 50px; }
+  .atlas-notes { width: 370px; padding-top: 4px; }
+  .atlas-notes .mono { color: rgba(11, 27, 43, 0.44); margin-bottom: 12px; }
+  .atlas-note-row { border-top: 1px solid var(--line); padding: 13px 0 15px; display: flex; justify-content: space-between; gap: 12px; }
+  .atlas-note-row .k { font-size: 13px; font-weight: 500; }
+  .atlas-note-row .v { font-family: "Plex", monospace; font-size: 9px; letter-spacing: 0.12em; color: rgba(11, 27, 43, 0.44); text-transform: uppercase; text-align: right; max-width: 160px; line-height: 1.5; }
+  .atlas-map { width: 820px; margin-left: auto; }
+
+  /* 06 — routes */
+  .routes { height: 2040px; }
+  .routes-head { position: absolute; left: var(--margin); top: 178px; width: 1080px; }
+  .routes h2 { font-size: 96px; line-height: 0.93; }
+  .routes .lead { width: 700px; margin-top: 30px; }
+  .routes-frame { position: absolute; left: var(--margin); top: 470px; width: 840px; }
+  .route-list { position: absolute; left: 970px; right: var(--margin); top: 490px; }
+  .route-list .mono { color: rgba(11, 27, 43, 0.44); }
+  .route-row { border-top: 1px solid var(--line); padding: 18px 0 17px; }
+  .route-row:last-of-type { border-bottom: 1px solid var(--line); }
+  .route-row .name { display: flex; justify-content: space-between; gap: 12px; font-size: 22px; font-weight: 500; }
+  .route-row .detail { margin-top: 5px; font-size: 13px; color: rgba(11, 27, 43, 0.5); }
+  .route-row .region { margin-top: 7px; color: rgba(11, 27, 43, 0.38); }
+  .route-row .price { font-family: "Plex", monospace; font-size: 12px; letter-spacing: 0.08em; }
+  .route-foot { margin-top: 18px; color: rgba(11, 27, 43, 0.5); }
+  .season-quote {
+    position: absolute;
+    left: var(--margin);
+    top: 1190px;
+    width: 300px;
+    font-family: "Fraunces", Georgia, serif;
+    font-variation-settings: "opsz" 144, "SOFT" 0, "WONK" 1;
+    font-style: italic;
+    font-weight: 480;
+    font-size: 38px;
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+  }
+  .season-list { position: absolute; left: var(--margin); top: 1450px; width: 300px; }
+  .season-row { display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--line); padding: 12px 0; }
+  .season-row i { width: 16px; height: 16px; display: block; }
+  .season-row span { font-family: "Plex", monospace; font-size: 9.5px; letter-spacing: 0.13em; text-transform: uppercase; color: rgba(11, 27, 43, 0.52); }
+  .tablet-frame { position: absolute; left: 470px; top: 1160px; width: 560px; }
+
+  /* 07 — mobile */
+  .mobile { height: 2220px; }
+  .mobile-head { position: absolute; left: var(--margin); top: 178px; width: 1120px; }
+  .mobile h2 { font-size: 104px; line-height: 0.92; }
+  .mobile .lead { width: 650px; margin-top: 28px; }
+  .mobile-stage {
+    position: absolute;
+    left: var(--margin);
+    right: var(--margin);
+    top: 500px;
+    height: 1050px;
+    background: linear-gradient(180deg, #f7f3ea 0%, #ece6d8 100%);
+    overflow: hidden;
+  }
+  .mobile-stage::before {
+    content: "";
+    position: absolute;
+    width: 800px;
+    height: 800px;
+    border: 1px solid rgba(11, 27, 43, 0.08);
+    border-radius: 50%;
+    left: 50%;
+    top: 56%;
+    transform: translate(-50%, -50%);
+  }
+  .phone { position: absolute; width: 340px; }
+  .phone--home { left: 45px; top: 92px; }
+  .phone--kyoto { left: 450px; top: 218px; }
+  .phone--imersao { left: 855px; top: 92px; }
+  .phone-label { position: absolute; color: rgba(11, 27, 43, 0.44); }
+  .phone-label--home { left: 45px; top: 30px; }
+  .phone-label--kyoto { left: 450px; top: 156px; }
+  .phone-label--imersao { left: 855px; top: 30px; }
+  .phone-caption { position: absolute; bottom: 26px; color: rgba(11, 27, 43, 0.42); }
+  .phone-caption--home { left: 45px; }
+  .phone-caption--kyoto { left: 450px; }
+  .phone-caption--imersao { left: 855px; }
+  .mobile-quote { position: absolute; left: var(--margin); right: var(--margin); top: 1660px; display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; }
+  .mobile-quote .q { font-family: "Fraunces", Georgia, serif; font-variation-settings: "opsz" 144, "SOFT" 0, "WONK" 1; font-size: 72px; line-height: 0.98; letter-spacing: -0.035em; width: 820px; }
+  .mobile-quote .q em { font-style: italic; font-weight: 480; }
+  .mobile-quote .aside { width: 280px; color: var(--muted-dark); }
+  .mobile-stats { position: absolute; left: var(--margin); right: var(--margin); top: 1980px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; border-top: 1px solid var(--line-light); padding-top: 18px; }
+  .mobile-stats .mono { color: rgba(244, 240, 230, 0.42); }
+  .mobile-stats .v { margin-top: 5px; color: rgba(244, 240, 230, 0.8); font-size: 15px; }
+
+  /* 08 — system */
+  .system { height: 2100px; }
+  .system-head { position: absolute; left: var(--margin); top: 178px; width: 1080px; }
+  .system h2 { font-size: 96px; line-height: 0.93; }
+  .system .lead { width: 700px; margin-top: 30px; }
+  .system-panel { position: absolute; left: var(--margin); right: var(--margin); top: 470px; height: 770px; background: var(--ink); color: var(--paper); overflow: hidden; }
+  .system-panel::before { content: ""; position: absolute; width: 600px; height: 600px; border: 1px solid rgba(244, 240, 230, 0.1); border-radius: 50%; right: -220px; bottom: -310px; }
+  .admin-frame { position: absolute; left: 40px; top: 54px; width: 830px; }
+  .system-copy { position: absolute; left: 930px; right: 40px; top: 54px; }
+  .system-copy .mono { color: rgba(244, 240, 230, 0.44); }
+  .system-copy h3 { margin-top: 18px; font-family: "Fraunces", Georgia, serif; font-variation-settings: "opsz" 144, "SOFT" 0, "WONK" 1; font-size: 46px; line-height: 1; letter-spacing: -0.03em; }
+  .system-copy .body { margin-top: 16px; color: rgba(244, 240, 230, 0.68); }
+  .system-list { margin-top: 28px; border-top: 1px solid var(--line-light); }
+  .system-list div { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line-light); padding: 11px 0; color: rgba(244, 240, 230, 0.7); font-size: 12px; }
+  .system-list span:last-child { color: rgba(244, 240, 230, 0.38); font-family: "Plex", monospace; font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; }
+  .system-strip { position: absolute; left: var(--margin); right: var(--margin); top: 1320px; display: grid; grid-template-columns: 260px 520px 340px; gap: 60px; align-items: end; }
+  .system-strip figure { position: relative; }
+  .system-strip .caption { margin-top: 12px; }
+  .system-strip .journal { width: 260px; }
+  .system-strip .contact { width: 520px; }
+  .system-strip .seasonal { width: 340px; }
+  .system-note { position: absolute; left: var(--margin); right: var(--margin); top: 1935px; border-top: 1px solid var(--line); padding-top: 18px; display: flex; justify-content: space-between; gap: 30px; color: rgba(11, 27, 43, 0.5); }
+
+  /* 09 — closing */
+  .closing { height: 1600px; }
+  .closing-photo { position: absolute; inset: 0; overflow: hidden; }
+  .closing-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; filter: saturate(0.82) brightness(0.72); }
+  .closing-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7, 19, 31, 0.94) 0%, rgba(7, 19, 31, 0.64) 48%, rgba(7, 19, 31, 0.25) 100%), linear-gradient(180deg, rgba(7, 19, 31, 0.12) 0%, rgba(7, 19, 31, 0.18) 55%, rgba(7, 19, 31, 0.96) 100%); }
+  .closing-copy { position: absolute; left: var(--margin); top: 240px; width: 940px; z-index: 5; }
+  .closing h2 { font-size: 132px; line-height: 0.88; }
+  .closing-sub { margin-top: 30px; width: 540px; color: rgba(244, 240, 230, 0.7); }
+  .closing-url { position: absolute; left: var(--margin); top: 812px; z-index: 5; color: rgba(244, 240, 230, 0.88); }
+  .closing-url .url { font-family: "Plex", monospace; font-size: 17px; letter-spacing: 0.03em; margin-top: 10px; }
+  .closing-url .closing-note { margin-top: 12px; color: rgba(244, 240, 230, 0.44); }
+  .closing-panel { position: absolute; left: var(--margin); right: var(--margin); bottom: 70px; background: var(--paper); color: var(--ink); padding: 34px 34px 30px; z-index: 8; display: flex; justify-content: space-between; gap: 40px; }
+  .closing-panel .logo { height: 34px; }
+  .closing-credits { display: flex; gap: 40px; flex: 1; justify-content: flex-end; }
+  .closing-credits div { min-width: 150px; }
+  .closing-credits .k { color: rgba(11, 27, 43, 0.42); margin-bottom: 7px; }
+  .closing-credits .v { font-size: 12px; line-height: 1.5; color: rgba(11, 27, 43, 0.72); }
+</style>
+</head>
+<body>
+
+<!-- 01 COVER -->
+<section class="board bg-ink cover" id="board-01" data-export="01-cover">
+  <div class="cover-photo">
+    <img src="assets/img/tokyo-night-2400.jpg" alt="Tokyo at night, seen from above">
+  </div>
+  <div class="cover-shade"></div>
+  <div class="arc"></div>
+
+  <header class="top">
+    <img src="assets/logo-paper.png" alt="Kuroki Tours">
+    <div class="mono">Case study · 2026/27</div>
+  </header>
+
+  <div class="cover-copy">
+    <div class="chapter mono">Digital field guides / Japan</div>
+    <h1 class="serif">Japan,<br>without the<br><em>guesswork.</em></h1>
+    <p class="lead cover-sub">A digital field guide, atlas and trip-planning system for independent travel in Japan.</p>
+    <div class="cover-stats mono mono--sm">
+      <span><span class="dot"></span>09 regions</span>
+      <span>209 places</span>
+      <span>69 field guides</span>
+    </div>
+  </div>
+
+  <div class="cover-devices">
+    <img class="frame frame--dark cover-browser" src="assets/frames/home-desktop.png" alt="Kuroki Tours home page on a desktop browser">
+    <img class="frame frame--dark cover-phone" src="assets/frames/home-mobile.png" alt="Kuroki Tours home page on a phone">
+  </div>
+
+  <div class="cover-meta">
+    <div>
+      <div class="k mono mono--sm">Project</div>
+      <div class="v">Kuroki Tours<br>Digital field guides</div>
+    </div>
+    <div>
+      <div class="k mono mono--sm">Role</div>
+      <div class="v">Art direction<br>UI/UX · build</div>
+    </div>
+    <div>
+      <div class="k mono mono--sm">Status</div>
+      <div class="v">Concept / live build<br>HTML · CSS · JS</div>
+    </div>
+  </div>
+
+  <footer class="foot mono mono--sm">
+    <span>Kuroki Tours · case study</span>
+    <span>01 / 09</span>
+  </footer>
+</section>
+
+<!-- 02 BRIEF -->
+<section class="board bg-paper brief" id="board-02" data-export="02-brief">
+  <div class="arc"></div>
+  <header class="top">
+    <img src="assets/logo-ink.png" alt="Kuroki Tours">
+    <div class="mono">Case study · 2026/27</div>
+  </header>
+
+  <div class="brief-copy">
+    <div class="chapter mono">01 / The brief</div>
+    <h2 class="serif">Most Japan guides give you a list.<br>Kuroki gives you <em>a point of view.</em></h2>
+    <p class="lead">A self-initiated travel concept for people who want to go independently, but not blindly. Nine regions, 209 mapped places and 69 field guides, written like a friend lives there.</p>
+  </div>
+
+  <div class="brief-cols">
+    <div class="brief-col">
+      <div class="mono">Task</div>
+      <p class="body">Make a country feel navigable without flattening it into a checklist. Give independent travellers the confidence to choose a region, a season and a route — and the detail to make it real.</p>
+    </div>
+    <div class="brief-col">
+      <div class="mono">Result</div>
+      <p class="body">A live, self-initiated build: nine regional chapters, an interactive atlas, transparent routes, a field-guide library and a studio admin that runs without a database.</p>
+    </div>
+  </div>
+
+  <div class="numbers">
+    <div class="number"><div class="n">09</div><div class="l">Regions</div></div>
+    <div class="number"><div class="n">209</div><div class="l">Mapped places</div></div>
+    <div class="number"><div class="n">69</div><div class="l">Field guides</div></div>
+    <div class="number"><div class="n">137</div><div class="l">HTML pages</div></div>
+  </div>
+
+  <div class="photo-strip">
+    <figure>
+      <img src="assets/img/tokyo-night-2400.jpg" alt="Tokyo at night">
+      <figcaption><span class="caption">Tokyo / after dark</span><span class="caption">Kanto</span></figcaption>
+    </figure>
+    <figure>
+      <img src="assets/img/kyoto-lane-2400.jpg" alt="A lane in Kyoto">
+      <figcaption><span class="caption">Kyoto / before eight</span><span class="caption">Kansai</span></figcaption>
+    </figure>
+    <figure>
+      <img src="assets/img/fuji-dawn-2400.jpg" alt="Mount Fuji at dawn">
+      <figcaption><span class="caption">Fuji / at dawn</span><span class="caption">Chubu</span></figcaption>
+    </figure>
+  </div>
+
+  <footer class="foot mono mono--sm">
+    <span>Kuroki Tours · case study</span>
+    <span>02 / 09</span>
+  </footer>
+</section>
+
+<!-- 03 IDENTITY -->
+<section class="board bg-paper identity" id="board-03" data-export="03-identity">
+  <div class="arc"></div>
+  <header class="top">
+    <img src="assets/logo-ink.png" alt="Kuroki Tours">
+    <div class="mono">Case study · 2026/27</div>
+  </header>
+
+  <div class="identity-head">
+    <div class="chapter mono">02 / Identity</div>
+    <h2 class="serif">An editorial system,<br><em>not a template.</em></h2>
+    <p class="lead">Paper, ink, one vermilion signal. Fraunces does the talking; Jakarta keeps it readable; Plex Mono measures the distance.</p>
+  </div>
+
+  <div class="identity-panels">
+    <div class="panel-mark">
+      <div class="panel-label mono">The mark</div>
+      <img class="mark" src="assets/symbol-paper.png" alt="Kuroki Tours symbol">
+      <img class="wordmark" src="assets/logo-paper.png" alt="Kuroki Tours wordmark">
+    </div>
+    <div class="panel-type">
+      <div class="panel-label mono">The voice</div>
+      <div class="aa">Aa</div>
+      <div class="type-name">Fraunces</div>
+      <div class="alphabet">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 — .,:;!?</div>
+      <div class="panel-sample">Kyoto, before eight.<br><em>No itinerary required.</em></div>
+      <div class="spec mono mono--sm">
+        <span>Display</span><span>144 opsz / 520</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="palette">
+    <div class="swatch" style="background:#0b1b2b"><div class="name mono mono--sm">Ink</div><div class="hex mono mono--sm">#0B1B2B</div></div>
+    <div class="swatch light" style="background:#f4f0e6"><div class="name mono mono--sm">Paper</div><div class="hex mono mono--sm">#F4F0E6</div></div>
+    <div class="swatch light" style="background:#ece6d8"><div class="name mono mono--sm">Paper 2</div><div class="hex mono mono--sm">#ECE6D8</div></div>
+    <div class="swatch" style="background:#d6202a"><div class="name mono mono--sm">Vermilion</div><div class="hex mono mono--sm">#D6202A</div></div>
+    <div class="swatch" style="background:#b9472a"><div class="name mono mono--sm">Season</div><div class="hex mono mono--sm">#B9472A</div></div>
+  </div>
+
+  <div class="grid-panel">
+    <div class="grid-copy mono mono--sm">12 columns / 20 px gutter / 80 px margins</div>
+    <div class="grid-red"></div>
+    <div class="grid-demo">
+      <div class="grid-headline serif">One grid,<br>every page.</div>
+      <div class="grid-body">Headlines hold seven columns; field notes and captions keep to the last four. Nothing floats.</div>
+      <figure class="grid-photo"><img src="assets/img/fuji-dawn-2400.jpg" alt="Mount Fuji at dawn"></figure>
+    </div>
+  </div>
+
+  <div class="identity-note">“The page should feel like a well-printed guide, not a booking engine.”</div>
+
+  <footer class="foot mono mono--sm">
+    <span>Kuroki Tours · case study</span>
+    <span>03 / 09</span>
+  </footer>
+</section>
+
+<!-- 04 DESKTOP -->
+<section class="board bg-ink desktop" id="board-04" data-export="04-desktop">
+  <div class="arc"></div>
+  <header class="top">
+    <img src="assets/logo-paper.png" alt="Kuroki Tours">
+    <div class="mono">Case study · 2026/27</div>
+  </header>
+
+  <div class="desktop-head">
+    <div class="chapter mono">03 / The home page</div>
+    <h2 class="serif">A front door that behaves<br><em>like a field guide.</em></h2>
+    <p class="lead">The home page opens on a season, not a slideshow. The hero changes with the year; the numbers stay honest.</p>
+  </div>
+
+  <img class="frame frame--dark desktop-frame" src="assets/frames/home-desktop.png" alt="Kuroki Tours home page on desktop">
+
+  <div class="callouts">
+    <div class="callout">
+      <div class="mono">01 / Seasonal hero</div>
+      <p class="body">Spring, summer, autumn and winter each get their own light, accent and field note. The season chip in the header changes the whole page.</p>
+    </div>
+    <div class="callout">
+      <div class="mono">02 / One search</div>
+      <p class="body">209 places across nine regions, with a single search that knows the difference between a place, a season and a mood.</p>
+    </div>
+    <div class="callout">
+      <div class="mono">03 / Editorial proof</div>
+      <p class="body">The numbers are not decoration: 09 regions, 209 places and 69 field guides are the navigation, the promise and the index.</p>
+    </div>
+  </div>
+
+  <div class="desktop-quote">
+    <div class="q">“The country is the interface. The site just gets out of the way.”</div>
+    <div class="aside mono mono--sm">A home page built around place, season and pace — not a carousel of offers.</div>
+  </div>
+
+  <footer class="foot mono mono--sm">
+    <span>Kuroki Tours · case study</span>
+    <span>04 / 09</span>
+  </footer>
+</section>
+
+<!-- 05 ATLAS -->
+<section class="board bg-paper atlas" id="board-05" data-export="05-atlas">
+  <div class="arc"></div>
+  <header class="top">
+    <img src="assets/logo-ink.png" alt="Kuroki Tours">
+    <div class="mono">Case study · 2026/27</div>
+  </header>
+
+  <div class="atlas-head">
+    <div class="chapter mono">04 / The atlas</div>
+    <h2 class="serif">209 places,<br><em>properly edited.</em></h2>
+    <p class="lead">Every destination in one atlas. Filter by region or mood, search for a place, then hand the last mile to Google Maps.</p>
+  </div>
+
+  <img class="frame frame--light atlas-frame" src="assets/frames/destinations-desktop.png" alt="Kuroki Tours destinations atlas on desktop">
+
+  <div class="atlas-lower">
+    <div class="atlas-notes">
+      <div class="mono">The index</div>
+      <div class="atlas-note-row"><span class="k">Regions</span><span class="v">09 / Hokkaido to Okinawa</span></div>
+      <div class="atlas-note-row"><span class="k">Places</span><span class="v">209 / mapped &amp; noted</span></div>
+      <div class="atlas-note-row"><span class="k">Filters</span><span class="v">Region + mood</span></div>
+      <div class="atlas-note-row"><span class="k">Last mile</span><span class="v">Google Maps handoff</span></div>
+      <div class="atlas-note-row"><span class="k">Tiles</span><span class="v">OpenStreetMap / no login</span></div>
+    </div>
+    <img class="frame frame--light atlas-map" src="assets/frames/map-desktop-light.png" alt="Kuroki Tours live map on desktop">
+  </div>
+
+  <footer class="foot mono mono--sm">
+    <span>Kuroki Tours · case study</span>
+    <span>05 / 09</span>
+  </footer>
+</section>
+
+<!-- 06 ROUTES -->
+<section class="board bg-paper2 routes" id="board-06" data-export="06-routes">
+  <div class="arc"></div>
+  <header class="top">
+    <img src="assets/logo-ink.png" alt="Kuroki Tours">
+    <div class="mono">Case study · 2026/27</div>
+  </header>
+
+  <div class="routes-head">
+    <div class="chapter mono">05 / Routes &amp; seasons</div>
+    <h2 class="serif">Three ways in.<br><em>Four seasons.</em></h2>
+    <p class="lead">Choose by time and pace, not by how many stops you can collect. The price is on the page, and the calendar moves north and uphill.</p>
+  </div>
+
+  <img class="frame frame--light routes-frame" src="assets/frames/packages-desktop-cards.png" alt="Kuroki Tours route cards on desktop">
+
+  <div class="route-list">
+    <div class="mono">Digital routes / 2026–27</div>
+    <div class="route-row">
+      <div class="name"><span>Essencial</span><span class="price">€25</span></div>
+      <div class="detail">3 days / first visit</div>
+      <div class="region mono mono--sm">Tokyo</div>
+    </div>
+    <div class="route-row">
+      <div class="name"><span>Explorador</span><span class="price">€65</span></div>
+      <div class="detail">6 days / more ground</div>
+      <div class="region mono mono--sm">Tokyo + Kyoto</div>
+    </div>
+    <div class="route-row">
+      <div class="name"><span>Imersão</span><span class="price">€135</span></div>
+      <div class="detail">9 days / one rhythm</div>
+      <div class="region mono mono--sm">Tokyo + Kyoto + Osaka</div>
+    </div>
+    <div class="route-foot mono mono--sm">One payment · instant access · EUR / USD</div>
+  </div>
+
+  <div class="season-quote">“Japan does not have one high season; it has a calendar that moves north and uphill.”</div>
+
+  <div class="season-list">
+    <div class="season-row"><i style="background:#d9a6b4"></i><span>01 / Spring · March – May</span></div>
+    <div class="season-row"><i style="background:#6f8f7e"></i><span>02 / Summer · June – August</span></div>
+    <div class="season-row"><i style="background:#b9472a"></i><span>03 / Autumn · Sept – Nov</span></div>
+    <div class="season-row"><i style="background:#6c7f92"></i><span>04 / Winter · Dec – Feb</span></div>
+  </div>
+
+  <img class="frame frame--light tablet-frame" src="assets/frames/seasonal-tablet.png" alt="Kuroki Tours seasonal guide on tablet">
+
+  <footer class="foot mono mono--sm">
+    <span>Kuroki Tours · case study</span>
+    <span>06 / 09</span>
+  </footer>
+</section>
+
+<!-- 07 MOBILE -->
+<section class="board bg-ink mobile" id="board-07" data-export="07-mobile">
+  <div class="arc"></div>
+  <header class="top">
+    <img src="assets/logo-paper.png" alt="Kuroki Tours">
+    <div class="mono">Case study · 2026/27</div>
+  </header>
+
+  <div class="mobile-head">
+    <div class="chapter mono">06 / In your pocket</div>
+    <h2 class="serif">The same atlas,<br><em>one hand.</em></h2>
+    <p class="lead">The map, the field guides and the route notes on a 390 px screen. No app, no login, no pinch-to-read.</p>
+  </div>
+
+  <div class="mobile-stage">
+    <div class="phone-label phone-label--home mono mono--sm">Home / 390 × 844</div>
+    <img class="frame frame--dark phone phone--home" src="assets/frames/home-mobile.png" alt="Kuroki Tours home page on mobile">
+    <div class="phone-caption phone-caption--home mono mono--sm">Seasonal hero</div>
+
+    <div class="phone-label phone-label--kyoto mono mono--sm">Kyoto / field guide</div>
+    <img class="frame frame--dark phone phone--kyoto" src="assets/frames/guide-kyoto-mobile.png" alt="Kuroki Tours Kyoto field guide on mobile">
+    <div class="phone-caption phone-caption--kyoto mono mono--sm">Before eight</div>
+
+    <div class="phone-label phone-label--imersao mono mono--sm">Imersão / route 03</div>
+    <img class="frame frame--dark phone phone--imersao" src="assets/frames/package-imersao-mobile.png" alt="Kuroki Tours Imersão route on mobile">
+    <div class="phone-caption phone-caption--imersao mono mono--sm">Nine days</div>
+  </div>
+
+  <div class="mobile-quote">
+    <div class="q">“Nine regions. One search. <em>No app required.</em>”</div>
+    <div class="aside mono mono--sm">The same editorial system, scaled down — not a separate mobile product.</div>
+  </div>
+
+  <div class="mobile-stats">
+    <div><div class="mono mono--sm">Viewport</div><div class="v">390 × 844 @2x</div></div>
+    <div><div class="mono mono--sm">Type</div><div class="v">Fraunces + Jakarta</div></div>
+    <div><div class="mono mono--sm">Pages</div><div class="v">Atlas · guide · route</div></div>
+    <div><div class="mono mono--sm">Build</div><div class="v">One static site</div></div>
+  </div>
+
+  <footer class="foot mono mono--sm">
+    <span>Kuroki Tours · case study</span>
+    <span>07 / 09</span>
+  </footer>
+</section>
+
+<!-- 08 SYSTEM -->
+<section class="board bg-paper system" id="board-08" data-export="08-system">
+  <div class="arc"></div>
+  <header class="top">
+    <img src="assets/logo-ink.png" alt="Kuroki Tours">
+    <div class="mono">Case study · 2026/27</div>
+  </header>
+
+  <div class="system-head">
+    <div class="chapter mono">07 / The system</div>
+    <h2 class="serif">The studio gets<br><em>the same care.</em></h2>
+    <p class="lead">Pages, seasons, reviews and journal drafts, managed from a local-first admin. No database, no build step, no server to keep alive.</p>
+  </div>
+
+  <div class="system-panel">
+    <img class="frame frame--light admin-frame" src="assets/frames/admin-desktop-light.png" alt="Kuroki Tours studio admin on desktop">
+    <div class="system-copy">
+      <div class="mono mono--sm">The control room</div>
+      <h3>Good morning, <em>studio.</em></h3>
+      <p class="body">The admin mirrors the site: pages in the registry, the seasonal layer, reviews and journal drafts. Every change is stored in the browser.</p>
+      <div class="system-list">
+        <div><span>Pages in registry</span><span>133</span></div>
+        <div><span>Destinations mapped</span><span>209</span></div>
+        <div><span>Field guides written</span><span>69</span></div>
+        <div><span>Storage</span><span>Local-first</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="system-strip">
+    <figure class="journal">
+      <img class="frame frame--dark" src="assets/frames/journal-mobile.png" alt="Kuroki Tours journal on mobile">
+      <div class="caption">Journal / 12 series</div>
+    </figure>
+    <figure class="contact">
+      <img class="frame frame--light" src="assets/frames/contacto-desktop-light.png" alt="Kuroki Tours contact page on desktop">
+      <div class="caption">Contact / a real reply</div>
+    </figure>
+    <figure class="seasonal">
+      <img class="frame frame--light" src="assets/frames/seasonal-tablet.png" alt="Kuroki Tours seasonal guide on tablet">
+      <div class="caption">Seasons / four movements</div>
+    </figure>
+  </div>
+
+  <div class="system-note mono mono--sm">
+    <span>One static build · 137 pages · HTML / CSS / JS</span>
+    <span>Designed to be read, edited and kept.</span>
+  </div>
+
+  <footer class="foot mono mono--sm">
+    <span>Kuroki Tours · case study</span>
+    <span>08 / 09</span>
+  </footer>
+</section>
+
+<!-- 09 CLOSING -->
+<section class="board bg-ink closing" id="board-09" data-export="09-closing">
+  <div class="closing-photo">
+    <img src="assets/img/kyoto-lane-2400.jpg" alt="A quiet lane in Kyoto">
+  </div>
+  <div class="closing-shade"></div>
+  <div class="arc"></div>
+
+  <header class="top">
+    <img src="assets/logo-paper.png" alt="Kuroki Tours">
+    <div class="mono">Case study · 2026/27</div>
+  </header>
+
+  <div class="closing-copy">
+    <div class="chapter mono">08 / Live</div>
+    <h2 class="serif">Japan,<br>without <em>the guesswork.</em></h2>
+    <p class="lead closing-sub">A country is not a checklist. It is a set of places, seasons and small decisions — and the confidence to make them.</p>
+  </div>
+
+  <div class="closing-url">
+    <div class="tag">Live site</div>
+    <div class="url">i-am-just-a-little-stone.github.io/kuroki-tours</div>
+    <div class="closing-note mono mono--sm">Self-initiated concept · not a booking service</div>
+  </div>
+
+  <div class="closing-panel">
+    <img class="logo" src="assets/logo-ink.png" alt="Kuroki Tours">
+    <div class="closing-credits">
+      <div><div class="k mono mono--sm">Project</div><div class="v">Kuroki Tours<br>2026/27</div></div>
+      <div><div class="k mono mono--sm">Role</div><div class="v">Art direction<br>UI/UX · build</div></div>
+      <div><div class="k mono mono--sm">Type</div><div class="v">Fraunces<br>Jakarta · Plex Mono</div></div>
+      <div><div class="k mono mono--sm">Stack</div><div class="v">HTML · CSS · JS<br>Static build</div></div>
+    </div>
+  </div>
+
+  <footer class="foot mono mono--sm">
+    <span>Kuroki Tours · case study</span>
+    <span>09 / 09</span>
+  </footer>
+</section>
+
+</body>
+</html>
