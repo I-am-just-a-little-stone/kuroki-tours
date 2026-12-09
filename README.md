@@ -60,9 +60,9 @@ The login is a client-side demo only. It does not protect anything and must not 
 - **12 journal series** plus the journal index.
 - **Seasonal hub**, news hub and 5 news articles.
 - **Community and studio pages**: forum, newsletter, sumo guide, advertise, privacy, careers, credits, contact.
-- **Page registry**: 133 public pages in the admin. It excludes `admin.html`, `404.html` and the `custom.html` shell.
+- **Page registry**: 133 public pages in the admin. It excludes `admin.html`, `404.html`, the `custom.html` shell and `report.html`.
 
-Prices are fixed for this edition: **Essencial €25 / $29**, **Explorador €65 / $75**, **Imersão €135 / $150**, one-time with **12 months of access**. The packages page also compares the routes with published Japan costs (checked December 2026, sources cited on the page) and prices optional extras: city chapters €15–€19, onsen night €15, rail briefing €12, personal route review €45, complete atlas €49, gift cards €25–€135 and custom routes from €180.
+Prices are fixed for this edition: **Essential €39 / $45**, **Explorer €75 / $85**, **Immersion €109 / $125**, one-time with **12 months of access**. The packages page also compares the routes with published Japan costs (checked December 2026, sources cited on the page) and prices optional extras: city chapters €15–€19, onsen night €15, rail briefing €12, personal route review €45, complete atlas €49, gift cards €39–€109 and custom routes from €180.
 
 ---
 

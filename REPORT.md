@@ -32,9 +32,9 @@ The site is designed as an independent travel studio rather than a booking engin
 | Source photographs | **100** (24 Unsplash + 39 regional Wikimedia + 37 guide Wikimedia) |
 | Local image renditions | **291** files, ≈128 MB |
 
-Prices are fixed editorial content for this edition: **Essencial €25 / $29**, **Explorador €65 / $75**, **Imersão €135 / $150**, one-time with **12 months of access**.
+Prices are fixed editorial content for this edition: **Essential €39 / $45**, **Explorer €75 / $85**, **Immersion €109 / $125**, one-time with **12 months of access**.
 
-The packages page sets those prices against published Japan costs checked in December 2026 (Tokyo–Kyoto Nozomi, JR Pass, business hotels, city passes, Skytree and the departure tax), with sources and the ECB rate (€1 = ¥173.95 on 4 December 2026) cited on the page. Optional add-ons are also priced: city chapters €15–€19, onsen night €15, rail briefing €12, personal route review €45, complete atlas €49, gift cards €25–€135 and custom routes from €180. These are concept-edition price points, not live inventory.
+The packages page sets those prices against published Japan costs checked in December 2026 (Tokyo–Kyoto Nozomi, JR Pass, business hotels, city passes, Skytree and the departure tax), with sources and the ECB rate (€1 = ¥173.95 on 4 December 2026) cited on the page. Optional add-ons are also priced: city chapters €15–€19, onsen night €15, rail briefing €12, personal route review €45, complete atlas €49, gift cards €39–€109 and custom routes from €180. These are concept-edition price points, not live inventory.
 
 ---
 
@@ -77,7 +77,7 @@ The 137 HTML files break down exactly as follows.
 | --- | ---: | --- |
 | Home | 1 | Rotating hero, seasonal board, atlas preview, journal and community entries. |
 | Atlas | 2 | Destinations index and the full 209-place map. |
-| Routes and prices | 4 | Packages index, Essencial, Explorador, Imersão. |
+| Routes and prices | 4 | Packages index, Essential, Explorer, Immersion. |
 | Studio and core | 2 | Studio page and contact page. |
 | Experiences | 11 | Index plus 10 interests: onsen, food, temples, shrines, castles, gardens, hiking, flowers, anime, shopping. |
 | Regional hubs | 9 | Hokkaido, Tohoku, Kanto, Chubu, Kansai, Chugoku, Shikoku, Kyushu, Okinawa. |

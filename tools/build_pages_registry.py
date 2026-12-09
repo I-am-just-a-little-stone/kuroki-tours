@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
 OUT = SITE / "assets" / "js" / "pages.js"
 
-SKIP = {"admin.html", "404.html", "custom.html"}
+SKIP = {"admin.html", "404.html", "custom.html", "report.html"}
 
 
 def strip_tags(value: str) -> str:

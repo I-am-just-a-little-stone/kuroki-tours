@@ -255,9 +255,9 @@ def build_home() -> None:
     )
 
     routes = [
-        ("Essencial", "€25 / $29", "pacote-essencial.html", "Tokyo", "3 days", "8 stops", "kanto-tokyo", "A sharp first look at Tokyo: markets, old lanes, one big view and enough time to get lost on purpose."),
-        ("Explorador", "€65 / $75", "pacote-explorador.html", "Tokyo + Kyoto", "6 days", "16 stops", "kansai-kyoto", "Two cities, two rhythms. Tokyo in layers, Kyoto before the crowds, with the rail between them already worked out."),
-        ("Imersão", "€135 / $150", "pacote-imersao.html", "Tokyo + Kyoto + Osaka", "9 days", "24 stops", "kansai-osaka", "The full first journey: temples before breakfast, neon after dark, and a slower pace built into the middle."),
+        ("Essential", "€39 / $45", "pacote-essencial.html", "Tokyo", "3 days", "8 stops", "kanto-tokyo", "A sharp first look at Tokyo: markets, old lanes, one big view and enough time to get lost on purpose."),
+        ("Explorer", "€75 / $85", "pacote-explorador.html", "Tokyo + Kyoto", "6 days", "16 stops", "kansai-kyoto", "Two cities, two rhythms. Tokyo in layers, Kyoto before the crowds, with the rail between them already worked out."),
+        ("Immersion", "€109 / $125", "pacote-imersao.html", "Tokyo + Kyoto + Osaka", "9 days", "24 stops", "kansai-osaka", "The full first journey: temples before breakfast, neon after dark, and a slower pace built into the middle."),
     ]
     route_cards = []
     for i, (name, price, href, cities, days, stops, image, desc) in enumerate(routes):
