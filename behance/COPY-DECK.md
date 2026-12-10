@@ -54,7 +54,7 @@ WHAT THE SITE DOES
 • An atlas of 209 places with region and mood filters, search and a Google Maps handoff.
 • Three transparent routes — Essential (€39 / $45), Explorer (€75 / $85) and Immersion (€109 / $125) — with the price on the page.
 • A seasonal layer that changes the light, accent and field notes through the year.
-• A field-guide library, journal, contact and a local-first studio admin with no database.
+• A field-guide library, journal, contact and a local-first studio admin: add a page in four fields, then search all 133 pages in one registry.
 
 DESIGN SYSTEM
 Ink #0B1B2B, paper #F4F0E6 and one vermilion signal #D6202A. Fraunces for the voice, Plus Jakarta Sans for reading, IBM Plex Mono for measurement. A 12-column grid with 20 px gutters and 80 px margins holds a deliberately printed feel: square media, hairline rules and almost no shadow.
@@ -69,6 +69,21 @@ Design, art direction and build: [Your name], 2026/27.
 Type: Fraunces, Plus Jakarta Sans, IBM Plex Mono.
 Photography: Unsplash and Wikimedia Commons — full credits at https://i-am-just-a-little-stone.github.io/kuroki-tours/credits.html
 
+Live site: https://i-am-just-a-little-stone.github.io/kuroki-tours/
+```
+
+### Short version (paste this if you prefer)
+
+```
+Kuroki Tours is a self-initiated concept and live build for a Japan travel studio that treats the country as a field guide, not a checklist.
+
+Nine regions, 209 mapped places and 69 field guides, arranged around place, season and pace. An editorial atlas, three transparent routes, a seasonal layer and a local-first studio admin: add a page in four fields, then search all 133 pages in one registry.
+
+Ink #0B1B2B, paper #F4F0E6, one vermilion signal #D6202A. Fraunces, Plus Jakarta Sans and IBM Plex Mono over a 12-column grid.
+
+137 static HTML pages, CSS and vanilla JavaScript. No framework, no build step, no database. Concept project; prices and reviews are illustrative.
+
+Design, art direction and build: Pedro Junior, 2026/27.
 Live site: https://i-am-just-a-little-stone.github.io/kuroki-tours/
 ```
 
@@ -94,7 +109,7 @@ The boards are self-contained: the copy is already in the artwork, so per-image 
 
 ## 4. Alt text
 
-1. **Cover** — Dark cover with “Japan, without the guesswork.” over a Tokyo skyline, plus desktop and mobile views of the Kuroki Tours home page.
+1. **Cover** — Paper cover with “Japan, without the guesswork.” beside a Tokyo night skyline, plus desktop and mobile views of the Kuroki Tours home page.
 2. **The brief** — Editorial brief with the headline “Most Japan guides give you a list. Kuroki gives you a point of view.”, the project totals and three photographs of Japan.
 3. **Identity** — Identity board with the Kuroki mark, a Fraunces type specimen, five colour swatches and a 12-column layout study.
 4. **Home page** — Desktop home page in a browser frame, with the headline “Japan, without the guesswork.” and three annotated details about the seasonal hero, search and editorial numbers.
