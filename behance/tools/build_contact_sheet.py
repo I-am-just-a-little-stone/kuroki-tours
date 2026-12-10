@@ -59,7 +59,7 @@ draw = ImageDraw.Draw(canvas)
 draw.text((MARGIN, 46), "KUROKI TOURS", font=title_font, fill="#f4f0e6")
 draw.text(
     (MARGIN, 104),
-    "BEHANCE SEQUENCE / 09 BOARDS / 1400 PX / UPLOAD 01-09",
+    "BEHANCE SEQUENCE / 09 BOARDS / 2800 PX / UPLOAD 01-09",
     font=label_font,
     fill="#8b918e",
 )

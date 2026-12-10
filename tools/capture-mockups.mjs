@@ -23,7 +23,7 @@ const jobs = [
   { name: "guide-kyoto-desktop", page: "dest-kyoto.html", width: 1440, height: 1000, scale: 2 }
 ];
 
-const browser = await chromium.launch();
+const browser = await chromium.launch({ args: ["--disable-gpu"] });
 
 for (const job of jobs) {
   const context = await browser.newContext({
@@ -56,10 +56,19 @@ for (const job of jobs) {
       }));
     await Promise.all(pending);
   });
-  await page.waitForTimeout(400);
+  await page.addStyleTag({
+    content: "*,*::before,*::after{animation:none!important;transition:none!important;}"
+  });
+  await page.waitForTimeout(500);
 
   const file = path.join(outDir, `${job.name}.png`);
-  await page.screenshot({ path: file, fullPage: false });
+  await page.screenshot({
+    path: file,
+    fullPage: false,
+    animations: "disabled",
+    caret: "hide",
+    timeout: 120000
+  });
   const size = fs.statSync(file).size;
   console.log(`${job.name} ${job.width}x${job.height}@${job.scale} ${(size / 1024 / 1024).toFixed(2)} MB`);
   await context.close();

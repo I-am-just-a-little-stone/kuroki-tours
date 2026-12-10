@@ -16,7 +16,7 @@ Ordem de upload
 05-atlas.jpg        2800 x 4500    Atlas
 06-routes.jpg       2800 x 4080    Rotas e estações
 07-mobile.jpg       2800 x 4440    Mobile
-08-system.jpg       2800 x 4200    Admin, journal e contato
+08-system.jpg       2800 x 4200    Admin, páginas e journal
 09-closing.jpg      2800 x 3200    Fechamento
 
 Como publicar

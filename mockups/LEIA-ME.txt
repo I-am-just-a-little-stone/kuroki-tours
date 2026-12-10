@@ -18,5 +18,5 @@ https://i-am-just-a-little-stone.github.io/kuroki-tours/
 Repositório
 https://github.com/I-am-just-a-little-stone/kuroki-tours
 
-Nota: a peça 09 (Studio) é um demo local do admin, aberto pelo ícone de conta
-no cabeçalho do site; não é um back office de produção.
+Nota: a peça 09 (Studio) é um demo local do admin, aberto em /admin; não é um
+back office de produção.

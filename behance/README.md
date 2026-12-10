@@ -78,7 +78,7 @@ python tools\build_contact_sheet.py
 
 - **Kuroki Tours é um projeto conceitual**, não uma agência real nem um serviço de reservas. O próprio site informa isso no rodapé; o case study repete a nota no fechamento e na descrição.
 - O site público é estático e continua em `gh-pages`; esta pasta não altera o deploy.
-- A homepage, o atlas, as rotas, o mobile e o admin foram capturados do site ao vivo e compostos nas molduras. O admin abre pelo ícone de conta no cabeçalho do site (conta de demonstração: `studio` / `kuroki`).
+- A homepage, o atlas, as rotas, o mobile e o admin foram capturados do site e compostos nas molduras. O admin abre em `/admin` (conta de demonstração: `studio` / `kuroki`).
 - Números usados no case study: 09 regiões, 209 lugares mapeados, 69 guias de campo e 137 páginas HTML. O admin lista 133 páginas públicas no registro.
 - Créditos de fotografia: Unsplash e Wikimedia Commons, com a página de créditos do site.
 - O placeholder `[Your name]` precisa ser trocado antes de publicar.

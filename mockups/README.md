@@ -53,8 +53,7 @@ the twelve read as one series rather than twelve unrelated screenshots.
 ### Capture
 
 Screenshots were taken with Playwright from the local site build (the same pages
-served on GitHub Pages), so the new account icon in the header appears in every
-public-page capture:
+served on GitHub Pages):
 
 | Device | Viewport | Scale |
 | --- | --- | --- |
@@ -138,13 +137,12 @@ all of them, or edit the `JOBS` list to add a page. `compose.py` also accepts
 
 ## 6. Notes
 
-- The mockups live on the `main` branch. `site/` gained the header account icon
-  that opens `admin.html`, but `gh-pages` was not redeployed, so the public site
-  keeps the previous header until the next deploy.
+- The admin opens at `/admin` on the deployed site. The login is a local demo
+  (`studio` / `kuroki`), not real authentication.
 - Page copy and prices reflect the site as captured on **9 December 2026**.
   Re-run the capture and compose steps if the site changes.
 - SetGet is a free online tool; check its current terms before commercial
   redistribution of the raw frames. The composed layouts, typography and copy
   are part of the Kuroki Tours project.
 - The admin screenshot is a demo, not a production back office. On the site it
-  opens from the account icon in the header.
+  opens at `/admin`.

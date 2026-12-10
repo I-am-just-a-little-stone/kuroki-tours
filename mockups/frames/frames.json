@@ -190,5 +190,17 @@
       "y": 144
     },
     "source": "packages-desktop-scroll-1500.png"
+  },
+  "admin-pages-light": {
+    "device": "browser",
+    "width": 2880,
+    "height": 2144,
+    "screen": {
+      "height": 2000,
+      "width": 2880,
+      "x": 0,
+      "y": 144
+    },
+    "source": "admin-pages.png"
   }
 }

@@ -40,6 +40,7 @@ JOBS = [
     ("guide-kyoto-desktop", "guide-kyoto-desktop.png", "browser", "dark"),
     ("map-desktop-light", "map-desktop.png", "browser", "light"),
     ("admin-desktop-light", "admin-desktop.png", "browser", "light"),
+    ("admin-pages-light", "admin-pages.png", "browser", "light"),
     ("contacto-desktop-light", "contacto-desktop.png", "browser", "light"),
     ("packages-desktop-cards", "packages-desktop-scroll-1500.png", "browser", "dark"),
 ]

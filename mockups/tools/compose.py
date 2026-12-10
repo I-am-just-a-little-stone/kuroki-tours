@@ -651,7 +651,7 @@ PIECES: list[dict] = [
         "bg": "ink",
         "eyebrow": "STUDIO · BACK OFFICE",
         "title": [("Good morning,", False), ("studio.", True)],
-        "caption": "A working demo of the Kuroki control room, reached from the account icon: pages, seasons, reviews and journal drafts, saved in this browser.",
+        "caption": "A working demo of the Kuroki control room: pages, seasons, reviews and journal drafts, saved in this browser.",
         "meta": ["133 PAGES", "209 MAPPED", "69 GUIDES", "LOCAL-FIRST"],
         "frame": "admin-desktop-light",
         "light": True,

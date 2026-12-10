@@ -101,7 +101,7 @@ The boards are self-contained: the copy is already in the artwork, so per-image 
 5. **The atlas** — Destinations atlas and live map in two browser frames, with an index of regions, places, filters and the Google Maps handoff.
 6. **Routes & seasons** — Route cards and a tablet seasonal guide on a paper background, with the three route prices and the four-season list.
 7. **Mobile** — Three phone screens showing the home page, the Kyoto field guide and the Immersion route on a 390 px viewport.
-8. **The system** — Admin dashboard, journal phone, contact page and seasonal tablet arranged on a paper board.
+8. **The system** - Page registry with the Add a page button, journal phone, contact page and seasonal tablet arranged on a paper board.
 9. **Closing** — Closing image of a Kyoto lane with the title, the live site URL and the credits panel.
 
 ---
@@ -116,7 +116,7 @@ The boards are self-contained: the copy is already in the artwork, so per-image 
 05 — Atlas. 209 places, properly edited.
 06 — Routes & seasons. Three ways in, four seasons.
 07 — Mobile. The same atlas, one hand.
-08 — System. The studio gets the same care.
+08 — System. Add a page, see every page.
 09 — Closing. A live concept, built to be read.
 ```
 
