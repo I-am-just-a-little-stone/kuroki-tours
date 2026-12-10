@@ -39,7 +39,7 @@ const port = server.address().port;
 const browser = await chromium.launch();
 const context = await browser.newContext({
   viewport: { width: 1500, height: 1200 },
-  deviceScaleFactor: 1,
+  deviceScaleFactor: 2,
   reducedMotion: "reduce",
   locale: "en-GB"
 });

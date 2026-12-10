@@ -3,21 +3,21 @@ KUROKI TOURS — KIT BEHANCE
 
 O que é isto
 ------------
-Nove pranchas de 1400 px de largura, prontas para subir no Behance, mais o PDF de revisão,
+Nove pranchas de 2800 px de largura, prontas para subir no Behance, mais o PDF de revisão,
 a folha de contato e o texto de publicação. As pranchas já contêm todo o copy; não é preciso
 adicionar legendas.
 
 Ordem de upload
 ---------------
-01-cover.jpg        1400 x 1780    Capa
-02-brief.jpg        1400 x 1600    O briefing
-03-identity.jpg     1400 x 2000    Identidade
-04-desktop.jpg      1400 x 2020    Home page
-05-atlas.jpg        1400 x 2250    Atlas
-06-routes.jpg       1400 x 2040    Rotas e estações
-07-mobile.jpg       1400 x 2220    Mobile
-08-system.jpg       1400 x 2100    Admin, journal e contato
-09-closing.jpg      1400 x 1600    Fechamento
+01-cover.jpg        2800 x 3560    Capa
+02-brief.jpg        2800 x 3200    O briefing
+03-identity.jpg     2800 x 4000    Identidade
+04-desktop.jpg      2800 x 4040    Home page
+05-atlas.jpg        2800 x 4500    Atlas
+06-routes.jpg       2800 x 4080    Rotas e estações
+07-mobile.jpg       2800 x 4440    Mobile
+08-system.jpg       2800 x 4200    Admin, journal e contato
+09-closing.jpg      2800 x 3200    Fechamento
 
 Como publicar
 -------------

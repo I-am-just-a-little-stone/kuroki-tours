@@ -1,14 +1,15 @@
 import { chromium } from "playwright";
 
+const base = process.env.MOCKUP_BASE_URL || "https://i-am-just-a-little-stone.github.io/kuroki-tours/";
 const browser = await chromium.launch();
 for (const y of [1100, 1500]) {
   const page = await browser.newPage({
     viewport: { width: 1440, height: 1000 },
-    deviceScaleFactor: 1,
+    deviceScaleFactor: 2,
     reducedMotion: "reduce",
     locale: "en-GB"
   });
-  await page.goto("https://i-am-just-a-little-stone.github.io/kuroki-tours/pacotes.html", {
+  await page.goto(base + "pacotes.html", {
     waitUntil: "domcontentloaded",
     timeout: 60000
   });

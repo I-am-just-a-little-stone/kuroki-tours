@@ -24,7 +24,7 @@ Then open <http://localhost:8000>. This serves the atlas map correctly and keeps
 
 ### Admin demo
 
-Open **`site/admin.html`**.
+Open **`site/admin.html`**, or click the account icon in the site header.
 
 - Studio name: `studio`
 - Password: `kuroki`

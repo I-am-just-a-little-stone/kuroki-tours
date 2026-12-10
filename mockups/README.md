@@ -1,12 +1,12 @@
 # Kuroki Tours — mockup set 2026/27
 
 Twelve presentation-ready device mockups of the Kuroki Tours website, captured
-from the live GitHub Pages build and composed in the studio's editorial system.
-Each piece is **1000 × 1500 px**, made for client decks, social posts and
+from the site build and composed in the studio's editorial system.
+Each piece is **2000 × 3000 px**, made for client decks, social posts and
 Pinterest.
 
 The set covers desktop, tablet and mobile views across the home page, atlas,
-map, routes, the Imersão package, seasonal guide, studio admin, journal,
+map, routes, the Immersion package, seasonal guide, studio admin, journal,
 contact page and a Kyoto field guide.
 
 ---
@@ -18,7 +18,7 @@ contact page and a Kyoto field guide.
 | `index.html` | Visual index of all twelve pieces, with links to the full-size PNGs. Open this first. |
 | `Kuroki_Tours_Mockups.pdf` | Twelve-page PDF of the complete set. |
 | `contact-sheet.png` | One-image overview, 2120 × 2760 px. |
-| `pinterest/` | The twelve final PNGs, 1000 × 1500 px, RGB / sRGB. |
+| `pinterest/` | The twelve final PNGs, 2000 × 3000 px, RGB / sRGB. |
 | `mockups.json` | Machine-readable index of pieces, pages, devices and source frames. |
 
 The HTML index uses local font files and the local logo, so it works offline.
@@ -36,7 +36,7 @@ The PDF is generated from the same twelve PNGs.
 | 04 | `04-kyoto-guide.png` | Kyoto guide | Mobile | Kyoto, before eight. |
 | 05 | `05-map.png` | Map | Desktop | The atlas, mapped. |
 | 06 | `06-packages.png` | Routes | Desktop | Three ways in. |
-| 07 | `07-imersao.png` | Imersão route | Mobile | Nine days. Three cities. One rhythm. |
+| 07 | `07-imersao.png` | Immersion route | Mobile | Nine days. Three cities. One rhythm. |
 | 08 | `08-seasonal.png` | Seasons | Tablet | The year, in four movements. |
 | 09 | `09-admin.png` | Studio admin | Desktop | Good morning, studio. |
 | 10 | `10-journal.png` | Journal | Mobile | Field notes, not content. |
@@ -52,15 +52,15 @@ the twelve read as one series rather than twelve unrelated screenshots.
 
 ### Capture
 
-Screenshots were taken with Playwright from the live site:
-
-`https://i-am-just-a-little-stone.github.io/kuroki-tours/`
+Screenshots were taken with Playwright from the local site build (the same pages
+served on GitHub Pages), so the new account icon in the header appears in every
+public-page capture:
 
 | Device | Viewport | Scale |
 | --- | --- | --- |
-| Desktop | 1440 × 1000 | 1× |
-| Mobile | 390 × 844 | 2× |
-| Tablet | 834 × 1112 | 1.5× |
+| Desktop | 1440 × 1000 | 2× |
+| Mobile | 390 × 844 | 3× |
+| Tablet | 834 × 1112 | 2× |
 
 The admin piece uses the browser-local demo (`studio` / `kuroki`); its state is
 not stored on a server. The routes piece uses a scrolled desktop capture so the
@@ -81,8 +81,8 @@ Pillow, not baked into the SetGet frames.
 
 ### Composition
 
-`compose.py` builds each piece at **2000 × 3000** and downsamples to
-**1000 × 1500** with Lanczos for crisp type and clean edges. The system uses:
+`compose.py` builds each piece at **3000 × 4500** and downsamples to
+**2000 × 3000** with Lanczos for crisp type and clean edges. The system uses:
 
 - Ink `#0b1b2b`, paper `#f4f0e6`, paper-2 `#ece6d8`, red `#d6202a`
 - Fraunces for display, Plus Jakarta Sans for body, IBM Plex Mono for labels
@@ -124,7 +124,7 @@ all of them, or edit the `JOBS` list to add a page. `compose.py` also accepts
 
 | Path | Purpose |
 | --- | --- |
-| `pinterest/` | Final 1000 × 1500 PNGs. This is the deliverable. |
+| `pinterest/` | Final 2000 × 3000 PNGs. This is the deliverable. |
 | `index.html` | Visual index with captions and links. |
 | `contact-sheet.png` | Single overview image. |
 | `Kuroki_Tours_Mockups.pdf` | Twelve-page PDF. |
@@ -138,11 +138,13 @@ all of them, or edit the `JOBS` list to add a page. `compose.py` also accepts
 
 ## 6. Notes
 
-- The mockups live on the `main` branch only. The `site/` folder and the
-  `gh-pages` branch were not changed, so the live site is unaffected.
-- Page copy and prices reflect the site as captured on **8 December 2026**.
+- The mockups live on the `main` branch. `site/` gained the header account icon
+  that opens `admin.html`, but `gh-pages` was not redeployed, so the public site
+  keeps the previous header until the next deploy.
+- Page copy and prices reflect the site as captured on **9 December 2026**.
   Re-run the capture and compose steps if the site changes.
 - SetGet is a free online tool; check its current terms before commercial
   redistribution of the raw frames. The composed layouts, typography and copy
   are part of the Kuroki Tours project.
-- The admin screenshot is a demo, not a production back office.
+- The admin screenshot is a demo, not a production back office. On the site it
+  opens from the account icon in the header.

@@ -7,20 +7,20 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const outDir = path.resolve(here, "..", "mockups", "raw");
 fs.mkdirSync(outDir, { recursive: true });
 
-const base = "https://i-am-just-a-little-stone.github.io/kuroki-tours/";
+const base = process.env.MOCKUP_BASE_URL || "https://i-am-just-a-little-stone.github.io/kuroki-tours/";
 const jobs = [
-  { name: "home-desktop", page: "", width: 1440, height: 1000, scale: 1 },
-  { name: "home-mobile", page: "", width: 390, height: 844, scale: 2, mobile: true },
-  { name: "destinations-desktop", page: "destinations.html", width: 1440, height: 1000, scale: 1 },
-  { name: "guide-kyoto-mobile", page: "dest-kyoto.html", width: 390, height: 844, scale: 2, mobile: true },
-  { name: "map-desktop", page: "mapa.html", width: 1440, height: 1000, scale: 1 },
-  { name: "packages-desktop", page: "pacotes.html", width: 1440, height: 1000, scale: 1 },
-  { name: "package-imersao-mobile", page: "pacote-imersao.html", width: 390, height: 844, scale: 2, mobile: true },
-  { name: "seasonal-tablet", page: "seasonal.html", width: 834, height: 1112, scale: 1.5, mobile: true },
-  { name: "admin-desktop", page: "admin.html", width: 1440, height: 1000, scale: 1, admin: true },
-  { name: "journal-mobile", page: "journal.html", width: 390, height: 844, scale: 2, mobile: true },
-  { name: "contacto-desktop", page: "contacto.html", width: 1440, height: 1000, scale: 1 },
-  { name: "guide-kyoto-desktop", page: "dest-kyoto.html", width: 1440, height: 1000, scale: 1 }
+  { name: "home-desktop", page: "", width: 1440, height: 1000, scale: 2 },
+  { name: "home-mobile", page: "", width: 390, height: 844, scale: 3, mobile: true },
+  { name: "destinations-desktop", page: "destinations.html", width: 1440, height: 1000, scale: 2 },
+  { name: "guide-kyoto-mobile", page: "dest-kyoto.html", width: 390, height: 844, scale: 3, mobile: true },
+  { name: "map-desktop", page: "mapa.html", width: 1440, height: 1000, scale: 2 },
+  { name: "packages-desktop", page: "pacotes.html", width: 1440, height: 1000, scale: 2 },
+  { name: "package-imersao-mobile", page: "pacote-imersao.html", width: 390, height: 844, scale: 3, mobile: true },
+  { name: "seasonal-tablet", page: "seasonal.html", width: 834, height: 1112, scale: 2, mobile: true },
+  { name: "admin-desktop", page: "admin.html", width: 1440, height: 1000, scale: 2, admin: true },
+  { name: "journal-mobile", page: "journal.html", width: 390, height: 844, scale: 3, mobile: true },
+  { name: "contacto-desktop", page: "contacto.html", width: 1440, height: 1000, scale: 2 },
+  { name: "guide-kyoto-desktop", page: "dest-kyoto.html", width: 1440, height: 1000, scale: 2 }
 ];
 
 const browser = await chromium.launch();

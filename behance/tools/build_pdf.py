@@ -17,6 +17,6 @@ pages[0].save(
     OUT,
     save_all=True,
     append_images=pages[1:],
-    resolution=144.0,
+    resolution=288.0,
 )
 print(f"{OUT.name}: {len(pages)} pages, {OUT.stat().st_size / 1024 / 1024:.2f} MB")

@@ -6,6 +6,7 @@ SHA256SUMS.txt
 # Local QA output and screenshots (keep the machine-readable report)
 tools/qa/*
 !tools/qa/report.json
+mockups/assets/qa/
 
 # Tooling dependencies and caches
 tools/node_modules/

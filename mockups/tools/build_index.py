@@ -78,7 +78,7 @@ def make_contact_sheet() -> None:
         img,
         64,
         306,
-        "Kuroki Tours · desktop, tablet and mobile · 1000 × 1500",
+        "Kuroki Tours · desktop, tablet and mobile · 2000 × 3000",
         mono(14),
         (11, 27, 43, 150),
     )
@@ -138,7 +138,7 @@ def make_html() -> None:
           </div>
           <h3>{title_html}</h3>
           <p>{html.escape(piece['caption'])}</p>
-          <a class="card__link" href="pinterest/{piece['slug']}.png">VIEW 1000 × 1500 ↗</a>
+          <a class="card__link" href="pinterest/{piece['slug']}.png">VIEW 2000 × 3000 ↗</a>
         </article>"""
         )
 
@@ -453,7 +453,7 @@ def make_html() -> None:
       <div class="hero__copy">
         <p>Device mockups of the Kuroki Tours site, captured from the live GitHub Pages build and composed in the studio's editorial system. Built for client decks, social posts and Pinterest.</p>
         <div class="stats mono">
-          <span>12 pieces</span><span>03 devices</span><span>10 pages</span><span>1000 × 1500</span>
+          <span>12 pieces</span><span>03 devices</span><span>10 pages</span><span>2000 × 3000</span>
         </div>
         <div class="actions">
           <a class="button button--red" href="Kuroki_Tours_Mockups.pdf">Download the PDF ↗</a>
@@ -466,7 +466,7 @@ def make_html() -> None:
   <main>
     <div class="intro">
       <h2>The set, in order.</h2>
-      <p>Screenshots of the public site; the admin piece is a local browser demo. Frames by SetGet, composition and type by the studio. Every piece is 1000 × 1500 px.</p>
+      <p>Screenshots of the public site; the admin piece is a local browser demo. Frames by SetGet, composition and type by the studio. Every piece is 2000 × 3000 px.</p>
     </div>
     <section class="grid" aria-label="Mockup pieces">
 {''.join(cards)}
@@ -476,7 +476,7 @@ def make_html() -> None:
   <footer>
     <div class="footer__inner">
       <img class="footer__logo" src="assets/logo-paper.png" alt="Kuroki Tours">
-      <span class="mono">12 mockups · 1000 × 1500 · 2026/27</span>
+      <span class="mono">12 mockups · 2000 × 3000 · 2026/27</span>
       <span class="mono"><a href="contact-sheet.png">Contact sheet ↗</a> &nbsp;·&nbsp; <a href="https://i-am-just-a-little-stone.github.io/kuroki-tours/">Live site ↗</a></span>
     </div>
   </footer>

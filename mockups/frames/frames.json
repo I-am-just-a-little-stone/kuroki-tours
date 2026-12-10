@@ -1,193 +1,193 @@
 {
   "home-desktop": {
     "device": "browser",
-    "width": 1440,
-    "height": 1072,
+    "width": 2880,
+    "height": 2144,
     "screen": {
-      "height": 1000,
-      "width": 1440,
+      "height": 2000,
+      "width": 2880,
       "x": 0,
-      "y": 72
+      "y": 144
     },
     "source": "home-desktop.png"
   },
   "home-mobile": {
     "device": "phone",
-    "width": 834,
-    "height": 1742,
+    "width": 1252,
+    "height": 2614,
     "screen": {
-      "height": 1688,
-      "width": 780,
-      "x": 27,
-      "y": 27
+      "height": 2532,
+      "width": 1170,
+      "x": 41,
+      "y": 41
     },
     "source": "home-mobile.png"
   },
   "destinations-desktop": {
     "device": "browser",
-    "width": 1440,
-    "height": 1072,
+    "width": 2880,
+    "height": 2144,
     "screen": {
-      "height": 1000,
-      "width": 1440,
+      "height": 2000,
+      "width": 2880,
       "x": 0,
-      "y": 72
+      "y": 144
     },
     "source": "destinations-desktop.png"
   },
   "guide-kyoto-mobile": {
     "device": "phone",
-    "width": 834,
-    "height": 1742,
+    "width": 1252,
+    "height": 2614,
     "screen": {
-      "height": 1688,
-      "width": 780,
-      "x": 27,
-      "y": 27
+      "height": 2532,
+      "width": 1170,
+      "x": 41,
+      "y": 41
     },
     "source": "guide-kyoto-mobile.png"
   },
   "map-desktop": {
     "device": "browser",
-    "width": 1440,
-    "height": 1072,
+    "width": 2880,
+    "height": 2144,
     "screen": {
-      "height": 1000,
-      "width": 1440,
+      "height": 2000,
+      "width": 2880,
       "x": 0,
-      "y": 72
+      "y": 144
     },
     "source": "map-desktop.png"
   },
   "packages-desktop": {
     "device": "browser",
-    "width": 1440,
-    "height": 1072,
+    "width": 2880,
+    "height": 2144,
     "screen": {
-      "height": 1000,
-      "width": 1440,
+      "height": 2000,
+      "width": 2880,
       "x": 0,
-      "y": 72
+      "y": 144
     },
     "source": "packages-desktop.png"
   },
   "package-imersao-mobile": {
     "device": "phone",
-    "width": 834,
-    "height": 1742,
+    "width": 1252,
+    "height": 2614,
     "screen": {
-      "height": 1688,
-      "width": 780,
-      "x": 27,
-      "y": 27
+      "height": 2532,
+      "width": 1170,
+      "x": 41,
+      "y": 41
     },
     "source": "package-imersao-mobile.png"
   },
   "seasonal-tablet": {
     "device": "tablet",
-    "width": 1377,
-    "height": 1794,
+    "width": 1834,
+    "height": 2390,
     "screen": {
-      "height": 1668,
-      "width": 1251,
-      "x": 63,
-      "y": 63
+      "height": 2224,
+      "width": 1668,
+      "x": 83,
+      "y": 83
     },
     "source": "seasonal-tablet.png"
   },
   "admin-desktop": {
     "device": "browser",
-    "width": 1440,
-    "height": 1072,
+    "width": 2880,
+    "height": 2144,
     "screen": {
-      "height": 1000,
-      "width": 1440,
+      "height": 2000,
+      "width": 2880,
       "x": 0,
-      "y": 72
+      "y": 144
     },
     "source": "admin-desktop.png"
   },
   "journal-mobile": {
     "device": "phone",
-    "width": 834,
-    "height": 1742,
+    "width": 1252,
+    "height": 2614,
     "screen": {
-      "height": 1688,
-      "width": 780,
-      "x": 27,
-      "y": 27
+      "height": 2532,
+      "width": 1170,
+      "x": 41,
+      "y": 41
     },
     "source": "journal-mobile.png"
   },
   "contacto-desktop": {
     "device": "browser",
-    "width": 1440,
-    "height": 1072,
+    "width": 2880,
+    "height": 2144,
     "screen": {
-      "height": 1000,
-      "width": 1440,
+      "height": 2000,
+      "width": 2880,
       "x": 0,
-      "y": 72
+      "y": 144
     },
     "source": "contacto-desktop.png"
   },
   "guide-kyoto-desktop": {
     "device": "browser",
-    "width": 1440,
-    "height": 1072,
+    "width": 2880,
+    "height": 2144,
     "screen": {
-      "height": 1000,
-      "width": 1440,
+      "height": 2000,
+      "width": 2880,
       "x": 0,
-      "y": 72
+      "y": 144
     },
     "source": "guide-kyoto-desktop.png"
   },
   "map-desktop-light": {
     "device": "browser",
-    "width": 1440,
-    "height": 1072,
+    "width": 2880,
+    "height": 2144,
     "screen": {
-      "height": 1000,
-      "width": 1440,
+      "height": 2000,
+      "width": 2880,
       "x": 0,
-      "y": 72
+      "y": 144
     },
     "source": "map-desktop.png"
   },
   "admin-desktop-light": {
     "device": "browser",
-    "width": 1440,
-    "height": 1072,
+    "width": 2880,
+    "height": 2144,
     "screen": {
-      "height": 1000,
-      "width": 1440,
+      "height": 2000,
+      "width": 2880,
       "x": 0,
-      "y": 72
+      "y": 144
     },
     "source": "admin-desktop.png"
   },
   "contacto-desktop-light": {
     "device": "browser",
-    "width": 1440,
-    "height": 1072,
+    "width": 2880,
+    "height": 2144,
     "screen": {
-      "height": 1000,
-      "width": 1440,
+      "height": 2000,
+      "width": 2880,
       "x": 0,
-      "y": 72
+      "y": 144
     },
     "source": "contacto-desktop.png"
   },
   "packages-desktop-cards": {
     "device": "browser",
-    "width": 1440,
-    "height": 1072,
+    "width": 2880,
+    "height": 2144,
     "screen": {
-      "height": 1000,
-      "width": 1440,
+      "height": 2000,
+      "width": 2880,
       "x": 0,
-      "y": 72
+      "y": 144
     },
     "source": "packages-desktop-scroll-1500.png"
   }

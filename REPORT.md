@@ -182,7 +182,7 @@ The destination dataset is generated from `tools/destinations_data.py` into `sit
 
 ## 7. Admin demo
 
-The admin is a complete front-end interface at `site/admin.html`, with its own CSS and JavaScript. It is deliberately honest about being a demo.
+The admin is a complete front-end interface at `site/admin.html`, with its own CSS and JavaScript. It is reached from the account icon in the site header and is deliberately honest about being a demo.
 
 ### Works
 

@@ -38,7 +38,7 @@ https://i-am-just-a-little-stone.github.io/kuroki-tours/
 
 **Cover**
 
-Upload `exports/01-cover.jpg` first. When Behance asks for the cover crop, keep the title “Japan, without the guesswork.” inside the frame. The image is 1400 × 1780; a 4:3 crop from the top keeps the wordmark, title, lead and stats.
+Upload `exports/01-cover.jpg` first. When Behance asks for the cover crop, keep the title “Japan, without the guesswork.” inside the frame. The image is 2800 × 3560; a 4:3 crop from the top keeps the wordmark, title, lead and stats.
 
 ---
 
@@ -52,7 +52,7 @@ The brief: help independent travellers choose a region, a season and a route wit
 WHAT THE SITE DOES
 • Nine regions from Hokkaido to Okinawa, each with its own weather, food and pace.
 • An atlas of 209 places with region and mood filters, search and a Google Maps handoff.
-• Three transparent routes — Essencial (€25), Explorador (€65) and Imersão (€135) — with the price on the page.
+• Three transparent routes — Essential (€39 / $45), Explorer (€75 / $85) and Immersion (€109 / $125) — with the price on the page.
 • A seasonal layer that changes the light, accent and field notes through the year.
 • A field-guide library, journal, contact and a local-first studio admin with no database.
 
@@ -78,15 +78,15 @@ Live site: https://i-am-just-a-little-stone.github.io/kuroki-tours/
 
 | # | File | Board | Size |
 |---|------|-------|------|
-| 01 | `01-cover.jpg` | Cover | 1400 × 1780 |
-| 02 | `02-brief.jpg` | The brief | 1400 × 1600 |
-| 03 | `03-identity.jpg` | Identity | 1400 × 2000 |
-| 04 | `04-desktop.jpg` | Home page | 1400 × 2020 |
-| 05 | `05-atlas.jpg` | The atlas | 1400 × 2250 |
-| 06 | `06-routes.jpg` | Routes & seasons | 1400 × 2040 |
-| 07 | `07-mobile.jpg` | Mobile | 1400 × 2220 |
-| 08 | `08-system.jpg` | The system | 1400 × 2100 |
-| 09 | `09-closing.jpg` | Closing | 1400 × 1600 |
+| 01 | `01-cover.jpg` | Cover | 2800 × 3560 |
+| 02 | `02-brief.jpg` | The brief | 2800 × 3200 |
+| 03 | `03-identity.jpg` | Identity | 2800 × 4000 |
+| 04 | `04-desktop.jpg` | Home page | 2800 × 4040 |
+| 05 | `05-atlas.jpg` | The atlas | 2800 × 4500 |
+| 06 | `06-routes.jpg` | Routes & seasons | 2800 × 4080 |
+| 07 | `07-mobile.jpg` | Mobile | 2800 × 4440 |
+| 08 | `08-system.jpg` | The system | 2800 × 4200 |
+| 09 | `09-closing.jpg` | Closing | 2800 × 3200 |
 
 The boards are self-contained: the copy is already in the artwork, so per-image captions are optional. If Behance asks for alt text, use the lines below.
 
@@ -100,7 +100,7 @@ The boards are self-contained: the copy is already in the artwork, so per-image 
 4. **Home page** — Desktop home page in a browser frame, with the headline “Japan, without the guesswork.” and three annotated details about the seasonal hero, search and editorial numbers.
 5. **The atlas** — Destinations atlas and live map in two browser frames, with an index of regions, places, filters and the Google Maps handoff.
 6. **Routes & seasons** — Route cards and a tablet seasonal guide on a paper background, with the three route prices and the four-season list.
-7. **Mobile** — Three phone screens showing the home page, the Kyoto field guide and the Imersão route on a 390 px viewport.
+7. **Mobile** — Three phone screens showing the home page, the Kyoto field guide and the Immersion route on a 390 px viewport.
 8. **The system** — Admin dashboard, journal phone, contact page and seasonal tablet arranged on a paper board.
 9. **Closing** — Closing image of a Kyoto lane with the title, the live site URL and the credits panel.
 

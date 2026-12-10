@@ -1,7 +1,7 @@
 {
   "tool": "SetGet device-mockup API (https://setget.net/tools/device-mockup)",
-  "size": "1000x1500",
-  "render": "2000x3000 supersampled, LANCZOS downsample",
+  "size": "2000x3000",
+  "render": "3000x4500 supersampled, LANCZOS downsample",
   "pieces": [
     {
       "slug": "01-home",
@@ -48,7 +48,7 @@
     {
       "slug": "07-imersao",
       "index": 7,
-      "page": "IMERSÃO",
+      "page": "IMMERSION",
       "device": "phone",
       "source": "package-imersao-mobile"
     },

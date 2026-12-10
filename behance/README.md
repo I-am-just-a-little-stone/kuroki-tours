@@ -14,7 +14,7 @@ Case study de nove pranchas para publicar no Behance, no ritmo editorial dos pro
 | `COPY-DECK.md` | Título, descrição, tags, alt text, legendas e resumo em português |
 | `LEIA-ME.txt` | Instruções curtas para o pacote ZIP |
 | `assets/` | Fontes, molduras, fotos e textura usadas na composição |
-| `tools/export-behance.mjs` | Exportador Playwright que gera os JPGs a 1400 px |
+| `tools/export-behance.mjs` | Exportador Playwright que gera os JPGs a 2× (2800 px) |
 | `tools/build_pdf.py` | Gera o PDF de revisão a partir dos JPGs |
 | `tools/build_contact_sheet.py` | Gera a folha de contato em três colunas |
 
@@ -22,17 +22,17 @@ Case study de nove pranchas para publicar no Behance, no ritmo editorial dos pro
 
 | # | Arquivo | Prancha | Dimensão |
 | --- | --- | --- | --- |
-| 01 | `01-cover.jpg` | Capa | 1400 × 1780 |
-| 02 | `02-brief.jpg` | Briefing | 1400 × 1600 |
-| 03 | `03-identity.jpg` | Identidade | 1400 × 2000 |
-| 04 | `04-desktop.jpg` | Home page | 1400 × 2020 |
-| 05 | `05-atlas.jpg` | Atlas | 1400 × 2250 |
-| 06 | `06-routes.jpg` | Rotas e estações | 1400 × 2040 |
-| 07 | `07-mobile.jpg` | Mobile | 1400 × 2220 |
-| 08 | `08-system.jpg` | Sistema | 1400 × 2100 |
-| 09 | `09-closing.jpg` | Fechamento | 1400 × 1600 |
+| 01 | `01-cover.jpg` | Capa | 2800 × 3560 |
+| 02 | `02-brief.jpg` | Briefing | 2800 × 3200 |
+| 03 | `03-identity.jpg` | Identidade | 2800 × 4000 |
+| 04 | `04-desktop.jpg` | Home page | 2800 × 4040 |
+| 05 | `05-atlas.jpg` | Atlas | 2800 × 4500 |
+| 06 | `06-routes.jpg` | Rotas e estações | 2800 × 4080 |
+| 07 | `07-mobile.jpg` | Mobile | 2800 × 4440 |
+| 08 | `08-system.jpg` | Sistema | 2800 × 4200 |
+| 09 | `09-closing.jpg` | Fechamento | 2800 × 3200 |
 
-Todas são JPEG, qualidade 95, 1400 px de largura. O conjunto tem cerca de 4,2 MB.
+Todas são JPEG, qualidade 95, 2800 px de largura (2× da largura de desenho de 1400 px). O Behance aceita esta largura e mostra a versão de 1400 px na página; o arquivo maior mantém a nitidez em telas retina e no zoom.
 
 ## Como revisar
 
@@ -60,7 +60,8 @@ As pranchas já têm o copy, então as legendas por imagem são opcionais. Se o 
 ## Como as imagens foram geradas
 
 - `index.html` monta as nove pranchas em 1400 px, com Fraunces, Plus Jakarta Sans e IBM Plex Mono locais, as mesmas molduras de dispositivo do conjunto de mockups e a textura de grão.
-- `tools/export-behance.mjs` sobe um servidor estático local, abre a página no Chromium via Playwright, espera as fontes e as imagens e captura cada `.board` como JPEG q95.
+- `tools/export-behance.mjs` sobe um servidor estático local, abre a página no Chromium via Playwright, espera as fontes e as imagens e captura cada `.board` em 2× (2800 px) como JPEG q95.
+- As molduras em `assets/frames/` são as capturas retina do site: desktop 2880 × 2144, tablet 1834 × 2390 e mobile 1252 × 2614.
 - Para regerar, na raiz do repositório:
 
 ```powershell
@@ -77,7 +78,7 @@ python tools\build_contact_sheet.py
 
 - **Kuroki Tours é um projeto conceitual**, não uma agência real nem um serviço de reservas. O próprio site informa isso no rodapé; o case study repete a nota no fechamento e na descrição.
 - O site público é estático e continua em `gh-pages`; esta pasta não altera o deploy.
-- A homepage, o atlas, as rotas, o mobile e o admin foram capturados do site ao vivo e compostos nas molduras.
+- A homepage, o atlas, as rotas, o mobile e o admin foram capturados do site ao vivo e compostos nas molduras. O admin abre pelo ícone de conta no cabeçalho do site (conta de demonstração: `studio` / `kuroki`).
 - Números usados no case study: 09 regiões, 209 lugares mapeados, 69 guias de campo e 137 páginas HTML. O admin lista 133 páginas públicas no registro.
 - Créditos de fotografia: Unsplash e Wikimedia Commons, com a página de créditos do site.
 - O placeholder `[Your name]` precisa ser trocado antes de publicar.

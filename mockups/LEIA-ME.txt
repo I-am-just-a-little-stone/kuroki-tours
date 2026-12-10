@@ -1,0 +1,22 @@
+KUROKI TOURS — MOCKUPS 2026/27
+
+12 peças em 2000 × 3000 px, para apresentação, clientes e Pinterest.
+
+Conteúdo
+- Kuroki_Tours_Mockups.pdf — as 12 peças em sequência
+- 01-home.png ... 12-guide-desktop.png — PNGs individuais em 2000 × 3000
+- contact-sheet.png — visão geral da série
+
+Qualidade
+Cada peça foi composta a 3000 × 4500 px e reduzida para 2000 × 3000 px
+com Lanczos. As capturas do site foram feitas a 2× no desktop e no tablet
+e a 3× no mobile, para texto e interface nítidos.
+
+Site ao vivo
+https://i-am-just-a-little-stone.github.io/kuroki-tours/
+
+Repositório
+https://github.com/I-am-just-a-little-stone/kuroki-tours
+
+Nota: a peça 09 (Studio) é um demo local do admin, aberto pelo ícone de conta
+no cabeçalho do site; não é um back office de produção.

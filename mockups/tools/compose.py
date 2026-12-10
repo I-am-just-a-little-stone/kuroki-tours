@@ -1,8 +1,8 @@
-"""Compose the Kuroki Tours mockup set (1000 x 1500, Pinterest / client ready).
+"""Compose the Kuroki Tours mockup set (2000 x 3000, Pinterest / client ready).
 
-Screenshots are captured from the live GitHub Pages site, framed with the
+Screenshots are captured from the live site at retina scale, framed with the
 SetGet device-mockup API (transparent PNG), then composed here with the Kuroki
-editorial system. Rendered at 2x and downsampled for crisp type and edges.
+editorial system. Rendered at 3x and downsampled for crisp type and edges.
 
 Usage:
     python mockups/tools/compose.py            # all pieces + PDF
@@ -25,7 +25,8 @@ OUT = ROOT / "pinterest"
 FONTS = ROOT.parent / "figma" / "fonts"
 OUT.mkdir(parents=True, exist_ok=True)
 
-S = 2  # supersampling factor
+S = 3  # supersampling factor
+OUT_W, OUT_H = 2000, 3000
 W, H = 1000 * S, 1500 * S
 
 INK = (11, 27, 43)
@@ -624,13 +625,13 @@ PIECES: list[dict] = [
         "index": 7,
         "layout": "phone",
         "bg": "ink",
-        "eyebrow": "ROUTE 03 · IMERSÃO",
+        "eyebrow": "ROUTE 03 · IMMERSION",
         "title": [("Nine days.", False), ("Three cities.", False), ("One rhythm.", True)],
         "caption": "Tokyo, Kyoto, Osaka — temples before breakfast, neon after dark, and enough unplanned space for the trip to become yours.",
-        "spec": [("DURATION", "9 DAYS / 24 STOPS"), ("CITIES", "TOKYO · KYOTO · OSAKA"), ("PRICE", "EUR 135 / USD 150")],
+        "spec": [("DURATION", "9 DAYS / 24 STOPS"), ("CITIES", "TOKYO · KYOTO · OSAKA"), ("PRICE", "EUR 109 / USD 125")],
         "quote": "Temples before breakfast, neon after dark.",
         "frame": "package-imersao-mobile",
-        "page": "IMERSÃO",
+        "page": "IMMERSION",
     },
     {
         "slug": "08-seasonal",
@@ -650,7 +651,7 @@ PIECES: list[dict] = [
         "bg": "ink",
         "eyebrow": "STUDIO · BACK OFFICE",
         "title": [("Good morning,", False), ("studio.", True)],
-        "caption": "A working demo of the Kuroki control room: pages, seasons, reviews and journal drafts, saved in this browser.",
+        "caption": "A working demo of the Kuroki control room, reached from the account icon: pages, seasons, reviews and journal drafts, saved in this browser.",
         "meta": ["133 PAGES", "209 MAPPED", "69 GUIDES", "LOCAL-FIRST"],
         "frame": "admin-desktop-light",
         "light": True,
@@ -710,7 +711,7 @@ def render_piece(cfg: dict) -> Path:
     else:
         raise ValueError(f"unknown layout {layout}")
 
-    final = img.convert("RGB").resize((1000, 1500), Image.LANCZOS)
+    final = img.convert("RGB").resize((OUT_W, OUT_H), Image.LANCZOS)
     path = OUT / f"{cfg['slug']}.png"
     final.save(path, optimize=True)
     print(f"{cfg['slug']:22s} -> {path.name} ({path.stat().st_size / 1024:.0f} KB)")
@@ -724,8 +725,8 @@ def make_pdf(paths: list[Path]) -> None:
         pdf,
         save_all=True,
         append_images=images[1:],
-        resolution=150,
-        quality=92,
+        resolution=300,
+        quality=94,
     )
     print(f"PDF                     -> {pdf.name} ({pdf.stat().st_size / 1024 / 1024:.1f} MB)")
 
@@ -745,8 +746,8 @@ def main() -> None:
 
     meta = {
         "tool": "SetGet device-mockup API (https://setget.net/tools/device-mockup)",
-        "size": "1000x1500",
-        "render": "2000x3000 supersampled, LANCZOS downsample",
+        "size": f"{OUT_W}x{OUT_H}",
+        "render": f"{W}x{H} supersampled, LANCZOS downsample",
         "pieces": [
             {
                 "slug": p["slug"],
